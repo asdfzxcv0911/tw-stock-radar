@@ -29,6 +29,11 @@ jobs:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
         run: python scripts/fetch_daily_data.py
 
+      - name: Run automated cloud paper trader
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+        run: python scripts/paper_trader.py
+
       - name: Commit and push updated data
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -37,6 +42,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else
-            git commit -m "chore: update daily TW stock data ($(date +'%Y-%m-%d'))"
+            git commit -m "chore: update daily TW stock data & paper portfolio ($(date +'%Y-%m-%d'))"
             git push
           fi
