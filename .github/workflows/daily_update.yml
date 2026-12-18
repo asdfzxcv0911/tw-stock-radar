@@ -1,47 +1,53 @@
 name: Daily TW Stock Data Update
 
 on:
-  schedule:
-    # 台灣時間 (UTC+8) 週一至週五 16:35 執行
-    - cron: '35 8 * * 1-5'
-  workflow_dispatch:
+schedule:
+# 台灣時間 (UTC+8) 週一至週五 16:35 執行
+- cron: '35 8 * * 1-5'
+workflow_dispatch:
 
 permissions:
-  contents: write
+contents: write
 
 jobs:
-  fetch-and-commit:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+fetch-and-commit:
+runs-on: ubuntu-latest
+steps:
+- name: Checkout repository
+uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+  - name: Set up Python
+    uses: actions/setup-python@v5
+    with:
+      python-version: '3.11'
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+  - name: Install dependencies
+    run: pip install -r requirements.txt
 
-      - name: Run daily stock data fetcher
-        env:
-          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-        run: python scripts/fetch_daily_data.py
+  - name: Run daily stock data fetcher
+    env:
+      FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+    run: python scripts/fetch_daily_data.py
 
-      - name: Run automated cloud paper trader
-        env:
-          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-        run: python scripts/paper_trader.py
+  - name: Run automated cloud paper trader
+    env:
+      FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+    run: python scripts/paper_trader.py
 
-      - name: Commit and push updated data
-        run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add data/
-          if git diff --staged --quiet; then
-            echo "No data changes to commit."
-          else
-            git commit -m "chore: update daily TW stock data & paper portfolio ($(date +'%Y-%m-%d'))"
-            git push
-          fi
+  - name: Commit and push updated data
+    run: |
+      git config --local user.email "github-actions[bot]@users.noreply.github.com"
+      git config --local user.name "github-actions[bot]"
+      git add data/
+      if git diff --staged --quiet; then
+        echo "No data changes to commit."
+      else
+        git commit -m "chore: update daily TW stock data & paper portfolio ($(date +'%Y-%m-%d'))"
+        git push
+      fi
+
+  - name: Send daily Telegram battle report
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    run: python scripts/send_telegram.py
