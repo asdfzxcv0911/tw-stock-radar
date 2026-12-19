@@ -2,7 +2,6 @@ name: Daily TW Stock Data Update
 
 on:
 schedule:
-# 台灣時間 (UTC+8) 週一至週五 16:35 執行
 - cron: '35 8 * * 1-5'
 workflow_dispatch:
 
