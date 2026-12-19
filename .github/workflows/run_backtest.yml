@@ -1,0 +1,41 @@
+name: Run 1-Year Strategy Backtest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 1 * *'
+
+permissions:
+  contents: write
+
+jobs:
+  run-backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Run 1-Year Historical Backtest (Original vs 5-Light Resonance)
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+        run: python scripts/backtest_1y.py
+
+      - name: Commit backtest report
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/backtest_report.json
+          if git diff --staged --quiet; then
+            echo "No backtest report changes."
+          else
+            git commit -m "chore: update 1-year strategy backtest report ($(date +'%Y-%m-%d'))"
+            git push
+          fi
