@@ -1,27 +1,27 @@
 name: Daily Morning Market Brief (08:15 CST)
 
 on:
-schedule:
-- cron: '15 0 * * 1-5'
-workflow_dispatch:
+  schedule:
+    - cron: '15 0 * * 1-5'
+  workflow_dispatch:
 
 jobs:
-send-morning-brief:
-runs-on: ubuntu-latest
-steps:
-- name: Checkout repository
-uses: actions/checkout@v4
+  send-morning-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-  - name: Set up Python
-    uses: actions/setup-python@v5
-    with:
-      python-version: '3.11'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-  - name: Install requests
-    run: pip install requests
+      - name: Install requests
+        run: pip install requests
 
-  - name: Send 08:15 Morning Telegram Brief
-    env:
-      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-    run: python scripts/send_morning_brief.py
+      - name: Send 08:15 Morning Telegram Brief
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/send_morning_brief.py
