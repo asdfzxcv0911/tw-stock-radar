@@ -1,17 +1,18 @@
 /**
  * ============================================================================
- * 台股 AI 紀律決策戰情室 — 個人真實持股雲端庫存外掛 (real_holdings.js)
+ * 台股 AI 紀律決策戰情室 — 個人真實持股雲端庫存外掛 V2 (real_holdings.js)
  * ----------------------------------------------------------------------------
  * 功能說明：
  * 1. 零侵入式設計：不動原有 index.html 與其他外掛，自動掛載於：
- *    - 分頁 4（影子帳戶與驗證）最上方：完整「💼 我的真實持股雲端庫存」管理面板
- *    - 分頁 1（今日決策總覽）：若有真實持股，顯示即時損益與觸價快報條
+ *    - 分頁 4（影子帳戶與驗證）最上方：「💼 我的真實持股雲端庫存」主面板
+ *    - 分頁 1（今日決策總覽）：有持股時顯示即時損益與觸價快報條
  *    - 分頁 3（單股買賣指令卡）：新增「💼 記為真實持股」一鍵預填按鈕
- * 2. 手機＋電腦永久雲端同步：透過 GAS 轉接站 V3 (action=holdings_get/set)
- *    自動同步，並可讓 13:10 Telegram 尾盤推播直接監控你的真實持股停損／停利。
- * 3. 真實台股稅費試算與四級出場監控：
- *    - 自動計入券商手續費折數（含零股低消）與證交稅 (0.3% / ETF 0.1%)
- *    - 盤中即時或盤後自動判讀：🚨 觸及停損 / 🎯 達第一停利 / ⚠️ 跌破10MA / ✅ 續抱
+ * 2. 全台股與 ETF 自動偵測＋自動補抓現價（支援 00878 / 2884 / 00679B 等）：
+ *    - 輸入代碼即時三層查名查價：戰情室名單 → 全台股 2,000+ 名錄 → GAS / FinMind
+ *    - 名單外存股自動補抓最新現價、當日漲跌幅、10MA 與官方中文股名
+ * 3. 手機＋電腦永久雲端同步：透過 GAS 轉接站 V3 (action=holdings_get/set)
+ *    自動同步，並連動 13:10 Telegram 尾盤紀律檢查推播。
+ * 4. 真實台股稅費試算與四級出場監控（無 alert / confirm，防呆二次點擊）。
  * ============================================================================
  */
 (function () {
@@ -23,7 +24,7 @@
   const EXT_QUOTES_KEY = 'tw_quant_real_ext_quotes_v1';
   const STOCK_ID_RE = /^(00\d{2,4}[A-Z]?|[1-9]\d{3,4}[A-Z]?)$/;
 
-  let holdings = []; // [{ uid, id, name, market, shares, avgCost, stopLoss, tp1, buyDate, note }]
+  let holdings = [];       // [{ uid, id, name, market, shares, avgCost, stopLoss, tp1, buyDate, note }]
   let externalQuotes = {}; // { [id]: { price, name, changePct, ma10, market, isLive, time, ts } }
   let catalogMapCache = null;
   let syncState = 'local'; // 'syncing' | 'synced' | 'local'
@@ -36,6 +37,7 @@
   let lookupTimer = null;
   let isFetchingQuotes = false;
 
+  // 啟動時載入本機快取
   try {
     isCollapsed = localStorage.getItem(COLLAPSE_KEY) === '1';
     const raw = localStorage.getItem(LOCAL_KEY);
@@ -142,7 +144,7 @@
   }
 
   /**
-   * 讀取 stock_search.js 已快取的全台股 2,000+ 檔上市櫃與 ETF 名錄
+   * 從戰情室名單或 stock_search.js 已快取的全台股 2,000+ 名錄查詢股名與市場別
    */
   function lookupCatalogLocal(sid) {
     const code = String(sid || '').trim().toUpperCase();
@@ -178,7 +180,7 @@
   }
 
   /**
-   * 備援：直接向 FinMind 查詢單檔最新收盤價、10MA 與官方中文股名（當 GAS 未回傳時使用）
+   * 備援：向 FinMind 查詢單檔最新收盤價、10MA 與官方中文股名
    */
   async function fetchFinMindFallback(sid) {
     const code = String(sid || '').trim().toUpperCase();
@@ -256,7 +258,7 @@
   }
 
   /**
-   * 批次向 GAS 轉接站（備援 FinMind）補抓「不在戰情室名單內」股票的官方中文名稱與最新報價
+   * 批次向 GAS 轉接站（備援 FinMind）補抓「不在戰情室名單內」股票的名稱與現價
    */
   async function fetchExternalQuotes(idList, showMsg) {
     const ids = Array.from(new Set(
@@ -313,7 +315,7 @@
       ids.forEach(function (cid) { missed.push(cid); });
     }
 
-    // GAS 沒回傳的標的，自動備援向 FinMind 查詢最新收盤價與名稱
+    // GAS 沒回傳的標的，自動備援向 FinMind 查詢
     for (let j = 0; j < missed.length; j++) {
       const fb = await fetchFinMindFallback(missed[j]);
       if (fb) resolved[missed[j]] = fb;
@@ -321,7 +323,7 @@
 
     saveExtQuotes();
 
-    // 若已存持股之前沒填到股名（或寫著「台股 xxxx」），自動補齊真實中文股名
+    // 若已存持股之前缺中文股名，自動補齊並回寫雲端
     let namePatched = false;
     holdings.forEach(function (h) {
       const ext = externalQuotes[h.id];
@@ -339,16 +341,25 @@
       pushToCloud(false);
     }
 
-    refreshAllUi();
+    // 若表單正開著（使用者正在輸入），避免整張卡片重繪打斷游標
+    if (!showForm) {
+      refreshAllUi();
+    } else {
+      renderOverviewStrip();
+    }
+
     if (showMsg && typeof showToast === 'function') {
       const cnt = Object.keys(resolved).length;
-      showToast(cnt > 0 ? ('📊 已更新 ' + cnt + ' 檔真實持股最新現價與名稱！') : '暫無可更新的新報價，請稍後重試。', cnt > 0 ? 'success' : 'warn');
+      showToast(
+        cnt > 0 ? ('📊 已更新 ' + cnt + ' 檔真實持股最新現價與股名！') : '暫無可更新的新報價，請稍後重試。',
+        cnt > 0 ? 'success' : 'warn'
+      );
     }
     return resolved;
   }
 
   /**
-   * 掃描目前所有真實持股，幫「不在戰情室名單」或「快取已過期」的標的自動補抓現價
+   * 掃描所有真實持股，幫名單外或快取過期的標的自動補抓最新現價
    */
   async function fetchMissingHoldingQuotes(forceRefresh, showMsg) {
     if (!holdings.length || isFetchingQuotes) return;
@@ -375,7 +386,7 @@
   }
 
   /**
-   * 取得單檔真實持股的即時報價、預估淨損益與紀律燈號
+   * 計算單檔真實持股的即時現價、含稅費預估淨損益與出場紀律燈號
    */
   function evaluateHolding(h) {
     const s = (typeof stockMap !== 'undefined' && stockMap) ? stockMap[h.id] : null;
@@ -429,7 +440,13 @@
     const tp1 = safeNum(h.tp1, s && s.trade_plan ? s.trade_plan.take_profit_1 : 0);
     const ma10 = s ? safeNum(s.ma10, 0) : safeNum(ext && ext.ma10, 0);
 
-    let status = { code: 'HOLD', label: hasQuote ? '✅ 紀律續抱' : '⏳ 補抓現價中', cls: 'bg-slate-800 text-slate-300 border-slate-700', urgent: false };
+    let status = {
+      code: 'HOLD',
+      label: hasQuote ? '✅ 紀律續抱' : '⏳ 補抓現價中',
+      cls: 'bg-slate-800 text-slate-300 border-slate-700',
+      urgent: false
+    };
+
     if (hasQuote && sl > 0 && curPrice <= sl) {
       status = { code: 'SL', label: '🚨 觸及停損 (' + sl + ')', cls: 'bg-rose-500/20 text-rose-200 border-rose-500/60 font-bold', urgent: true };
     } else if (hasQuote && tp1 > 0 && curPrice >= tp1) {
@@ -469,7 +486,7 @@
     }
 
     syncState = 'syncing';
-    renderPaperHoldingsCard();
+    if (!showForm) renderPaperHoldingsCard();
 
     try {
       const sep = gasUrl.indexOf('?') !== -1 ? '&' : '?';
@@ -479,7 +496,7 @@
 
       if (!json || !json.ok || json.feature !== 'holdings' || !Array.isArray(json.items)) {
         syncState = 'local';
-        refreshAllUi();
+        if (!showForm) refreshAllUi();
         return;
       }
 
@@ -492,7 +509,7 @@
       holdings = json.items;
       saveLocal();
       syncState = 'synced';
-      refreshAllUi();
+      if (!showForm) refreshAllUi();
       fetchMissingHoldingQuotes(false, false);
 
       if (showMsg && typeof showToast === 'function') {
@@ -500,7 +517,7 @@
       }
     } catch (err) {
       syncState = 'local';
-      refreshAllUi();
+      if (!showForm) refreshAllUi();
       fetchMissingHoldingQuotes(false, false);
     }
   }
@@ -512,12 +529,12 @@
     const gasUrl = getGasEndpoint();
     if (!gasUrl) {
       syncState = 'local';
-      refreshAllUi();
+      if (!showForm) refreshAllUi();
       return false;
     }
 
     syncState = 'syncing';
-    renderPaperHoldingsCard();
+    if (!showForm) renderPaperHoldingsCard();
 
     try {
       const sep = gasUrl.indexOf('?') !== -1 ? '&' : '?';
@@ -529,24 +546,24 @@
       if (json && json.ok && json.feature === 'holdings') {
         lastSyncTs = Date.now();
         syncState = 'synced';
-        refreshAllUi();
+        if (!showForm) refreshAllUi();
         if (showMsg && typeof showToast === 'function') {
           showToast('☁️ 真實持股已同步至雲端（手機、電腦與 13:10 尾盤推播皆生效）', 'success');
         }
         return true;
       }
       syncState = 'local';
-      refreshAllUi();
+      if (!showForm) refreshAllUi();
       return false;
     } catch (err) {
       syncState = 'local';
-      refreshAllUi();
+      if (!showForm) refreshAllUi();
       return false;
     }
   }
 
   /**
-   * 渲染分頁 1（今日決策總覽）的精簡真實持股快報條（有持股時自動顯示）
+   * 渲染分頁 1（今日決策總覽）的真實持股快報條
    */
   function renderOverviewStrip() {
     const cloudStrip = document.getElementById('cloudQuickStrip');
@@ -579,8 +596,12 @@
     const totRet = totCost > 0 ? (totPnl / totCost) * 100 : 0;
 
     let alertBadge = '';
-    if (slCnt > 0) alertBadge += '<span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-rose-500/20 text-rose-200 border border-rose-500/55 animate-pulse">🚨 ' + slCnt + ' 檔觸停損</span>';
-    if (tpCnt > 0) alertBadge += '<span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/55">🎯 ' + tpCnt + ' 檔達停利</span>';
+    if (slCnt > 0) {
+      alertBadge += '<span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-rose-500/20 text-rose-200 border border-rose-500/55 animate-pulse">🚨 ' + slCnt + ' 檔觸停損</span>';
+    }
+    if (tpCnt > 0) {
+      alertBadge += '<span class="px-2 py-0.5 text-[11px] font-bold rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/55">🎯 ' + tpCnt + ' 檔達停利</span>';
+    }
 
     strip.innerHTML =
       '<div class="flex flex-wrap items-center gap-2 sm:gap-3 tabular-nums">' +
@@ -606,7 +627,6 @@
       panel.insertBefore(card, panel.firstChild);
     }
 
-    // 彙總計算
     let totCost = 0;
     let totMktVal = 0;
     let totPnl = 0;
@@ -631,7 +651,6 @@
       syncBadge = '<span class="text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700">💾 本機儲存（更新 GAS V3 可雲端同步）</span>';
     }
 
-    // 新增／編輯表單 HTML
     const editObj = editingUid ? holdings.find(function (x) { return x.uid === editingUid; }) : null;
     const formHtml = showForm ? (
       '<form id="twRealHoldingForm" class="bg-slate-950/95 border border-amber-500/40 rounded-xl p-3.5 space-y-3 text-xs">' +
@@ -641,7 +660,7 @@
         '</div>' +
         '<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">' +
           '<div>' +
-            '<label class="block text-slate-400 mb-1">股票代號 *</label>' +
+            '<label class="block text-slate-400 mb-1">股票／ETF 代號 *</label>' +
             '<input id="rhIdInput" type="text" required placeholder="如 2330, 00878, 00679B" value="' + escHtml(editObj ? editObj.id : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white font-mono focus:outline-none focus:border-amber-400" />' +
             '<div id="rhDetectHint" class="text-[10px] text-sky-300 mt-1 min-h-[14px]"></div>' +
           '</div>' +
@@ -650,24 +669,20 @@
             '<input id="rhNameInput" type="text" placeholder="自動抓取官方股名" value="' + escHtml(editObj ? editObj.name : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white focus:outline-none focus:border-amber-400" />' +
           '</div>' +
           '<div>' +
-            '<label class="block text-slate-400 mb-1">股名（輸入代號自動帶出）</label>' +
-            '<input id="rhNameInput" type="text" placeholder="自動填寫或自訂" value="' + escHtml(editObj ? editObj.name : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white focus:outline-none focus:border-amber-400" />' +
-          '</div>' +
-          '<div>' +
             '<label class="block text-slate-400 mb-1">持有股數 *（1張=1000股）</label>' +
             '<input id="rhSharesInput" type="number" required min="1" step="1" placeholder="例 1000 或 300" value="' + (editObj ? editObj.shares : 1000) + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white tabular-nums focus:outline-none focus:border-amber-400" />' +
           '</div>' +
           '<div>' +
             '<label class="block text-slate-400 mb-1">我的買進均價 (元) *</label>' +
-            '<input id="rhCostInput" type="number" required min="0.01" step="0.05" placeholder="例 76.5" value="' + (editObj ? editObj.avgCost : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white tabular-nums focus:outline-none focus:border-amber-400" />' +
+            '<input id="rhCostInput" type="number" required min="0.01" step="0.01" placeholder="例 22.85" value="' + (editObj ? editObj.avgCost : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white tabular-nums focus:outline-none focus:border-amber-400" />' +
           '</div>' +
           '<div>' +
             '<label class="block text-emerald-400 mb-1">絕對停損價 (元)</label>' +
-            '<input id="rhSlInput" type="number" min="0" step="0.05" placeholder="跌破推播提醒" value="' + (editObj && editObj.stopLoss ? editObj.stopLoss : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-emerald-300 tabular-nums focus:outline-none focus:border-emerald-400" />' +
+            '<input id="rhSlInput" type="number" min="0" step="0.01" placeholder="選填，跌破推播" value="' + (editObj && editObj.stopLoss ? editObj.stopLoss : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-emerald-300 tabular-nums focus:outline-none focus:border-emerald-400" />' +
           '</div>' +
           '<div>' +
             '<label class="block text-amber-300 mb-1">第一停利價 (元)</label>' +
-            '<input id="rhTpInput" type="number" min="0" step="0.05" placeholder="達標推播鎖利" value="' + (editObj && editObj.tp1 ? editObj.tp1 : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-amber-200 tabular-nums focus:outline-none focus:border-amber-400" />' +
+            '<input id="rhTpInput" type="number" min="0" step="0.01" placeholder="選填，達標推播" value="' + (editObj && editObj.tp1 ? editObj.tp1 : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-amber-200 tabular-nums focus:outline-none focus:border-amber-400" />' +
           '</div>' +
           '<div>' +
             '<label class="block text-slate-400 mb-1">買進日期</label>' +
@@ -675,17 +690,36 @@
           '</div>' +
           '<div>' +
             '<label class="block text-slate-400 mb-1">備註（選填）</label>' +
-            '<input id="rhNoteInput" type="text" maxlength="40" placeholder="例：先買半倉試單" value="' + escHtml(editObj ? editObj.note : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white focus:outline-none focus:border-amber-400" />' +
+            '<input id="rhNoteInput" type="text" maxlength="40" placeholder="例：長期存股 / 半倉試單" value="' + escHtml(editObj ? editObj.note : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-white focus:outline-none focus:border-amber-400" />' +
           '</div>' +
         '</div>' +
         '<div class="flex flex-wrap items-center justify-between gap-2 pt-1">' +
-          '<span class="text-[11px] text-slate-400">💡 輸入代號後會自動帶入戰情室建議停損與停利價，您也可自行修改。</span>' +
+          '<span class="text-[11px] text-slate-400">💡 支援全台灣上市櫃與所有 ETF（含 00878、00679B 等），輸入代碼 0.5 秒自動抓中文股名與最新價。</span>' +
           '<button type="submit" class="px-4 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold transition">' + (editObj ? '💾 儲存修改並同步雲端' : '✅ 存入真實持股並同步雲端') + '</button>' +
         '</div>' +
       '</form>'
     ) : '';
 
-    // 持股表格內容
+    const kpiHtml =
+      '<div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs tabular-nums">' +
+        '<div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3">' +
+          '<div class="text-[11px] text-slate-400">總投入成本（含手續費）</div>' +
+          '<div class="text-base font-extrabold text-white mt-1">' + fmtMoney(totCost) + '</div>' +
+        '</div>' +
+        '<div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3">' +
+          '<div class="text-[11px] text-slate-400">目前估算總市值</div>' +
+          '<div class="text-base font-extrabold text-sky-300 mt-1">' + fmtMoney(totMktVal) + '</div>' +
+        '</div>' +
+        '<div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3">' +
+          '<div class="text-[11px] text-slate-400">預估淨損益（含稅費）</div>' +
+          '<div class="text-base font-extrabold mt-1 ' + twColor(totPnl) + '">' + fmtMoney(totPnl) + ' <span class="text-xs">(' + fmtSign(totRet, 2, '%') + ')</span></div>' +
+        '</div>' +
+        '<div class="bg-slate-950/90 border border-slate-800 rounded-xl p-3">' +
+          '<div class="text-[11px] text-slate-400">真實持股檔數</div>' +
+          '<div class="text-base font-extrabold text-amber-300 mt-1">' + holdings.length + ' 檔</div>' +
+        '</div>' +
+      '</div>';
+
     const rowsHtml = evaluated.length
       ? evaluated.map(function (item) {
           const h = item.h;
@@ -708,7 +742,7 @@
                 (ev.hasQuote
                   ? ('<strong class="text-white">' + (ev.isLive ? '<span class="text-red-400 mr-0.5">●</span>' : '') + ev.curPrice + '</strong>' +
                     (ev.dayPct !== null ? '<div class="text-[10px] ' + twColor(ev.dayPct) + '">日 ' + fmtSign(ev.dayPct, 2, '%') + '</div>' : ''))
-                  : '<span class="text-amber-400 text-[11px]">待抓現價</span>') +
+                  : '<span class="text-amber-400 text-[11px]">補抓現價中</span>') +
               '</td>' +
               '<td class="py-2.5 px-3 text-right tabular-nums text-xs">' +
                 '<span class="text-emerald-400">' + (ev.sl || '-') + '</span> / ' +
@@ -746,6 +780,32 @@
             (isCollapsed ? '展開 ▾' : '收合 ▴') +
           '</button>' +
         '</div>' +
+      '</div>' +
+      (isCollapsed ? '' : (
+        formHtml +
+        kpiHtml +
+        '<div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950/65">' +
+          '<table class="w-full text-left border-collapse">' +
+            '<thead>' +
+              '<tr class="bg-slate-950/90 border-b border-slate-800 text-[11px] text-slate-400">' +
+                '<th class="py-2.5 px-3">股票 / 買進日</th>' +
+                '<th class="py-2.5 px-3 text-right">股數 / 張數</th>' +
+                '<th class="py-2.5 px-3 text-right">均價 → 現價</th>' +
+                '<th class="py-2.5 px-3 text-right">停損 / TP1 / 10MA</th>' +
+                '<th class="py-2.5 px-3 text-right">預估淨損益 / 報酬</th>' +
+                '<th class="py-2.5 px-3">尾盤紀律燈號</th>' +
+                '<th class="py-2.5 px-3 text-right">管理</th>' +
+              '</tr>' +
+            '</thead>' +
+            '<tbody class="divide-y divide-slate-800/70 text-xs sm:text-sm">' + rowsHtml + '</tbody>' +
+          '</table>' +
+        '</div>'
+      ));
+  }
+
+  /**
+   * 僅在使用者未手動覆寫時自動填入欄位值（避免打亂使用者手輸內容）
+   */
   function setAutoInputValue(inputEl, newVal, forCode) {
     if (!inputEl || newVal === '' || newVal === null || newVal === undefined) return;
     const prevAuto = inputEl.dataset.autoVal || '';
@@ -758,7 +818,7 @@
   }
 
   /**
-   * 輸入任意台股或 ETF 代碼時：三層自動偵測（戰情室名單 -> 全台股快取 -> GAS / FinMind 即時查名與查價）
+   * 輸入任意台股或 ETF 代碼時：三層自動偵測（戰情室名單 → 全台股名錄 → GAS / FinMind）
    */
   function autoFillStockFields(rawId) {
     const sid = String(rawId || '').trim().toUpperCase();
@@ -773,7 +833,6 @@
       lookupTimer = null;
     }
 
-    // 1. 先從戰情室名單 (stockMap) 或全台股 2,000+ 快取名錄立即帶出
     const s = (typeof stockMap !== 'undefined' && stockMap) ? stockMap[sid] : null;
     const localMeta = lookupCatalogLocal(sid);
     const cachedExt = externalQuotes[sid] || null;
@@ -794,23 +853,23 @@
     if (localMeta && localMeta.name) {
       setAutoInputValue(nameInp, localMeta.name, sid);
     }
+
     if (cachedExt && safeNum(cachedExt.price) > 0) {
-      if (cachedExt.name) setAutoInputValue(nameInp, cachedExt.name, sid);
+      const displayName = cachedExt.name || (localMeta && localMeta.name) || '';
+      if (displayName) setAutoInputValue(nameInp, displayName, sid);
       setAutoInputValue(costInp, cachedExt.price, sid);
-      if (hintEl) {
-        hintEl.textContent = '✅ 已偵測：' + sid + ' ' + (cachedExt.name || (localMeta && localMeta.name) || '') + '｜最新價 ' + cachedExt.price;
-      }
+      if (hintEl) hintEl.textContent = '✅ 已偵測：' + sid + ' ' + displayName + '｜最新價 ' + cachedExt.price;
       return;
     }
 
-    // 2. 不在戰情室名單：防抖 350ms 後自動呼叫 GAS / FinMind 抓官方中文名與最新現價
     if (hintEl) {
       hintEl.textContent = '⏳ 正在自動查詢 ' + sid + (localMeta && localMeta.name ? ' (' + localMeta.name + ')' : '') + ' 最新報價...';
     }
+
     const mySeq = ++lookupSeq;
     lookupTimer = setTimeout(async function () {
       const resMap = await fetchExternalQuotes([sid], false);
-      if (mySeq !== lookupSeq) return; // 使用者已改打其他代碼，忽略舊回應
+      if (mySeq !== lookupSeq) return;
 
       const curInput = document.getElementById('rhIdInput');
       if (!curInput || String(curInput.value || '').trim().toUpperCase() !== sid) return;
@@ -857,27 +916,7 @@
     btn.textContent = held ? '💼 已在真實庫存（加碼）' : '💼 記為真實持股';
   }
 
-  function autoFillStockFields(rawId) {
-    const sid = String(rawId || '').trim().toUpperCase();
-    const s = (typeof stockMap !== 'undefined' && stockMap) ? stockMap[sid] : null;
-    if (!s) return;
-
-    const nameInp = document.getElementById('rhNameInput');
-    const costInp = document.getElementById('rhCostInput');
-    const slInp = document.getElementById('rhSlInput');
-    const tpInp = document.getElementById('rhTpInput');
-
-    if (nameInp && !nameInp.value.trim()) nameInp.value = s.name || '';
-    if (costInp && !costInp.value) {
-      const q = (typeof getDisplayQuote === 'function') ? getDisplayQuote(s) : { price: s.close };
-      costInp.value = q.price || s.close || '';
-    }
-    if (slInp && !slInp.value && s.trade_plan && s.trade_plan.stop_loss) slInp.value = s.trade_plan.stop_loss;
-    if (tpInp && !tpInp.value && s.trade_plan && s.trade_plan.take_profit_1) tpInp.value = s.trade_plan.take_profit_1;
-  }
-
   function openQuickLogFromCommand(sid) {
-    const s = (typeof stockMap !== 'undefined' && stockMap) ? stockMap[sid] : null;
     editingUid = null;
     showForm = true;
     isCollapsed = false;
@@ -885,19 +924,9 @@
     renderPaperHoldingsCard();
 
     const idInp = document.getElementById('rhIdInput');
-    const nameInp = document.getElementById('rhNameInput');
-    const costInp = document.getElementById('rhCostInput');
-    const slInp = document.getElementById('rhSlInput');
-    const tpInp = document.getElementById('rhTpInput');
-
     if (idInp) idInp.value = sid;
-    if (s) {
-      const q = (typeof getDisplayQuote === 'function') ? getDisplayQuote(s) : { price: s.close };
-      if (nameInp) nameInp.value = s.name || '';
-      if (costInp) costInp.value = q.price || s.close || '';
-      if (slInp && s.trade_plan) slInp.value = s.trade_plan.stop_loss || '';
-      if (tpInp && s.trade_plan) tpInp.value = s.trade_plan.take_profit_1 || '';
-    }
+    autoFillStockFields(sid);
+
     const card = document.getElementById('twRealHoldingsCard');
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -906,7 +935,9 @@
     e.preventDefault();
     const id = String((document.getElementById('rhIdInput') || {}).value || '').trim().toUpperCase();
     if (!STOCK_ID_RE.test(id)) {
-      if (typeof showToast === 'function') showToast('請輸入正確的台股或 ETF 代號（如 2330、00878、00679B）', 'warn');
+      if (typeof showToast === 'function') {
+        showToast('請輸入正確的台股或 ETF 代號（如 2330、00878、00679B）', 'warn');
+      }
       return;
     }
 
@@ -918,6 +949,7 @@
       (ext && ext.name ? ext.name : '') ||
       (localMeta && localMeta.name ? localMeta.name : '') ||
       ('台股 ' + id);
+
     const shares = Math.max(1, Math.round(safeNum((document.getElementById('rhSharesInput') || {}).value, 1000)));
     const avgCost = safeNum((document.getElementById('rhCostInput') || {}).value, 0);
     if (avgCost <= 0) {
@@ -932,8 +964,32 @@
     const market = (s && s.market_type === 'otc')
       ? 'otc'
       : ((localMeta && localMeta.market === 'otc') ? 'otc' : 'tse');
+
+    if (editingUid) {
+      const target = holdings.find(function (x) { return x.uid === editingUid; });
+      if (target) {
+        target.id = id;
+        target.name = name;
+        target.market = market;
+        target.shares = shares;
+        target.avgCost = avgCost;
+        target.stopLoss = stopLoss;
+        target.tp1 = tp1;
+        target.buyDate = buyDate;
+        target.note = note;
+      }
+    } else {
+      holdings.unshift({
         uid: 'rh_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5),
-        id: id, name: name, market: market, shares: shares, avgCost: avgCost, stopLoss: stopLoss, tp1: tp1, buyDate: buyDate, note: note
+        id: id,
+        name: name,
+        market: market,
+        shares: shares,
+        avgCost: avgCost,
+        stopLoss: stopLoss,
+        tp1: tp1,
+        buyDate: buyDate,
+        note: note
       });
     }
 
@@ -964,6 +1020,10 @@
         showForm = !showForm;
         isCollapsed = false;
         renderPaperHoldingsCard();
+        if (showForm) {
+          const inp = document.getElementById('rhIdInput');
+          if (inp) inp.focus();
+        }
         return;
       }
 
@@ -1078,7 +1138,7 @@
       const origPaper = window.renderPaperTab;
       window.renderPaperTab = function () {
         origPaper.apply(this, arguments);
-        renderPaperHoldingsCard();
+        if (!showForm) renderPaperHoldingsCard();
       };
     }
     if (typeof window.renderCommandTab === 'function') {
