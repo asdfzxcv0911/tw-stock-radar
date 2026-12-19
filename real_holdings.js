@@ -143,6 +143,72 @@
     return '';
   }
 
+  function posNum(v, fb) {
+    const n = Number(v);
+    return (Number.isFinite(n) && n > 0) ? n : (fb || 0);
+  }
+
+  function roundTick(p) {
+    if (typeof window.roundTwTick === 'function') return window.roundTwTick(p);
+    if (!p || p <= 0 || !Number.isFinite(p)) return 0;
+    const step = p < 10 ? 0.01 : (p < 50 ? 0.05 : (p < 100 ? 0.1 : (p < 500 ? 0.5 : (p < 1000 ? 1 : 5))));
+    return Number((Math.round(p / step) * step).toFixed(2));
+  }
+
+  /**
+   * 依近 30 日歷史 K 線以與戰情室相同之紀律公式，計算 10MA、絕對停損與第一停利價
+   */
+  function calcDisciplineLevels(rows, refClose) {
+    if (!Array.isArray(rows) || rows.length < 5) {
+      return { ma10: 0, stopLoss: 0, tp1: 0 };
+    }
+    const last = rows[rows.length - 1];
+    const close = posNum(refClose, safeNum(last.close, 0));
+    if (close <= 0) return { ma10: 0, stopLoss: 0, tp1: 0 };
+
+    // 1. 計算 10MA
+    const tail10 = rows.slice(-10);
+    const ma10 = Number((tail10.reduce(function (acc, r) { return acc + safeNum(r.close, 0); }, 0) / tail10.length).toFixed(2));
+
+    // 2. 計算 14 日真實波幅 ATR14
+    const trs = [];
+    for (let i = 0; i < rows.length; i++) {
+      const h = safeNum(rows[i].max, safeNum(rows[i].close, close));
+      const l = safeNum(rows[i].min, safeNum(rows[i].close, close));
+      const prevC = i > 0 ? safeNum(rows[i - 1].close, close) : safeNum(rows[i].open, close);
+      trs.push(Math.max(h - l, Math.abs(h - prevC), Math.abs(l - prevC)));
+    }
+    const tr14 = trs.slice(-14);
+    const rawAtr = tr14.reduce(function (a, b) { return a + b; }, 0) / tr14.length;
+    const atr14 = rawAtr > 0 ? rawAtr : (close * 0.025);
+
+    // 3. 計算近 20 日前高壓力
+    const tail20 = rows.slice(-20);
+    let prev20H = close;
+    tail20.forEach(function (r) {
+      const h = safeNum(r.max, safeNum(r.close, 0));
+      if (h > prev20H) prev20H = h;
+    });
+
+    // 4. 比照戰情室 ensureTradePlan 計算絕對停損價與第一停利價（風報比至少 1:2）
+    const rawStop = Math.min(ma10 * 0.985, close - 1.8 * atr14);
+    let stopLoss = roundTick(Math.max(close * 0.925, Math.min(rawStop, close * 0.96)));
+    let entryLow = roundTick(Math.max(ma10, close - 0.5 * atr14));
+    let entryHigh = roundTick(close + 0.3 * atr14);
+    if (entryLow > entryHigh) {
+      const tmp = entryLow;
+      entryLow = entryHigh;
+      entryHigh = tmp;
+    }
+    if (stopLoss >= entryLow) stopLoss = roundTick(entryLow * 0.94);
+
+    const refEntry = (entryLow + entryHigh) / 2;
+    const risk = Math.max(refEntry - stopLoss, close * 0.03);
+    const tp1 = roundTick(Math.max(refEntry + risk * 2, prev20H * 1.06));
+
+    return { ma10: ma10, stopLoss: stopLoss, tp1: tp1 };
+  }
+
   /**
    * 從戰情室名單或 stock_search.js 已快取的全台股 2,000+ 名錄查詢股名與市場別
    */
@@ -180,27 +246,32 @@
   }
 
   /**
-   * 備援：向 FinMind 查詢單檔最新收盤價、10MA 與官方中文股名
+   * 向 FinMind 補抓單檔近 50 天歷史價量，精算 10MA、絕對停損、第一停利與官方股名
    */
   async function fetchFinMindFallback(sid) {
     const code = String(sid || '').trim().toUpperCase();
     const token = getFinMindToken();
     const tokQs = token ? '&token=' + encodeURIComponent(token) : '';
     const startDt = new Date();
-    startDt.setDate(startDt.getDate() - 38);
+    startDt.setDate(startDt.getDate() - 52);
     const startStr = startDt.toISOString().slice(0, 10);
     const base = 'https://api.finmindtrade.com/api/v4/data';
+
+    const prevExt = externalQuotes[code] || {};
+    const hasFreshGasPrice = prevExt.fromGas && posNum(prevExt.price) > 0 && (Date.now() - (prevExt.ts || 0) < 120000);
 
     let price = 0;
     let changePct = 0;
     let ma10 = 0;
-    let name = '';
-    let market = 'tse';
+    let stopLoss = 0;
+    let tp1 = 0;
+    let name = prevExt.name || '';
+    let market = prevExt.market || 'tse';
 
     const localMeta = lookupCatalogLocal(code);
     if (localMeta) {
-      name = localMeta.name || '';
-      market = localMeta.market || 'tse';
+      if (!name) name = localMeta.name || '';
+      market = localMeta.market || market;
     }
 
     try {
@@ -208,18 +279,22 @@
       if (pRes.ok) {
         const pJson = await pRes.json();
         if (pJson && pJson.status === 200 && Array.isArray(pJson.data) && pJson.data.length > 0) {
-          const rows = pJson.data.sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
-          const last = rows[rows.length - 1];
-          const prev = rows.length >= 2 ? rows[rows.length - 2] : last;
-          price = safeNum(last.close, 0);
-          const prevC = safeNum(prev.close, price);
-          if (price > 0 && prevC > 0) {
-            changePct = Number((((price - prevC) / prevC) * 100).toFixed(2));
-          }
-          const tail10 = rows.slice(-10);
-          if (tail10.length >= 5) {
-            const sum = tail10.reduce(function (acc, r) { return acc + safeNum(r.close, 0); }, 0);
-            ma10 = Number((sum / tail10.length).toFixed(2));
+          const rows = pJson.data
+            .filter(function (r) { return safeNum(r.close) > 0; })
+            .sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
+          if (rows.length > 0) {
+            const last = rows[rows.length - 1];
+            const prev = rows.length >= 2 ? rows[rows.length - 2] : last;
+            price = safeNum(last.close, 0);
+            const prevC = safeNum(prev.close, price);
+            if (price > 0 && prevC > 0) {
+              changePct = Number((((price - prevC) / prevC) * 100).toFixed(2));
+            }
+            const refPx = hasFreshGasPrice ? safeNum(prevExt.price, price) : price;
+            const lv = calcDisciplineLevels(rows, refPx);
+            ma10 = lv.ma10;
+            stopLoss = lv.stopLoss;
+            tp1 = lv.tp1;
           }
         }
       }
@@ -239,17 +314,24 @@
       } catch (e) {}
     }
 
-    if (price > 0 || name) {
-      const prevExt = externalQuotes[code] || {};
+    const finalPrice = hasFreshGasPrice ? safeNum(prevExt.price) : (price > 0 ? price : safeNum(prevExt.price, 0));
+    const finalSl = stopLoss > 0 ? stopLoss : (posNum(prevExt.stopLoss) || (finalPrice > 0 ? roundTick(finalPrice * 0.93) : 0));
+    const finalTp1 = tp1 > 0 ? tp1 : (posNum(prevExt.tp1) || (finalPrice > 0 ? roundTick(finalPrice * 1.14) : 0));
+
+    if (finalPrice > 0 || name || ma10 > 0) {
       externalQuotes[code] = {
-        price: price > 0 ? price : safeNum(prevExt.price, 0),
+        price: finalPrice,
         name: name || prevExt.name || '',
-        changePct: price > 0 ? changePct : safeNum(prevExt.changePct, 0),
+        changePct: hasFreshGasPrice ? safeNum(prevExt.changePct, 0) : (price > 0 ? changePct : safeNum(prevExt.changePct, 0)),
         ma10: ma10 > 0 ? ma10 : safeNum(prevExt.ma10, 0),
+        stopLoss: finalSl,
+        tp1: finalTp1,
         market: market || prevExt.market || 'tse',
-        isLive: false,
-        time: '',
-        ts: Date.now()
+        isLive: hasFreshGasPrice ? !!prevExt.isLive : false,
+        fromGas: hasFreshGasPrice,
+        time: hasFreshGasPrice ? String(prevExt.time || '') : '',
+        ts: Date.now(),
+        levelsTs: ma10 > 0 ? Date.now() : (prevExt.levelsTs || 0)
       };
       saveExtQuotes();
       return externalQuotes[code];
@@ -258,7 +340,7 @@
   }
 
   /**
-   * 批次向 GAS 轉接站（備援 FinMind）補抓「不在戰情室名單內」股票的名稱與現價
+   * 批次向 GAS 轉接站抓最新價名，並對名單外標的自動向 FinMind 補算 10MA、停損與停利價
    */
   async function fetchExternalQuotes(idList, showMsg) {
     const ids = Array.from(new Set(
@@ -270,7 +352,8 @@
 
     const gasUrl = getGasEndpoint();
     const resolved = {};
-    const missed = [];
+    const needFinMind = new Set();
+    const now = Date.now();
 
     if (gasUrl) {
       for (let i = 0; i < ids.length; i += 25) {
@@ -293,10 +376,14 @@
                 name: qName,
                 changePct: safeNum(q.change_pct, 0),
                 ma10: safeNum(prevExt.ma10, 0),
+                stopLoss: safeNum(prevExt.stopLoss, 0),
+                tp1: safeNum(prevExt.tp1, 0),
                 market: (localMeta && localMeta.market) || prevExt.market || 'tse',
                 isLive: (typeof liveMode !== 'undefined' && !!liveMode),
+                fromGas: true,
                 time: String(q.time || ''),
-                ts: Date.now()
+                ts: Date.now(),
+                levelsTs: prevExt.levelsTs || 0
               };
               externalQuotes[cid] = rec;
               resolved[cid] = rec;
@@ -304,21 +391,34 @@
                 liveQuotes[cid] = q;
               }
             } else {
-              missed.push(cid);
+              needFinMind.add(cid);
             }
           });
         } catch (err) {
-          chunk.forEach(function (cid) { missed.push(cid); });
+          chunk.forEach(function (cid) { needFinMind.add(cid); });
         }
       }
     } else {
-      ids.forEach(function (cid) { missed.push(cid); });
+      ids.forEach(function (cid) { needFinMind.add(cid); });
     }
 
-    // GAS 沒回傳的標的，自動備援向 FinMind 查詢
-    for (let j = 0; j < missed.length; j++) {
-      const fb = await fetchFinMindFallback(missed[j]);
-      if (fb) resolved[missed[j]] = fb;
+    // 凡不在戰情室名單內、且尚未算過今日 10MA / 停損 / 停利的標的，一律向 FinMind 補齊技術位階
+    ids.forEach(function (cid) {
+      const inMap = (typeof stockMap !== 'undefined' && stockMap && !!stockMap[cid]);
+      if (inMap) return;
+      const ext = externalQuotes[cid];
+      const hasFreshLevels = ext && posNum(ext.ma10) > 0 && posNum(ext.stopLoss) > 0 && posNum(ext.tp1) > 0 &&
+        (now - (ext.levelsTs || 0) < 6 * 60 * 60 * 1000);
+      if (!hasFreshLevels) needFinMind.add(cid);
+    });
+
+    const fmList = Array.from(needFinMind);
+    for (let j = 0; j < fmList.length; j++) {
+      const fb = await fetchFinMindFallback(fmList[j]);
+      if (fb) resolved[fmList[j]] = fb;
+      if (j < fmList.length - 1) {
+        await new Promise(function (r) { setTimeout(r, 200); });
+      }
     }
 
     saveExtQuotes();
@@ -351,7 +451,7 @@
     if (showMsg && typeof showToast === 'function') {
       const cnt = Object.keys(resolved).length;
       showToast(
-        cnt > 0 ? ('📊 已更新 ' + cnt + ' 檔真實持股最新現價與股名！') : '暫無可更新的新報價，請稍後重試。',
+        cnt > 0 ? ('📊 已更新 ' + cnt + ' 檔真實持股最新現價、10MA 與停損停利！') : '暫無可更新的新報價，請稍後重試。',
         cnt > 0 ? 'success' : 'warn'
       );
     }
@@ -359,7 +459,7 @@
   }
 
   /**
-   * 掃描所有真實持股，幫名單外或快取過期的標的自動補抓最新現價
+   * 掃描所有真實持股，幫名單外或缺少 10MA/停損停利/快取過期的標的自動補抓
    */
   async function fetchMissingHoldingQuotes(forceRefresh, showMsg) {
     if (!holdings.length || isFetchingQuotes) return;
@@ -370,9 +470,11 @@
         if (forceRefresh) return true;
         const inMap = (typeof stockMap !== 'undefined' && stockMap && !!stockMap[h.id]);
         const ext = externalQuotes[h.id];
-        const hasFreshExt = ext && safeNum(ext.price) > 0 && (now - (ext.ts || 0) < 3 * 60 * 1000);
+        const hasFreshExt = ext && posNum(ext.price) > 0 && (now - (ext.ts || 0) < 3 * 60 * 1000);
+        const hasFreshLevels = ext && posNum(ext.ma10) > 0 && posNum(ext.stopLoss) > 0 && posNum(ext.tp1) > 0 &&
+          (now - (ext.levelsTs || 0) < 6 * 60 * 60 * 1000);
         const missingName = !h.name || h.name === '台股 ' + h.id || h.name === h.id;
-        return (!inMap && !hasFreshExt) || missingName;
+        return (!inMap && (!hasFreshExt || !hasFreshLevels)) || missingName;
       })
       .map(function (h) { return h.id; });
 
@@ -436,9 +538,9 @@
     const netPnl = hasQuote ? (netValue - totalCost) : 0;
     const retPct = (hasQuote && totalCost > 0) ? (netPnl / totalCost) * 100 : 0;
 
-    const sl = safeNum(h.stopLoss, s && s.trade_plan ? s.trade_plan.stop_loss : 0);
-    const tp1 = safeNum(h.tp1, s && s.trade_plan ? s.trade_plan.take_profit_1 : 0);
-    const ma10 = s ? safeNum(s.ma10, 0) : safeNum(ext && ext.ma10, 0);
+    const sl = posNum(h.stopLoss, posNum(s && s.trade_plan ? s.trade_plan.stop_loss : 0, posNum(ext && ext.stopLoss, 0)));
+    const tp1 = posNum(h.tp1, posNum(s && s.trade_plan ? s.trade_plan.take_profit_1 : 0, posNum(ext && ext.tp1, 0)));
+    const ma10 = posNum(s ? s.ma10 : 0, posNum(ext && ext.ma10, 0));
 
     let status = {
       code: 'HOLD',
@@ -652,6 +754,9 @@
     }
 
     const editObj = editingUid ? holdings.find(function (x) { return x.uid === editingUid; }) : null;
+    const editEv = editObj ? evaluateHolding(editObj) : null;
+    const editSlVal = editObj ? (posNum(editObj.stopLoss) || (editEv ? editEv.sl : 0)) : 0;
+    const editTpVal = editObj ? (posNum(editObj.tp1) || (editEv ? editEv.tp1 : 0)) : 0;
     const formHtml = showForm ? (
       '<form id="twRealHoldingForm" class="bg-slate-950/95 border border-amber-500/40 rounded-xl p-3.5 space-y-3 text-xs">' +
         '<div class="flex items-center justify-between">' +
@@ -678,7 +783,11 @@
           '</div>' +
           '<div>' +
             '<label class="block text-emerald-400 mb-1">絕對停損價 (元)</label>' +
-            '<input id="rhSlInput" type="number" min="0" step="0.01" placeholder="選填，跌破推播" value="' + (editObj && editObj.stopLoss ? editObj.stopLoss : '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-emerald-300 tabular-nums focus:outline-none focus:border-emerald-400" />' +
+            '<input id="rhSlInput" type="number" min="0" step="0.01" placeholder="輸入代號自動算停損" value="' + (editSlVal || '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-emerald-300 tabular-nums focus:outline-none focus:border-emerald-400" />' +
+          '</div>' +
+          '<div>' +
+            '<label class="block text-amber-300 mb-1">第一停利價 (元)</label>' +
+            '<input id="rhTpInput" type="number" min="0" step="0.01" placeholder="輸入代號自動算停利" value="' + (editTpVal || '') + '" class="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded-lg text-amber-200 tabular-nums focus:outline-none focus:border-amber-400" />' +
           '</div>' +
           '<div>' +
             '<label class="block text-amber-300 mb-1">第一停利價 (元)</label>' +
@@ -854,16 +963,25 @@
       setAutoInputValue(nameInp, localMeta.name, sid);
     }
 
-    if (cachedExt && safeNum(cachedExt.price) > 0) {
+    const hasCompleteExt = cachedExt && posNum(cachedExt.price) > 0 && posNum(cachedExt.ma10) > 0 &&
+      posNum(cachedExt.stopLoss) > 0 && posNum(cachedExt.tp1) > 0 &&
+      (Date.now() - (cachedExt.levelsTs || 0) < 6 * 60 * 60 * 1000);
+
+    if (hasCompleteExt) {
       const displayName = cachedExt.name || (localMeta && localMeta.name) || '';
       if (displayName) setAutoInputValue(nameInp, displayName, sid);
       setAutoInputValue(costInp, cachedExt.price, sid);
-      if (hintEl) hintEl.textContent = '✅ 已偵測：' + sid + ' ' + displayName + '｜最新價 ' + cachedExt.price;
+      setAutoInputValue(slInp, cachedExt.stopLoss, sid);
+      setAutoInputValue(tpInp, cachedExt.tp1, sid);
+      if (hintEl) {
+        hintEl.textContent = '✅ 已偵測：' + sid + ' ' + displayName +
+          '｜價 ' + cachedExt.price + '｜10MA ' + cachedExt.ma10 + '｜損 ' + cachedExt.stopLoss + '｜利 ' + cachedExt.tp1;
+      }
       return;
     }
 
     if (hintEl) {
-      hintEl.textContent = '⏳ 正在自動查詢 ' + sid + (localMeta && localMeta.name ? ' (' + localMeta.name + ')' : '') + ' 最新報價...';
+      hintEl.textContent = '⏳ 正在查詢 ' + sid + (localMeta && localMeta.name ? ' (' + localMeta.name + ')' : '') + ' 現價、10MA 與停損停利...';
     }
 
     const mySeq = ++lookupSeq;
@@ -878,18 +996,26 @@
       const latestHint = document.getElementById('rhDetectHint');
       const nInp = document.getElementById('rhNameInput');
       const cInp = document.getElementById('rhCostInput');
+      const sInp = document.getElementById('rhSlInput');
+      const tInp = document.getElementById('rhTpInput');
 
       if (info && (info.name || info.price > 0)) {
         const finalName = info.name || (localMeta && localMeta.name) || '';
         if (finalName) setAutoInputValue(nInp, finalName, sid);
-        if (info.price > 0) setAutoInputValue(cInp, info.price, sid);
+        if (posNum(info.price) > 0) setAutoInputValue(cInp, info.price, sid);
+        if (posNum(info.stopLoss) > 0) setAutoInputValue(sInp, info.stopLoss, sid);
+        if (posNum(info.tp1) > 0) setAutoInputValue(tInp, info.tp1, sid);
         if (latestHint) {
-          latestHint.textContent = '✅ 已抓到：' + sid + ' ' + finalName + (info.price > 0 ? '｜最新價 ' + info.price : '');
+          latestHint.textContent = '✅ 已抓到：' + sid + ' ' + finalName +
+            (posNum(info.price) > 0 ? '｜價 ' + info.price : '') +
+            (posNum(info.ma10) > 0 ? '｜10MA ' + info.ma10 : '') +
+            (posNum(info.stopLoss) > 0 ? '｜損 ' + info.stopLoss : '') +
+            (posNum(info.tp1) > 0 ? '｜利 ' + info.tp1 : '');
         }
       } else if (latestHint) {
         latestHint.textContent = (localMeta && localMeta.name)
-          ? ('⚠️ 已帶出股名 ' + localMeta.name + '，暫無即時報價（存檔後會自動補抓）')
-          : '⚠️ 查無此代號報價，請確認代碼是否正確或手動填寫股名';
+          ? ('⚠️ 已帶出股名 ' + localMeta.name + '，暫無歷史報價（存檔後會自動重試補抓）')
+          : '⚠️ 查無此代號報價，請確認代碼是否正確或手動填寫';
       }
     }, 350);
   }
@@ -957,8 +1083,8 @@
       return;
     }
 
-    const stopLoss = safeNum((document.getElementById('rhSlInput') || {}).value, s && s.trade_plan ? s.trade_plan.stop_loss : 0);
-    const tp1 = safeNum((document.getElementById('rhTpInput') || {}).value, s && s.trade_plan ? s.trade_plan.take_profit_1 : 0);
+    const stopLoss = posNum((document.getElementById('rhSlInput') || {}).value, posNum(s && s.trade_plan ? s.trade_plan.stop_loss : 0, posNum(ext && ext.stopLoss, 0)));
+    const tp1 = posNum((document.getElementById('rhTpInput') || {}).value, posNum(s && s.trade_plan ? s.trade_plan.take_profit_1 : 0, posNum(ext && ext.tp1, 0)));
     const buyDate = String((document.getElementById('rhDateInput') || {}).value || getTodayStr()).slice(0, 10);
     const note = String((document.getElementById('rhNoteInput') || {}).value || '').trim().slice(0, 40);
     const market = (s && s.market_type === 'otc')
