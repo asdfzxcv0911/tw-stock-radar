@@ -1,8 +1,8 @@
-name: Daily Morning Market Brief (08:15 CST)
+name: Daily Morning Market Brief (07:37 CST)
 
 on:
   schedule:
-    - cron: '15 0 * * 1-5'
+    - cron: '37 23 * * 0-4'
   workflow_dispatch:
 
 jobs:
@@ -20,7 +20,7 @@ jobs:
       - name: Install requests
         run: pip install requests
 
-      - name: Send 08:15 Morning Telegram Brief
+      - name: Send Morning Telegram Brief
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
