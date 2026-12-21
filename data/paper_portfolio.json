@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "started_at": "2026-12-18",
-  "last_processed_date": "2026-12-18",
-  "updated_at": "2026-12-18 23:45:05",
+  "last_processed_date": "2026-12-21",
+  "updated_at": "2026-12-21 16:52:23",
   "config": {
     "initial_capital": 1000000.0,
     "fee_discount": 0.28,
@@ -11,9 +11,8 @@
     "benchmark_id": "0050",
     "benchmark_start_price": 90.0
   },
-  "cash": 1000000.0,
-  "holdings": [],
-  "pending_orders": [
+  "cash": 801741.0,
+  "holdings": [
     {
       "id": "9939",
       "name": "宏全",
@@ -22,12 +21,18 @@
       ],
       "is_dark_horse": true,
       "signal_date": "2026-12-18",
-      "score": 92,
-      "ref_close": 131.5,
-      "entry_low": 130.0,
-      "entry_high": 132.5,
+      "entry_date": "2026-12-21",
+      "entry_price": 133.5,
+      "shares": 1100,
+      "buy_fee": 59.0,
       "stop_loss": 122.5,
-      "take_profit_1": 149.0
+      "take_profit_1": 149.0,
+      "trailing_stop": 125.5,
+      "tp1_hit": false,
+      "last_price": 135.0,
+      "last_date": "2026-12-21",
+      "unrealized_pnl": 1591.0,
+      "unrealized_pct": 1.12
     },
     {
       "id": "2002",
@@ -37,31 +42,64 @@
       ],
       "is_dark_horse": true,
       "signal_date": "2026-12-18",
-      "score": 78,
-      "ref_close": 17.5,
-      "entry_low": 17.3,
-      "entry_high": 17.6,
+      "entry_date": "2026-12-21",
+      "entry_price": 17.7,
+      "shares": 2900,
+      "buy_fee": 20.0,
       "stop_loss": 16.8,
-      "take_profit_1": 19.55
-    },
+      "take_profit_1": 19.55,
+      "trailing_stop": 17.3,
+      "tp1_hit": false,
+      "last_price": 17.55,
+      "last_date": "2026-12-21",
+      "unrealized_pnl": -455.0,
+      "unrealized_pct": -0.85
+    }
+  ],
+  "pending_orders": [
     {
-      "id": "2609",
-      "name": "陽明",
+      "id": "2412",
+      "name": "中華電",
       "themes": [
         "全市場海選黑馬"
       ],
       "is_dark_horse": true,
-      "signal_date": "2026-12-18",
+      "signal_date": "2026-12-21",
       "score": 74,
-      "ref_close": 58.7,
-      "entry_low": 57.8,
-      "entry_high": 59.2,
-      "stop_loss": 55.6,
-      "take_profit_1": 64.3
+      "ref_close": 172.5,
+      "entry_low": 170.5,
+      "entry_high": 173.5,
+      "stop_loss": 165.5,
+      "take_profit_1": 185.0
+    },
+    {
+      "id": "3293",
+      "name": "鈊象",
+      "themes": [
+        "全市場海選黑馬"
+      ],
+      "is_dark_horse": true,
+      "signal_date": "2026-12-21",
+      "score": 70,
+      "ref_close": 839.0,
+      "entry_low": 825.0,
+      "entry_high": 847.0,
+      "stop_loss": 789.0,
+      "take_profit_1": 930.0
     }
   ],
   "closed_trades": [],
   "daily_logs": [
+    {
+      "date": "2026-12-21",
+      "market_light": "RED",
+      "actions": [
+        "🟢 買進 9939 宏全 1100股（1.1張）@ 開盤 133.5（停損 122.5 / 停利 149.0）",
+        "🟢 買進 2002 中鋼 2900股（2.9張）@ 開盤 17.7（停損 16.8 / 停利 19.55）",
+        "⏭️ 略過 2609 陽明（已達大盤水位上限 20% 或現金不足）",
+        "📌 鎖定明日開盤排隊買單：2412中華電、3293鈊象"
+      ]
+    },
     {
       "date": "2026-12-18",
       "market_light": "RED",
@@ -80,17 +118,27 @@
       "benchmark_price": 90.0,
       "benchmark_return_pct": 0.0,
       "holdings_count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "total_equity": 1001136.0,
+      "cash": 801741.0,
+      "market_value": 199395.0,
+      "return_pct": 0.11,
+      "benchmark_price": 93.15,
+      "benchmark_return_pct": 3.5,
+      "holdings_count": 2
     }
   ],
   "metrics": {
-    "total_equity": 1000000.0,
-    "cash": 1000000.0,
-    "market_value": 0.0,
-    "position_pct": 0.0,
-    "total_pnl": 0.0,
-    "total_return_pct": 0.0,
-    "benchmark_return_pct": 0.0,
-    "alpha_pct": 0.0,
+    "total_equity": 1001136.0,
+    "cash": 801741.0,
+    "market_value": 199395.0,
+    "position_pct": 19.9,
+    "total_pnl": 1136.0,
+    "total_return_pct": 0.11,
+    "benchmark_return_pct": 3.5,
+    "alpha_pct": -3.39,
     "max_drawdown_pct": 0.0,
     "total_closed_trades": 0,
     "win_count": 0,
@@ -100,7 +148,7 @@
     "avg_loss_pct": 0.0,
     "payoff_ratio": 0.0,
     "profit_factor": 0.0,
-    "total_fees_and_tax": 0.0,
+    "total_fees_and_tax": 79.0,
     "theme_stats": []
   }
 }
