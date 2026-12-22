@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "started_at": "2026-12-18",
-  "last_processed_date": "2026-12-21",
-  "updated_at": "2026-12-21 16:52:23",
+  "last_processed_date": "2026-12-22",
+  "updated_at": "2026-12-22 16:37:19",
   "config": {
     "initial_capital": 1000000.0,
     "fee_discount": 0.28,
@@ -27,12 +27,12 @@
       "buy_fee": 59.0,
       "stop_loss": 122.5,
       "take_profit_1": 149.0,
-      "trailing_stop": 125.5,
+      "trailing_stop": 127.0,
       "tp1_hit": false,
-      "last_price": 135.0,
-      "last_date": "2026-12-21",
-      "unrealized_pnl": 1591.0,
-      "unrealized_pct": 1.12
+      "last_price": 136.0,
+      "last_date": "2026-12-22",
+      "unrealized_pnl": 2691.0,
+      "unrealized_pct": 1.87
     },
     {
       "id": "2002",
@@ -50,46 +50,55 @@
       "take_profit_1": 19.55,
       "trailing_stop": 17.3,
       "tp1_hit": false,
-      "last_price": 17.55,
-      "last_date": "2026-12-21",
-      "unrealized_pnl": -455.0,
-      "unrealized_pct": -0.85
+      "last_price": 17.4,
+      "last_date": "2026-12-22",
+      "unrealized_pnl": -890.0,
+      "unrealized_pct": -1.69
     }
   ],
   "pending_orders": [
     {
-      "id": "2412",
-      "name": "中華電",
+      "id": "6446",
+      "name": "藥華藥",
       "themes": [
         "全市場海選黑馬"
       ],
       "is_dark_horse": true,
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "score": 74,
-      "ref_close": 172.5,
-      "entry_low": 170.5,
-      "entry_high": 173.5,
-      "stop_loss": 165.5,
-      "take_profit_1": 185.0
+      "ref_close": 1325.0,
+      "entry_low": 1290.0,
+      "entry_high": 1345.0,
+      "stop_loss": 1225.0,
+      "take_profit_1": 1500.0
     },
     {
-      "id": "3293",
-      "name": "鈊象",
+      "id": "2609",
+      "name": "陽明",
       "themes": [
         "全市場海選黑馬"
       ],
       "is_dark_horse": true,
-      "signal_date": "2026-12-21",
-      "score": 70,
-      "ref_close": 839.0,
-      "entry_low": 825.0,
-      "entry_high": 847.0,
-      "stop_loss": 789.0,
-      "take_profit_1": 930.0
+      "signal_date": "2026-12-22",
+      "score": 74,
+      "ref_close": 60.8,
+      "entry_low": 59.9,
+      "entry_high": 61.3,
+      "stop_loss": 57.0,
+      "take_profit_1": 67.8
     }
   ],
   "closed_trades": [],
   "daily_logs": [
+    {
+      "date": "2026-12-22",
+      "market_light": "RED",
+      "actions": [
+        "⏭️ 略過 2412 中華電（已達大盤水位上限 20% 或現金不足）",
+        "⏭️ 略過 3293 鈊象（已達大盤水位上限 20% 或現金不足）",
+        "📌 鎖定明日開盤排隊買單：6446藥華藥、2609陽明"
+      ]
+    },
     {
       "date": "2026-12-21",
       "market_light": "RED",
@@ -128,17 +137,27 @@
       "benchmark_price": 93.15,
       "benchmark_return_pct": 3.5,
       "holdings_count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "total_equity": 1001801.0,
+      "cash": 801741.0,
+      "market_value": 200060.0,
+      "return_pct": 0.18,
+      "benchmark_price": 90.45,
+      "benchmark_return_pct": 0.5,
+      "holdings_count": 2
     }
   ],
   "metrics": {
-    "total_equity": 1001136.0,
+    "total_equity": 1001801.0,
     "cash": 801741.0,
-    "market_value": 199395.0,
-    "position_pct": 19.9,
-    "total_pnl": 1136.0,
-    "total_return_pct": 0.11,
-    "benchmark_return_pct": 3.5,
-    "alpha_pct": -3.39,
+    "market_value": 200060.0,
+    "position_pct": 20.0,
+    "total_pnl": 1801.0,
+    "total_return_pct": 0.18,
+    "benchmark_return_pct": 0.5,
+    "alpha_pct": -0.32,
     "max_drawdown_pct": 0.0,
     "total_closed_trades": 0,
     "win_count": 0,
