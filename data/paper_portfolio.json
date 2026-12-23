@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "started_at": "2026-12-18",
-  "last_processed_date": "2026-12-22",
-  "updated_at": "2026-12-22 16:37:19",
+  "last_processed_date": "2026-12-23",
+  "updated_at": "2026-12-23 16:36:46",
   "config": {
     "initial_capital": 1000000.0,
     "fee_discount": 0.28,
@@ -27,12 +27,12 @@
       "buy_fee": 59.0,
       "stop_loss": 122.5,
       "take_profit_1": 149.0,
-      "trailing_stop": 127.0,
+      "trailing_stop": 128.5,
       "tp1_hit": false,
-      "last_price": 136.0,
-      "last_date": "2026-12-22",
-      "unrealized_pnl": 2691.0,
-      "unrealized_pct": 1.87
+      "last_price": 136.5,
+      "last_date": "2026-12-23",
+      "unrealized_pnl": 3241.0,
+      "unrealized_pct": 2.25
     },
     {
       "id": "2002",
@@ -48,30 +48,15 @@
       "buy_fee": 20.0,
       "stop_loss": 16.8,
       "take_profit_1": 19.55,
-      "trailing_stop": 17.3,
+      "trailing_stop": 17.25,
       "tp1_hit": false,
-      "last_price": 17.4,
-      "last_date": "2026-12-22",
-      "unrealized_pnl": -890.0,
-      "unrealized_pct": -1.69
+      "last_price": 17.35,
+      "last_date": "2026-12-23",
+      "unrealized_pnl": -1035.0,
+      "unrealized_pct": -1.98
     }
   ],
   "pending_orders": [
-    {
-      "id": "6446",
-      "name": "藥華藥",
-      "themes": [
-        "全市場海選黑馬"
-      ],
-      "is_dark_horse": true,
-      "signal_date": "2026-12-22",
-      "score": 74,
-      "ref_close": 1325.0,
-      "entry_low": 1290.0,
-      "entry_high": 1345.0,
-      "stop_loss": 1225.0,
-      "take_profit_1": 1500.0
-    },
     {
       "id": "2609",
       "name": "陽明",
@@ -79,17 +64,41 @@
         "全市場海選黑馬"
       ],
       "is_dark_horse": true,
-      "signal_date": "2026-12-22",
+      "signal_date": "2026-12-23",
       "score": 74,
-      "ref_close": 60.8,
-      "entry_low": 59.9,
-      "entry_high": 61.3,
+      "ref_close": 60.2,
+      "entry_low": 59.3,
+      "entry_high": 60.7,
       "stop_loss": 57.0,
-      "take_profit_1": 67.8
+      "take_profit_1": 66.0
+    },
+    {
+      "id": "2006",
+      "name": "東和鋼鐵",
+      "themes": [
+        "全市場海選黑馬"
+      ],
+      "is_dark_horse": true,
+      "signal_date": "2026-12-23",
+      "score": 74,
+      "ref_close": 89.5,
+      "entry_low": 88.3,
+      "entry_high": 90.2,
+      "stop_loss": 85.0,
+      "take_profit_1": 97.8
     }
   ],
   "closed_trades": [],
   "daily_logs": [
+    {
+      "date": "2026-12-23",
+      "market_light": "RED",
+      "actions": [
+        "⏭️ 略過 6446 藥華藥（已達大盤水位上限 20% 或現金不足）",
+        "⏭️ 略過 2609 陽明（已達大盤水位上限 20% 或現金不足）",
+        "📌 鎖定明日開盤排隊買單：2609陽明、2006東和鋼鐵"
+      ]
+    },
     {
       "date": "2026-12-22",
       "market_light": "RED",
@@ -147,17 +156,27 @@
       "benchmark_price": 90.45,
       "benchmark_return_pct": 0.5,
       "holdings_count": 2
+    },
+    {
+      "date": "2026-12-23",
+      "total_equity": 1002206.0,
+      "cash": 801741.0,
+      "market_value": 200465.0,
+      "return_pct": 0.22,
+      "benchmark_price": 87.05,
+      "benchmark_return_pct": -3.28,
+      "holdings_count": 2
     }
   ],
   "metrics": {
-    "total_equity": 1001801.0,
+    "total_equity": 1002206.0,
     "cash": 801741.0,
-    "market_value": 200060.0,
+    "market_value": 200465.0,
     "position_pct": 20.0,
-    "total_pnl": 1801.0,
-    "total_return_pct": 0.18,
-    "benchmark_return_pct": 0.5,
-    "alpha_pct": -0.32,
+    "total_pnl": 2206.0,
+    "total_return_pct": 0.22,
+    "benchmark_return_pct": -3.28,
+    "alpha_pct": 3.5,
     "max_drawdown_pct": 0.0,
     "total_closed_trades": 0,
     "win_count": 0,

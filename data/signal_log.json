@@ -87,5 +87,41 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "recorded_at": "2026-12-23 16:36:45+08:00",
+    "picks": [
+      {
+        "id": "2609",
+        "name": "陽明",
+        "is_dark_horse": true,
+        "close": 60.2,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 59.3,
+        "entry_high": 60.7,
+        "stop_loss": 57.0,
+        "take_profit_1": 66.0,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2006",
+        "name": "東和鋼鐵",
+        "is_dark_horse": true,
+        "close": 89.5,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 88.3,
+        "entry_high": 90.2,
+        "stop_loss": 85.0,
+        "take_profit_1": 97.8,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      }
+    ]
   }
 ]
