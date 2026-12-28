@@ -174,5 +174,26 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "recorded_at": "2026-12-28 16:37:51+08:00",
+    "picks": [
+      {
+        "id": "1503",
+        "name": "士電",
+        "is_dark_horse": false,
+        "close": 170.5,
+        "score": 70,
+        "light": "GREEN",
+        "entry_low": 167.5,
+        "entry_high": 172.5,
+        "stop_loss": 159.5,
+        "take_profit_1": 191.0,
+        "themes": [
+          "重電與綠能"
+        ]
+      }
+    ]
   }
 ]

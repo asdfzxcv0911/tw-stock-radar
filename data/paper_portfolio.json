@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "started_at": "2026-12-18",
-  "last_processed_date": "2026-12-24",
-  "updated_at": "2026-12-24 16:37:39",
+  "last_processed_date": "2026-12-28",
+  "updated_at": "2026-12-28 16:37:53",
   "config": {
     "initial_capital": 1000000.0,
     "fee_discount": 0.28,
@@ -11,7 +11,7 @@
     "benchmark_id": "0050",
     "benchmark_start_price": 90.0
   },
-  "cash": 801741.0,
+  "cash": 804642.0,
   "holdings": [
     {
       "id": "9939",
@@ -27,36 +27,13 @@
       "buy_fee": 59.0,
       "stop_loss": 122.5,
       "take_profit_1": 149.0,
-      "trailing_stop": 129.5,
+      "trailing_stop": 130.5,
       "tp1_hit": false,
-      "last_price": 138.0,
-      "last_date": "2026-12-24",
-      "unrealized_pnl": 4891.0,
-      "unrealized_pct": 3.37
+      "last_price": 135.5,
+      "last_date": "2026-12-28",
+      "unrealized_pnl": 2141.0,
+      "unrealized_pct": 1.5
     },
-    {
-      "id": "2002",
-      "name": "中鋼",
-      "themes": [
-        "全市場海選黑馬"
-      ],
-      "is_dark_horse": true,
-      "signal_date": "2026-12-18",
-      "entry_date": "2026-12-21",
-      "entry_price": 17.7,
-      "shares": 2900,
-      "buy_fee": 20.0,
-      "stop_loss": 16.8,
-      "take_profit_1": 19.55,
-      "trailing_stop": 17.25,
-      "tp1_hit": false,
-      "last_price": 17.35,
-      "last_date": "2026-12-24",
-      "unrealized_pnl": -1035.0,
-      "unrealized_pct": -1.98
-    }
-  ],
-  "pending_orders": [
     {
       "id": "2851",
       "name": "中再保",
@@ -65,46 +42,68 @@
       ],
       "is_dark_horse": true,
       "signal_date": "2026-12-24",
-      "score": 82,
-      "ref_close": 46.1,
-      "entry_low": 45.2,
-      "entry_high": 46.65,
+      "entry_date": "2026-12-28",
+      "entry_price": 46.5,
+      "shares": 1000,
+      "buy_fee": 20.0,
       "stop_loss": 42.65,
-      "take_profit_1": 52.5
-    },
+      "take_profit_1": 52.5,
+      "trailing_stop": 44.1,
+      "tp1_hit": false,
+      "last_price": 50.7,
+      "last_date": "2026-12-28",
+      "unrealized_pnl": 4180.0,
+      "unrealized_pct": 9.03
+    }
+  ],
+  "pending_orders": [
     {
-      "id": "2382",
-      "name": "廣達",
+      "id": "1503",
+      "name": "士電",
       "themes": [
-        "AI伺服器與代工"
+        "重電與綠能"
       ],
       "is_dark_horse": false,
-      "signal_date": "2026-12-24",
-      "score": 74,
-      "ref_close": 296.0,
-      "entry_low": 291.5,
-      "entry_high": 298.5,
-      "stop_loss": 274.0,
-      "take_profit_1": 337.0
-    },
+      "signal_date": "2026-12-28",
+      "score": 70,
+      "ref_close": 170.5,
+      "entry_low": 167.5,
+      "entry_high": 172.5,
+      "stop_loss": 159.5,
+      "take_profit_1": 191.0
+    }
+  ],
+  "closed_trades": [
     {
-      "id": "2006",
-      "name": "東和鋼鐵",
+      "id": "2002",
+      "name": "中鋼",
       "themes": [
         "全市場海選黑馬"
       ],
       "is_dark_horse": true,
-      "signal_date": "2026-12-24",
-      "score": 74,
-      "ref_close": 88.9,
-      "entry_low": 87.6,
-      "entry_high": 89.7,
-      "stop_loss": 84.3,
-      "take_profit_1": 97.7
+      "entry_date": "2026-12-21",
+      "exit_date": "2026-12-28",
+      "entry_price": 17.7,
+      "exit_price": 17.1,
+      "shares": 2900,
+      "net_pnl": -1929.0,
+      "return_pct": -3.76,
+      "fees_and_tax": 189.0,
+      "reason": "收盤跌破10MA移動停利"
     }
   ],
-  "closed_trades": [],
   "daily_logs": [
+    {
+      "date": "2026-12-28",
+      "market_light": "RED",
+      "actions": [
+        "🟡 出場 2002 中鋼 2900股 @ 17.1（收盤跌破10MA移動停利，損益 -1929 元 / -3.8%）",
+        "🟢 買進 2851 中再保 1000股（1.0張）@ 開盤 46.5（停損 42.65 / 停利 52.5）",
+        "⏭️ 略過 2382 廣達（已達大盤水位上限 20% 或現金不足）",
+        "⏭️ 略過 2006 東和鋼鐵（已達大盤水位上限 20% 或現金不足）",
+        "📌 鎖定明日開盤排隊買單：1503士電"
+      ]
+    },
     {
       "date": "2026-12-24",
       "market_light": "RED",
@@ -200,27 +199,45 @@
       "benchmark_price": 89.25,
       "benchmark_return_pct": -0.83,
       "holdings_count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "total_equity": 1004392.0,
+      "cash": 804642.0,
+      "market_value": 199750.0,
+      "return_pct": 0.44,
+      "benchmark_price": 88.85,
+      "benchmark_return_pct": -1.28,
+      "holdings_count": 2
     }
   ],
   "metrics": {
-    "total_equity": 1003856.0,
-    "cash": 801741.0,
-    "market_value": 202115.0,
-    "position_pct": 20.1,
-    "total_pnl": 3856.0,
-    "total_return_pct": 0.39,
-    "benchmark_return_pct": -0.83,
-    "alpha_pct": 1.22,
+    "total_equity": 1004392.0,
+    "cash": 804642.0,
+    "market_value": 199750.0,
+    "position_pct": 19.9,
+    "total_pnl": 4392.0,
+    "total_return_pct": 0.44,
+    "benchmark_return_pct": -1.28,
+    "alpha_pct": 1.72,
     "max_drawdown_pct": 0.0,
-    "total_closed_trades": 0,
+    "total_closed_trades": 1,
     "win_count": 0,
-    "loss_count": 0,
+    "loss_count": 1,
     "win_rate_pct": 0.0,
     "avg_win_pct": 0.0,
-    "avg_loss_pct": 0.0,
+    "avg_loss_pct": -3.76,
     "payoff_ratio": 0.0,
     "profit_factor": 0.0,
-    "total_fees_and_tax": 79.0,
-    "theme_stats": []
+    "total_fees_and_tax": 268.0,
+    "theme_stats": [
+      {
+        "theme": "全市場海選黑馬",
+        "trades": 1,
+        "wins": 0,
+        "net_pnl": -1929.0,
+        "win_rate_pct": 0.0
+      }
+    ]
   }
 }
