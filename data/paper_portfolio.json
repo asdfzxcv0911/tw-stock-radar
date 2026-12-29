@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "started_at": "2026-12-18",
-  "last_processed_date": "2026-12-28",
-  "updated_at": "2026-12-28 16:37:53",
+  "last_processed_date": "2026-12-29",
+  "updated_at": "2026-12-29 16:38:02",
   "config": {
     "initial_capital": 1000000.0,
     "fee_discount": 0.28,
@@ -27,12 +27,12 @@
       "buy_fee": 59.0,
       "stop_loss": 122.5,
       "take_profit_1": 149.0,
-      "trailing_stop": 130.5,
+      "trailing_stop": 132.0,
       "tp1_hit": false,
-      "last_price": 135.5,
-      "last_date": "2026-12-28",
-      "unrealized_pnl": 2141.0,
-      "unrealized_pct": 1.5
+      "last_price": 134.0,
+      "last_date": "2026-12-29",
+      "unrealized_pnl": 491.0,
+      "unrealized_pct": 0.37
     },
     {
       "id": "2851",
@@ -48,12 +48,12 @@
       "buy_fee": 20.0,
       "stop_loss": 42.65,
       "take_profit_1": 52.5,
-      "trailing_stop": 44.1,
+      "trailing_stop": 44.7,
       "tp1_hit": false,
-      "last_price": 50.7,
-      "last_date": "2026-12-28",
-      "unrealized_pnl": 4180.0,
-      "unrealized_pct": 9.03
+      "last_price": 49.5,
+      "last_date": "2026-12-29",
+      "unrealized_pnl": 2980.0,
+      "unrealized_pct": 6.45
     }
   ],
   "pending_orders": [
@@ -64,13 +64,43 @@
         "重電與綠能"
       ],
       "is_dark_horse": false,
-      "signal_date": "2026-12-28",
-      "score": 70,
-      "ref_close": 170.5,
-      "entry_low": 167.5,
-      "entry_high": 172.5,
-      "stop_loss": 159.5,
-      "take_profit_1": 191.0
+      "signal_date": "2026-12-29",
+      "score": 88,
+      "ref_close": 179.0,
+      "entry_low": 175.5,
+      "entry_high": 181.0,
+      "stop_loss": 165.5,
+      "take_profit_1": 204.0
+    },
+    {
+      "id": "3324",
+      "name": "雙鴻",
+      "themes": [
+        "散熱與矽光子"
+      ],
+      "is_dark_horse": false,
+      "signal_date": "2026-12-29",
+      "score": 78,
+      "ref_close": 880.0,
+      "entry_low": 844.0,
+      "entry_high": 901.0,
+      "stop_loss": 814.0,
+      "take_profit_1": 1050.0
+    },
+    {
+      "id": "1513",
+      "name": "中興電",
+      "themes": [
+        "重電與綠能"
+      ],
+      "is_dark_horse": false,
+      "signal_date": "2026-12-29",
+      "score": 78,
+      "ref_close": 145.5,
+      "entry_low": 143.5,
+      "entry_high": 146.5,
+      "stop_loss": 136.5,
+      "take_profit_1": 162.0
     }
   ],
   "closed_trades": [
@@ -93,6 +123,14 @@
     }
   ],
   "daily_logs": [
+    {
+      "date": "2026-12-29",
+      "market_light": "RED",
+      "actions": [
+        "⏭️ 略過 1503 士電（已達大盤水位上限 20% 或現金不足）",
+        "📌 鎖定明日開盤排隊買單：1503士電、3324雙鴻、1513中興電"
+      ]
+    },
     {
       "date": "2026-12-28",
       "market_light": "RED",
@@ -209,18 +247,28 @@
       "benchmark_price": 88.85,
       "benchmark_return_pct": -1.28,
       "holdings_count": 2
+    },
+    {
+      "date": "2026-12-29",
+      "total_equity": 1001542.0,
+      "cash": 804642.0,
+      "market_value": 196900.0,
+      "return_pct": 0.15,
+      "benchmark_price": 90.8,
+      "benchmark_return_pct": 0.89,
+      "holdings_count": 2
     }
   ],
   "metrics": {
-    "total_equity": 1004392.0,
+    "total_equity": 1001542.0,
     "cash": 804642.0,
-    "market_value": 199750.0,
-    "position_pct": 19.9,
-    "total_pnl": 4392.0,
-    "total_return_pct": 0.44,
-    "benchmark_return_pct": -1.28,
-    "alpha_pct": 1.72,
-    "max_drawdown_pct": 0.0,
+    "market_value": 196900.0,
+    "position_pct": 19.7,
+    "total_pnl": 1542.0,
+    "total_return_pct": 0.15,
+    "benchmark_return_pct": 0.89,
+    "alpha_pct": -0.74,
+    "max_drawdown_pct": -0.28,
     "total_closed_trades": 1,
     "win_count": 0,
     "loss_count": 1,

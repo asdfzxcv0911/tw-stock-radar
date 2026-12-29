@@ -195,5 +195,71 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "recorded_at": "2026-12-29 16:38:01+08:00",
+    "picks": [
+      {
+        "id": "1503",
+        "name": "士電",
+        "is_dark_horse": false,
+        "close": 179.0,
+        "score": 88,
+        "light": "GREEN",
+        "entry_low": 175.5,
+        "entry_high": 181.0,
+        "stop_loss": 165.5,
+        "take_profit_1": 204.0,
+        "themes": [
+          "重電與綠能"
+        ]
+      },
+      {
+        "id": "3324",
+        "name": "雙鴻",
+        "is_dark_horse": false,
+        "close": 880.0,
+        "score": 78,
+        "light": "GREEN",
+        "entry_low": 844.0,
+        "entry_high": 901.0,
+        "stop_loss": 814.0,
+        "take_profit_1": 1050.0,
+        "themes": [
+          "散熱與矽光子"
+        ]
+      },
+      {
+        "id": "1513",
+        "name": "中興電",
+        "is_dark_horse": false,
+        "close": 145.5,
+        "score": 78,
+        "light": "GREEN",
+        "entry_low": 143.5,
+        "entry_high": 146.5,
+        "stop_loss": 136.5,
+        "take_profit_1": 162.0,
+        "themes": [
+          "重電與綠能"
+        ]
+      },
+      {
+        "id": "2317",
+        "name": "鴻海",
+        "is_dark_horse": false,
+        "close": 229.0,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 226.0,
+        "entry_high": 231.0,
+        "stop_loss": 217.5,
+        "take_profit_1": 250.5,
+        "themes": [
+          "AI伺服器與代工"
+        ]
+      }
+    ]
   }
 ]
