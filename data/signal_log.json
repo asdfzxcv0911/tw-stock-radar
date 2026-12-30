@@ -261,5 +261,86 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "recorded_at": "2026-12-30 16:38:07+08:00",
+    "picks": [
+      {
+        "id": "2609",
+        "name": "陽明",
+        "is_dark_horse": true,
+        "close": 62.5,
+        "score": 92,
+        "light": "GREEN",
+        "entry_low": 61.6,
+        "entry_high": 63.0,
+        "stop_loss": 58.9,
+        "take_profit_1": 69.1,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2615",
+        "name": "萬海",
+        "is_dark_horse": true,
+        "close": 108.5,
+        "score": 88,
+        "light": "GREEN",
+        "entry_low": 106.5,
+        "entry_high": 109.5,
+        "stop_loss": 101.0,
+        "take_profit_1": 122.0,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "3209",
+        "name": "全科",
+        "is_dark_horse": true,
+        "close": 45.75,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 44.85,
+        "entry_high": 46.3,
+        "stop_loss": 42.45,
+        "take_profit_1": 51.8,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2603",
+        "name": "長榮",
+        "is_dark_horse": true,
+        "close": 269.5,
+        "score": 70,
+        "light": "GREEN",
+        "entry_low": 265.5,
+        "entry_high": 272.0,
+        "stop_loss": 253.0,
+        "take_profit_1": 300.0,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "4979",
+        "name": "華星光",
+        "is_dark_horse": true,
+        "close": 315.0,
+        "score": 70,
+        "light": "GREEN",
+        "entry_low": 301.0,
+        "entry_high": 323.5,
+        "stop_loss": 291.5,
+        "take_profit_1": 389.0,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      }
+    ]
   }
 ]
