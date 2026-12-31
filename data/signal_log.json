@@ -342,5 +342,116 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "recorded_at": "2026-12-31 16:38:50+08:00",
+    "picks": [
+      {
+        "id": "2609",
+        "name": "陽明",
+        "is_dark_horse": true,
+        "close": 62.7,
+        "score": 84,
+        "light": "GREEN",
+        "entry_low": 61.8,
+        "entry_high": 63.2,
+        "stop_loss": 59.6,
+        "take_profit_1": 68.3,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2618",
+        "name": "長榮航",
+        "is_dark_horse": true,
+        "close": 48.8,
+        "score": 78,
+        "light": "GREEN",
+        "entry_low": 47.8,
+        "entry_high": 49.4,
+        "stop_loss": 45.25,
+        "take_profit_1": 55.3,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2610",
+        "name": "華航",
+        "is_dark_horse": true,
+        "close": 22.1,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 21.7,
+        "entry_high": 22.35,
+        "stop_loss": 20.7,
+        "take_profit_1": 24.65,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "1229",
+        "name": "聯華",
+        "is_dark_horse": true,
+        "close": 43.55,
+        "score": 74,
+        "light": "GREEN",
+        "entry_low": 43.0,
+        "entry_high": 43.85,
+        "stop_loss": 41.6,
+        "take_profit_1": 47.05,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2330",
+        "name": "台積電",
+        "is_dark_horse": false,
+        "close": 2150.0,
+        "score": 71,
+        "light": "GREEN",
+        "entry_low": 2130.0,
+        "entry_high": 2170.0,
+        "stop_loss": 2030.0,
+        "take_profit_1": 2490.0,
+        "themes": [
+          "晶圓代工與半導體"
+        ]
+      },
+      {
+        "id": "2603",
+        "name": "長榮",
+        "is_dark_horse": true,
+        "close": 271.0,
+        "score": 70,
+        "light": "GREEN",
+        "entry_low": 267.0,
+        "entry_high": 273.5,
+        "stop_loss": 255.5,
+        "take_profit_1": 300.0,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      },
+      {
+        "id": "2332",
+        "name": "友訊",
+        "is_dark_horse": true,
+        "close": 20.15,
+        "score": 70,
+        "light": "GREEN",
+        "entry_low": 19.6,
+        "entry_high": 20.45,
+        "stop_loss": 18.65,
+        "take_profit_1": 22.75,
+        "themes": [
+          "全市場海選黑馬"
+        ]
+      }
+    ]
   }
 ]
