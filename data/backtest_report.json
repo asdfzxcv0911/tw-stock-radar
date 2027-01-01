@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19 22:46:56",
-  "period_start": "2025-12-19",
-  "period_end": "2026-12-18",
+  "generated_at": "2027-01-01 16:59:05",
+  "period_start": "2026-01-02",
+  "period_end": "2026-12-31",
   "trading_days": 241,
   "stock_count": 18,
   "tested_stocks": [
@@ -81,9 +81,9 @@
   ],
   "rules_summary": "初始 100 萬｜隔日真實開盤價買進｜跳空>5%放棄追高｜2.8折手續費＋0.3%稅＋1檔滑價｜大盤月季線持股上限(80%/50%/20%)｜ATR停損＋TP1賣一半保本＋10MA移動停利",
   "benchmark_0050": {
-    "start_price": 62.5,
-    "end_price": 90.0,
-    "total_return_pct": 44.0,
+    "start_price": 66.95,
+    "end_price": 90.9,
+    "total_return_pct": 35.77,
     "max_drawdown_pct": -27.51
   },
   "strategy_a": {
@@ -91,1724 +91,1737 @@
     "desc": "量化評分 ≥ 70 ＋ 站穩 10MA/20MA ＋ 月乖離 < 9.5%",
     "metrics": {
       "initial_capital": 1000000,
-      "final_equity": 1255717,
-      "total_pnl": 255717,
-      "total_return_pct": 25.57,
-      "alpha_vs_0050_pct": -18.43,
-      "max_drawdown_pct": -16.39,
-      "total_trades": 128,
-      "win_count": 61,
-      "loss_count": 67,
-      "win_rate_pct": 47.7,
-      "avg_win_pct": 15.19,
-      "avg_loss_pct": -5.74,
-      "payoff_ratio": 2.65,
-      "profit_factor": 1.45,
-      "expectancy_pct": 4.23,
-      "avg_hold_days": 7.1,
-      "total_fees_and_tax": 57733,
-      "open_holdings_end": 1
+      "final_equity": 1110005,
+      "total_pnl": 110005,
+      "total_return_pct": 11.0,
+      "alpha_vs_0050_pct": -24.77,
+      "max_drawdown_pct": -17.11,
+      "total_trades": 122,
+      "win_count": 59,
+      "loss_count": 63,
+      "win_rate_pct": 48.4,
+      "avg_win_pct": 13.6,
+      "avg_loss_pct": -6.12,
+      "payoff_ratio": 2.22,
+      "profit_factor": 1.22,
+      "expectancy_pct": 3.42,
+      "avg_hold_days": 6.8,
+      "total_fees_and_tax": 49745,
+      "open_holdings_end": 2
     },
     "equity_curve": [
       {
-        "date": "2025-12-19",
+        "date": "2026-01-02",
         "total_equity": 1000000,
         "return_pct": 0.0,
         "benchmark_return_pct": 0.0,
         "holdings_count": 0
       },
       {
-        "date": "2025-12-22",
-        "total_equity": 998522,
-        "return_pct": -0.15,
-        "benchmark_return_pct": 1.44,
+        "date": "2026-01-05",
+        "total_equity": 1006701,
+        "return_pct": 0.67,
+        "benchmark_return_pct": 3.81,
         "holdings_count": 2
       },
       {
-        "date": "2025-12-23",
-        "total_equity": 994204,
-        "return_pct": -0.58,
-        "benchmark_return_pct": 1.92,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-24",
-        "total_equity": 1003689,
-        "return_pct": 0.37,
-        "benchmark_return_pct": 2.16,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-26",
-        "total_equity": 1008559,
-        "return_pct": 0.86,
-        "benchmark_return_pct": 3.04,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-29",
-        "total_equity": 1011636,
-        "return_pct": 1.16,
-        "benchmark_return_pct": 4.4,
-        "holdings_count": 5
-      },
-      {
-        "date": "2025-12-30",
-        "total_equity": 1007614,
-        "return_pct": 0.76,
-        "benchmark_return_pct": 4.24,
-        "holdings_count": 5
-      },
-      {
-        "date": "2025-12-31",
-        "total_equity": 1016414,
-        "return_pct": 1.64,
-        "benchmark_return_pct": 4.96,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-02",
-        "total_equity": 1010918,
-        "return_pct": 1.09,
-        "benchmark_return_pct": 7.12,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-05",
-        "total_equity": 1030429,
-        "return_pct": 3.04,
-        "benchmark_return_pct": 11.2,
-        "holdings_count": 5
-      },
-      {
         "date": "2026-01-06",
-        "total_equity": 1041309,
-        "return_pct": 4.13,
-        "benchmark_return_pct": 12.64,
-        "holdings_count": 5
+        "total_equity": 1000385,
+        "return_pct": 0.04,
+        "benchmark_return_pct": 5.15,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-07",
-        "total_equity": 1053699,
-        "return_pct": 5.37,
-        "benchmark_return_pct": 11.76,
-        "holdings_count": 5
+        "total_equity": 1006670,
+        "return_pct": 0.67,
+        "benchmark_return_pct": 4.33,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-08",
-        "total_equity": 1037837,
-        "return_pct": 3.78,
-        "benchmark_return_pct": 12.16,
+        "total_equity": 984736,
+        "return_pct": -1.53,
+        "benchmark_return_pct": 4.71,
         "holdings_count": 5
       },
       {
         "date": "2026-01-09",
-        "total_equity": 1029664,
-        "return_pct": 2.97,
-        "benchmark_return_pct": 11.76,
-        "holdings_count": 4
+        "total_equity": 987391,
+        "return_pct": -1.26,
+        "benchmark_return_pct": 4.33,
+        "holdings_count": 5
       },
       {
         "date": "2026-01-12",
-        "total_equity": 1048297,
-        "return_pct": 4.83,
-        "benchmark_return_pct": 12.56,
+        "total_equity": 988725,
+        "return_pct": -1.13,
+        "benchmark_return_pct": 5.08,
         "holdings_count": 5
       },
       {
         "date": "2026-01-13",
-        "total_equity": 1061938,
-        "return_pct": 6.19,
-        "benchmark_return_pct": 13.12,
-        "holdings_count": 5
+        "total_equity": 1002480,
+        "return_pct": 0.25,
+        "benchmark_return_pct": 5.6,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-14",
-        "total_equity": 1060733,
-        "return_pct": 6.07,
-        "benchmark_return_pct": 13.2,
-        "holdings_count": 5
+        "total_equity": 997775,
+        "return_pct": -0.22,
+        "benchmark_return_pct": 5.68,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-15",
-        "total_equity": 1055637,
-        "return_pct": 5.56,
-        "benchmark_return_pct": 13.04,
-        "holdings_count": 6
+        "total_equity": 993839,
+        "return_pct": -0.62,
+        "benchmark_return_pct": 5.53,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-16",
-        "total_equity": 1083317,
-        "return_pct": 8.33,
-        "benchmark_return_pct": 15.2,
-        "holdings_count": 6
+        "total_equity": 1012369,
+        "return_pct": 1.24,
+        "benchmark_return_pct": 7.54,
+        "holdings_count": 4
       },
       {
         "date": "2026-01-19",
-        "total_equity": 1093609,
-        "return_pct": 9.36,
-        "benchmark_return_pct": 16.16,
-        "holdings_count": 6
+        "total_equity": 1017428,
+        "return_pct": 1.74,
+        "benchmark_return_pct": 8.44,
+        "holdings_count": 5
       },
       {
         "date": "2026-01-20",
-        "total_equity": 1097175,
-        "return_pct": 9.72,
-        "benchmark_return_pct": 16.16,
-        "holdings_count": 4
+        "total_equity": 1021773,
+        "return_pct": 2.18,
+        "benchmark_return_pct": 8.44,
+        "holdings_count": 3
       },
       {
         "date": "2026-01-21",
-        "total_equity": 1089555,
-        "return_pct": 8.96,
-        "benchmark_return_pct": 14.96,
-        "holdings_count": 4
+        "total_equity": 1024453,
+        "return_pct": 2.45,
+        "benchmark_return_pct": 7.32,
+        "holdings_count": 3
       },
       {
         "date": "2026-01-22",
-        "total_equity": 1107715,
-        "return_pct": 10.77,
-        "benchmark_return_pct": 14.88,
-        "holdings_count": 4
+        "total_equity": 1027213,
+        "return_pct": 2.72,
+        "benchmark_return_pct": 7.24,
+        "holdings_count": 3
       },
       {
         "date": "2026-01-23",
-        "total_equity": 1118075,
-        "return_pct": 11.81,
-        "benchmark_return_pct": 15.6,
-        "holdings_count": 4
+        "total_equity": 1041673,
+        "return_pct": 4.17,
+        "benchmark_return_pct": 7.92,
+        "holdings_count": 3
       },
       {
         "date": "2026-01-26",
-        "total_equity": 1141375,
-        "return_pct": 14.14,
-        "benchmark_return_pct": 15.6,
-        "holdings_count": 4
+        "total_equity": 1059723,
+        "return_pct": 5.97,
+        "benchmark_return_pct": 7.92,
+        "holdings_count": 3
       },
       {
         "date": "2026-01-27",
-        "total_equity": 1156652,
-        "return_pct": 15.67,
-        "benchmark_return_pct": 16.88,
-        "holdings_count": 6
+        "total_equity": 1074045,
+        "return_pct": 7.4,
+        "benchmark_return_pct": 9.11,
+        "holdings_count": 5
       },
       {
         "date": "2026-01-28",
-        "total_equity": 1173117,
-        "return_pct": 17.31,
-        "benchmark_return_pct": 18.72,
+        "total_equity": 1075618,
+        "return_pct": 7.56,
+        "benchmark_return_pct": 10.83,
         "holdings_count": 6
       },
       {
         "date": "2026-01-29",
-        "total_equity": 1155457,
-        "return_pct": 15.55,
-        "benchmark_return_pct": 18.0,
+        "total_equity": 1055538,
+        "return_pct": 5.55,
+        "benchmark_return_pct": 10.16,
         "holdings_count": 7
       },
       {
         "date": "2026-01-30",
-        "total_equity": 1158884,
-        "return_pct": 15.89,
-        "benchmark_return_pct": 16.16,
+        "total_equity": 1045151,
+        "return_pct": 4.52,
+        "benchmark_return_pct": 8.44,
         "holdings_count": 5
       },
       {
         "date": "2026-02-02",
-        "total_equity": 1121115,
-        "return_pct": 12.11,
-        "benchmark_return_pct": 14.4,
+        "total_equity": 1033882,
+        "return_pct": 3.39,
+        "benchmark_return_pct": 6.8,
         "holdings_count": 3
       },
       {
         "date": "2026-02-03",
-        "total_equity": 1113373,
-        "return_pct": 11.34,
-        "benchmark_return_pct": 16.72,
+        "total_equity": 1049376,
+        "return_pct": 4.94,
+        "benchmark_return_pct": 8.96,
         "holdings_count": 4
       },
       {
         "date": "2026-02-04",
-        "total_equity": 1117803,
-        "return_pct": 11.78,
-        "benchmark_return_pct": 16.64,
+        "total_equity": 1053806,
+        "return_pct": 5.38,
+        "benchmark_return_pct": 8.89,
         "holdings_count": 4
       },
       {
         "date": "2026-02-05",
-        "total_equity": 1096591,
-        "return_pct": 9.66,
-        "benchmark_return_pct": 15.2,
+        "total_equity": 1033504,
+        "return_pct": 3.35,
+        "benchmark_return_pct": 7.54,
         "holdings_count": 5
       },
       {
         "date": "2026-02-06",
-        "total_equity": 1073772,
-        "return_pct": 7.38,
-        "benchmark_return_pct": 15.04,
+        "total_equity": 1011868,
+        "return_pct": 1.19,
+        "benchmark_return_pct": 7.39,
         "holdings_count": 2
       },
       {
         "date": "2026-02-09",
-        "total_equity": 1085209,
-        "return_pct": 8.52,
-        "benchmark_return_pct": 18.32,
+        "total_equity": 1022617,
+        "return_pct": 2.26,
+        "benchmark_return_pct": 10.46,
         "holdings_count": 3
       },
       {
         "date": "2026-02-10",
-        "total_equity": 1098464,
-        "return_pct": 9.85,
-        "benchmark_return_pct": 20.8,
+        "total_equity": 1034172,
+        "return_pct": 3.42,
+        "benchmark_return_pct": 12.77,
         "holdings_count": 4
       },
       {
         "date": "2026-02-11",
-        "total_equity": 1098907,
-        "return_pct": 9.89,
-        "benchmark_return_pct": 23.52,
+        "total_equity": 1033565,
+        "return_pct": 3.36,
+        "benchmark_return_pct": 15.31,
         "holdings_count": 5
       },
       {
         "date": "2026-02-23",
-        "total_equity": 1093036,
-        "return_pct": 9.3,
-        "benchmark_return_pct": 23.84,
+        "total_equity": 1028403,
+        "return_pct": 2.84,
+        "benchmark_return_pct": 15.61,
         "holdings_count": 4
       },
       {
         "date": "2026-02-24",
-        "total_equity": 1131540,
-        "return_pct": 13.15,
-        "benchmark_return_pct": 27.04,
+        "total_equity": 1062168,
+        "return_pct": 6.22,
+        "benchmark_return_pct": 18.6,
         "holdings_count": 6
       },
       {
         "date": "2026-02-25",
-        "total_equity": 1152830,
-        "return_pct": 15.28,
-        "benchmark_return_pct": 29.76,
+        "total_equity": 1079148,
+        "return_pct": 7.91,
+        "benchmark_return_pct": 21.14,
         "holdings_count": 7
       },
       {
         "date": "2026-02-26",
-        "total_equity": 1170060,
-        "return_pct": 17.01,
-        "benchmark_return_pct": 29.84,
+        "total_equity": 1095229,
+        "return_pct": 9.52,
+        "benchmark_return_pct": 21.21,
         "holdings_count": 7
       },
       {
         "date": "2026-03-02",
-        "total_equity": 1173720,
-        "return_pct": 17.37,
-        "benchmark_return_pct": 28.56,
+        "total_equity": 1100539,
+        "return_pct": 10.05,
+        "benchmark_return_pct": 20.01,
         "holdings_count": 7
       },
       {
         "date": "2026-03-03",
-        "total_equity": 1154006,
-        "return_pct": 15.4,
-        "benchmark_return_pct": 26.0,
+        "total_equity": 1081653,
+        "return_pct": 8.17,
+        "benchmark_return_pct": 17.63,
         "holdings_count": 5
       },
       {
         "date": "2026-03-04",
-        "total_equity": 1104583,
-        "return_pct": 10.46,
-        "benchmark_return_pct": 20.96,
+        "total_equity": 1035591,
+        "return_pct": 3.56,
+        "benchmark_return_pct": 12.92,
         "holdings_count": 2
       },
       {
         "date": "2026-03-05",
-        "total_equity": 1111183,
-        "return_pct": 11.12,
-        "benchmark_return_pct": 23.84,
+        "total_equity": 1042191,
+        "return_pct": 4.22,
+        "benchmark_return_pct": 15.61,
         "holdings_count": 2
       },
       {
         "date": "2026-03-06",
-        "total_equity": 1105197,
-        "return_pct": 10.52,
-        "benchmark_return_pct": 22.96,
+        "total_equity": 1036205,
+        "return_pct": 3.62,
+        "benchmark_return_pct": 14.79,
         "holdings_count": 1
       },
       {
         "date": "2026-03-09",
-        "total_equity": 1092836,
-        "return_pct": 9.28,
-        "benchmark_return_pct": 17.76,
+        "total_equity": 1023844,
+        "return_pct": 2.38,
+        "benchmark_return_pct": 9.93,
         "holdings_count": 0
       },
       {
         "date": "2026-03-10",
-        "total_equity": 1092836,
-        "return_pct": 9.28,
-        "benchmark_return_pct": 20.32,
+        "total_equity": 1023844,
+        "return_pct": 2.38,
+        "benchmark_return_pct": 12.32,
         "holdings_count": 0
       },
       {
         "date": "2026-03-11",
-        "total_equity": 1092836,
-        "return_pct": 9.28,
-        "benchmark_return_pct": 25.12,
+        "total_equity": 1023844,
+        "return_pct": 2.38,
+        "benchmark_return_pct": 16.8,
         "holdings_count": 0
       },
       {
         "date": "2026-03-12",
-        "total_equity": 1092773,
-        "return_pct": 9.28,
-        "benchmark_return_pct": 22.56,
+        "total_equity": 1023786,
+        "return_pct": 2.38,
+        "benchmark_return_pct": 14.41,
         "holdings_count": 1
       },
       {
         "date": "2026-03-13",
-        "total_equity": 1095032,
-        "return_pct": 9.5,
-        "benchmark_return_pct": 21.52,
+        "total_equity": 1025895,
+        "return_pct": 2.59,
+        "benchmark_return_pct": 13.44,
         "holdings_count": 2
       },
       {
         "date": "2026-03-16",
-        "total_equity": 1094232,
-        "return_pct": 9.42,
-        "benchmark_return_pct": 20.96,
+        "total_equity": 1024995,
+        "return_pct": 2.5,
+        "benchmark_return_pct": 12.92,
         "holdings_count": 2
       },
       {
         "date": "2026-03-17",
-        "total_equity": 1094532,
-        "return_pct": 9.45,
-        "benchmark_return_pct": 22.64,
+        "total_equity": 1025395,
+        "return_pct": 2.54,
+        "benchmark_return_pct": 14.49,
         "holdings_count": 2
       },
       {
         "date": "2026-03-18",
-        "total_equity": 1088332,
-        "return_pct": 8.83,
-        "benchmark_return_pct": 24.48,
+        "total_equity": 1019545,
+        "return_pct": 1.95,
+        "benchmark_return_pct": 16.21,
         "holdings_count": 2
       },
       {
         "date": "2026-03-19",
-        "total_equity": 1085307,
-        "return_pct": 8.53,
-        "benchmark_return_pct": 21.6,
+        "total_equity": 1016913,
+        "return_pct": 1.69,
+        "benchmark_return_pct": 13.52,
         "holdings_count": 2
       },
       {
         "date": "2026-03-20",
-        "total_equity": 1083307,
-        "return_pct": 8.33,
-        "benchmark_return_pct": 21.44,
+        "total_equity": 1014913,
+        "return_pct": 1.49,
+        "benchmark_return_pct": 13.37,
         "holdings_count": 2
       },
       {
         "date": "2026-03-23",
-        "total_equity": 1070449,
-        "return_pct": 7.04,
-        "benchmark_return_pct": 18.8,
+        "total_equity": 1002356,
+        "return_pct": 0.24,
+        "benchmark_return_pct": 10.9,
         "holdings_count": 0
       },
       {
         "date": "2026-03-24",
-        "total_equity": 1070449,
-        "return_pct": 7.04,
-        "benchmark_return_pct": 19.04,
+        "total_equity": 1002356,
+        "return_pct": 0.24,
+        "benchmark_return_pct": 11.13,
         "holdings_count": 0
       },
       {
         "date": "2026-03-25",
-        "total_equity": 1070449,
-        "return_pct": 7.04,
-        "benchmark_return_pct": 21.92,
+        "total_equity": 1002356,
+        "return_pct": 0.24,
+        "benchmark_return_pct": 13.82,
         "holdings_count": 0
       },
       {
         "date": "2026-03-26",
-        "total_equity": 1072593,
-        "return_pct": 7.26,
-        "benchmark_return_pct": 21.28,
+        "total_equity": 1004500,
+        "return_pct": 0.45,
+        "benchmark_return_pct": 13.22,
         "holdings_count": 1
       },
       {
         "date": "2026-03-27",
-        "total_equity": 1070393,
-        "return_pct": 7.04,
-        "benchmark_return_pct": 20.0,
+        "total_equity": 1002300,
+        "return_pct": 0.23,
+        "benchmark_return_pct": 12.02,
         "holdings_count": 1
       },
       {
         "date": "2026-03-30",
-        "total_equity": 1069587,
-        "return_pct": 6.96,
-        "benchmark_return_pct": 18.24,
+        "total_equity": 1001494,
+        "return_pct": 0.15,
+        "benchmark_return_pct": 10.38,
         "holdings_count": 2
       },
       {
         "date": "2026-03-31",
-        "total_equity": 1058337,
-        "return_pct": 5.83,
-        "benchmark_return_pct": 15.76,
+        "total_equity": 990244,
+        "return_pct": -0.98,
+        "benchmark_return_pct": 8.07,
         "holdings_count": 2
       },
       {
         "date": "2026-04-01",
-        "total_equity": 1077337,
-        "return_pct": 7.73,
-        "benchmark_return_pct": 20.72,
+        "total_equity": 1009244,
+        "return_pct": 0.92,
+        "benchmark_return_pct": 12.7,
         "holdings_count": 2
       },
       {
         "date": "2026-04-02",
-        "total_equity": 1074337,
-        "return_pct": 7.43,
-        "benchmark_return_pct": 18.32,
+        "total_equity": 1006244,
+        "return_pct": 0.62,
+        "benchmark_return_pct": 10.46,
         "holdings_count": 2
       },
       {
         "date": "2026-04-07",
-        "total_equity": 1076344,
-        "return_pct": 7.63,
-        "benchmark_return_pct": 20.48,
+        "total_equity": 1008251,
+        "return_pct": 0.83,
+        "benchmark_return_pct": 12.47,
         "holdings_count": 3
       },
       {
         "date": "2026-04-08",
-        "total_equity": 1109194,
-        "return_pct": 10.92,
-        "benchmark_return_pct": 26.72,
+        "total_equity": 1041101,
+        "return_pct": 4.11,
+        "benchmark_return_pct": 18.3,
         "holdings_count": 3
       },
       {
         "date": "2026-04-09",
-        "total_equity": 1111103,
-        "return_pct": 11.11,
-        "benchmark_return_pct": 26.64,
+        "total_equity": 1043394,
+        "return_pct": 4.34,
+        "benchmark_return_pct": 18.22,
         "holdings_count": 5
       },
       {
         "date": "2026-04-10",
-        "total_equity": 1124879,
-        "return_pct": 12.49,
-        "benchmark_return_pct": 29.2,
+        "total_equity": 1056920,
+        "return_pct": 5.69,
+        "benchmark_return_pct": 20.61,
         "holdings_count": 6
       },
       {
         "date": "2026-04-13",
-        "total_equity": 1149086,
-        "return_pct": 14.91,
-        "benchmark_return_pct": 28.96,
+        "total_equity": 1080097,
+        "return_pct": 8.01,
+        "benchmark_return_pct": 20.39,
         "holdings_count": 6
       },
       {
         "date": "2026-04-14",
-        "total_equity": 1156985,
-        "return_pct": 15.7,
-        "benchmark_return_pct": 32.96,
+        "total_equity": 1087706,
+        "return_pct": 8.77,
+        "benchmark_return_pct": 24.12,
         "holdings_count": 6
       },
       {
         "date": "2026-04-15",
-        "total_equity": 1166315,
-        "return_pct": 16.63,
-        "benchmark_return_pct": 34.64,
+        "total_equity": 1097251,
+        "return_pct": 9.73,
+        "benchmark_return_pct": 25.69,
         "holdings_count": 6
       },
       {
         "date": "2026-04-16",
-        "total_equity": 1179062,
-        "return_pct": 17.91,
-        "benchmark_return_pct": 36.0,
+        "total_equity": 1109456,
+        "return_pct": 10.95,
+        "benchmark_return_pct": 26.96,
         "holdings_count": 6
       },
       {
         "date": "2026-04-17",
-        "total_equity": 1188340,
-        "return_pct": 18.83,
-        "benchmark_return_pct": 34.64,
+        "total_equity": 1118399,
+        "return_pct": 11.84,
+        "benchmark_return_pct": 25.69,
         "holdings_count": 7
       },
       {
         "date": "2026-04-20",
-        "total_equity": 1210910,
-        "return_pct": 21.09,
-        "benchmark_return_pct": 35.28,
+        "total_equity": 1140434,
+        "return_pct": 14.04,
+        "benchmark_return_pct": 26.29,
         "holdings_count": 7
       },
       {
         "date": "2026-04-21",
-        "total_equity": 1222320,
-        "return_pct": 22.23,
-        "benchmark_return_pct": 37.6,
+        "total_equity": 1151539,
+        "return_pct": 15.15,
+        "benchmark_return_pct": 28.45,
         "holdings_count": 7
       },
       {
         "date": "2026-04-22",
-        "total_equity": 1235339,
-        "return_pct": 23.53,
-        "benchmark_return_pct": 38.16,
-        "holdings_count": 9
+        "total_equity": 1169201,
+        "return_pct": 16.92,
+        "benchmark_return_pct": 28.98,
+        "holdings_count": 8
       },
       {
         "date": "2026-04-23",
-        "total_equity": 1199450,
-        "return_pct": 19.95,
-        "benchmark_return_pct": 38.16,
-        "holdings_count": 7
+        "total_equity": 1144656,
+        "return_pct": 14.47,
+        "benchmark_return_pct": 28.98,
+        "holdings_count": 6
       },
       {
         "date": "2026-04-24",
-        "total_equity": 1217145,
-        "return_pct": 21.71,
-        "benchmark_return_pct": 43.92,
-        "holdings_count": 6
+        "total_equity": 1163990,
+        "return_pct": 16.4,
+        "benchmark_return_pct": 34.35,
+        "holdings_count": 5
       },
       {
         "date": "2026-04-27",
-        "total_equity": 1235195,
-        "return_pct": 23.52,
-        "benchmark_return_pct": 48.8,
-        "holdings_count": 6
+        "total_equity": 1168490,
+        "return_pct": 16.85,
+        "benchmark_return_pct": 38.91,
+        "holdings_count": 5
       },
       {
         "date": "2026-04-28",
-        "total_equity": 1244148,
-        "return_pct": 24.41,
-        "benchmark_return_pct": 47.2,
-        "holdings_count": 8
+        "total_equity": 1163187,
+        "return_pct": 16.32,
+        "benchmark_return_pct": 37.42,
+        "holdings_count": 7
       },
       {
         "date": "2026-04-29",
-        "total_equity": 1244928,
-        "return_pct": 24.49,
-        "benchmark_return_pct": 45.2,
-        "holdings_count": 8
+        "total_equity": 1154097,
+        "return_pct": 15.41,
+        "benchmark_return_pct": 35.55,
+        "holdings_count": 7
       },
       {
         "date": "2026-04-30",
-        "total_equity": 1209441,
-        "return_pct": 20.94,
-        "benchmark_return_pct": 44.8,
-        "holdings_count": 7
+        "total_equity": 1134250,
+        "return_pct": 13.43,
+        "benchmark_return_pct": 35.18,
+        "holdings_count": 6
       },
       {
         "date": "2026-05-04",
-        "total_equity": 1264131,
-        "return_pct": 26.41,
-        "benchmark_return_pct": 51.36,
-        "holdings_count": 7
+        "total_equity": 1179780,
+        "return_pct": 17.98,
+        "benchmark_return_pct": 41.3,
+        "holdings_count": 6
       },
       {
         "date": "2026-05-05",
-        "total_equity": 1292141,
-        "return_pct": 29.21,
-        "benchmark_return_pct": 51.36,
-        "holdings_count": 7
+        "total_equity": 1200550,
+        "return_pct": 20.05,
+        "benchmark_return_pct": 41.3,
+        "holdings_count": 6
       },
       {
         "date": "2026-05-06",
-        "total_equity": 1339162,
-        "return_pct": 33.92,
-        "benchmark_return_pct": 53.2,
-        "holdings_count": 6
+        "total_equity": 1229351,
+        "return_pct": 22.94,
+        "benchmark_return_pct": 43.02,
+        "holdings_count": 5
       },
       {
         "date": "2026-05-07",
-        "total_equity": 1358465,
-        "return_pct": 35.85,
-        "benchmark_return_pct": 56.32,
-        "holdings_count": 8
+        "total_equity": 1240668,
+        "return_pct": 24.07,
+        "benchmark_return_pct": 45.93,
+        "holdings_count": 7
       },
       {
         "date": "2026-05-08",
-        "total_equity": 1333954,
-        "return_pct": 33.4,
-        "benchmark_return_pct": 55.2,
-        "holdings_count": 8
+        "total_equity": 1210890,
+        "return_pct": 21.09,
+        "benchmark_return_pct": 44.88,
+        "holdings_count": 7
       },
       {
         "date": "2026-05-11",
-        "total_equity": 1381395,
-        "return_pct": 38.14,
-        "benchmark_return_pct": 55.04,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-05-12",
-        "total_equity": 1405115,
-        "return_pct": 40.51,
-        "benchmark_return_pct": 54.96,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-05-13",
-        "total_equity": 1391028,
-        "return_pct": 39.1,
-        "benchmark_return_pct": 52.8,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-05-14",
-        "total_equity": 1440138,
-        "return_pct": 44.01,
-        "benchmark_return_pct": 53.68,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-05-15",
-        "total_equity": 1390869,
-        "return_pct": 39.09,
-        "benchmark_return_pct": 52.64,
+        "total_equity": 1235128,
+        "return_pct": 23.51,
+        "benchmark_return_pct": 44.73,
         "holdings_count": 6
       },
       {
+        "date": "2026-05-12",
+        "total_equity": 1251078,
+        "return_pct": 25.11,
+        "benchmark_return_pct": 44.66,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-13",
+        "total_equity": 1247581,
+        "return_pct": 24.76,
+        "benchmark_return_pct": 42.64,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-14",
+        "total_equity": 1265431,
+        "return_pct": 26.54,
+        "benchmark_return_pct": 43.47,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-15",
+        "total_equity": 1233306,
+        "return_pct": 23.33,
+        "benchmark_return_pct": 42.49,
+        "holdings_count": 5
+      },
+      {
         "date": "2026-05-18",
-        "total_equity": 1386960,
-        "return_pct": 38.7,
-        "benchmark_return_pct": 51.84,
-        "holdings_count": 4
+        "total_equity": 1220575,
+        "return_pct": 22.06,
+        "benchmark_return_pct": 41.75,
+        "holdings_count": 3
       },
       {
         "date": "2026-05-19",
-        "total_equity": 1328756,
-        "return_pct": 32.88,
-        "benchmark_return_pct": 48.96,
+        "total_equity": 1192297,
+        "return_pct": 19.23,
+        "benchmark_return_pct": 39.06,
         "holdings_count": 1
       },
       {
         "date": "2026-05-20",
-        "total_equity": 1330196,
-        "return_pct": 33.02,
-        "benchmark_return_pct": 48.0,
+        "total_equity": 1193647,
+        "return_pct": 19.36,
+        "benchmark_return_pct": 38.16,
         "holdings_count": 1
       },
       {
         "date": "2026-05-21",
-        "total_equity": 1333716,
-        "return_pct": 33.37,
-        "benchmark_return_pct": 53.36,
+        "total_equity": 1196947,
+        "return_pct": 19.69,
+        "benchmark_return_pct": 43.17,
         "holdings_count": 1
       },
       {
         "date": "2026-05-22",
-        "total_equity": 1345478,
-        "return_pct": 34.55,
-        "benchmark_return_pct": 55.68,
+        "total_equity": 1204742,
+        "return_pct": 20.47,
+        "benchmark_return_pct": 45.33,
         "holdings_count": 3
       },
       {
         "date": "2026-05-25",
-        "total_equity": 1373891,
-        "return_pct": 37.39,
-        "benchmark_return_pct": 61.28,
+        "total_equity": 1227856,
+        "return_pct": 22.79,
+        "benchmark_return_pct": 50.56,
         "holdings_count": 4
       },
       {
         "date": "2026-05-26",
-        "total_equity": 1380843,
-        "return_pct": 38.08,
-        "benchmark_return_pct": 60.16,
+        "total_equity": 1234868,
+        "return_pct": 23.49,
+        "benchmark_return_pct": 49.51,
         "holdings_count": 5
       },
       {
         "date": "2026-05-27",
-        "total_equity": 1375232,
-        "return_pct": 37.52,
-        "benchmark_return_pct": 64.08,
+        "total_equity": 1229647,
+        "return_pct": 22.96,
+        "benchmark_return_pct": 53.17,
         "holdings_count": 6
       },
       {
         "date": "2026-05-28",
-        "total_equity": 1366093,
-        "return_pct": 36.61,
-        "benchmark_return_pct": 60.8,
+        "total_equity": 1217943,
+        "return_pct": 21.79,
+        "benchmark_return_pct": 50.11,
         "holdings_count": 6
       },
       {
         "date": "2026-05-29",
-        "total_equity": 1417373,
-        "return_pct": 41.74,
-        "benchmark_return_pct": 68.64,
+        "total_equity": 1263143,
+        "return_pct": 26.31,
+        "benchmark_return_pct": 57.43,
         "holdings_count": 6
       },
       {
         "date": "2026-06-01",
-        "total_equity": 1465126,
-        "return_pct": 46.51,
-        "benchmark_return_pct": 68.8,
+        "total_equity": 1302873,
+        "return_pct": 30.29,
+        "benchmark_return_pct": 57.58,
         "holdings_count": 5
       },
       {
         "date": "2026-06-02",
-        "total_equity": 1492496,
-        "return_pct": 49.25,
-        "benchmark_return_pct": 69.12,
+        "total_equity": 1324193,
+        "return_pct": 32.42,
+        "benchmark_return_pct": 57.88,
         "holdings_count": 4
       },
       {
         "date": "2026-06-03",
-        "total_equity": 1501796,
-        "return_pct": 50.18,
-        "benchmark_return_pct": 72.16,
+        "total_equity": 1334393,
+        "return_pct": 33.44,
+        "benchmark_return_pct": 60.72,
         "holdings_count": 4
       },
       {
         "date": "2026-06-04",
-        "total_equity": 1487138,
-        "return_pct": 48.71,
-        "benchmark_return_pct": 69.76,
+        "total_equity": 1321525,
+        "return_pct": 32.15,
+        "benchmark_return_pct": 58.48,
         "holdings_count": 5
       },
       {
         "date": "2026-06-05",
-        "total_equity": 1455463,
-        "return_pct": 45.55,
-        "benchmark_return_pct": 66.64,
+        "total_equity": 1294420,
+        "return_pct": 29.44,
+        "benchmark_return_pct": 55.56,
         "holdings_count": 4
       },
       {
         "date": "2026-06-08",
-        "total_equity": 1420762,
-        "return_pct": 42.08,
-        "benchmark_return_pct": 61.52,
+        "total_equity": 1263459,
+        "return_pct": 26.35,
+        "benchmark_return_pct": 50.78,
         "holdings_count": 1
       },
       {
         "date": "2026-06-09",
-        "total_equity": 1423162,
-        "return_pct": 42.32,
-        "benchmark_return_pct": 65.6,
+        "total_equity": 1265709,
+        "return_pct": 26.57,
+        "benchmark_return_pct": 54.59,
         "holdings_count": 1
       },
       {
         "date": "2026-06-10",
-        "total_equity": 1418041,
-        "return_pct": 41.8,
-        "benchmark_return_pct": 60.4,
+        "total_equity": 1260908,
+        "return_pct": 26.09,
+        "benchmark_return_pct": 49.74,
         "holdings_count": 0
       },
       {
         "date": "2026-06-11",
-        "total_equity": 1418041,
-        "return_pct": 41.8,
-        "benchmark_return_pct": 59.76,
+        "total_equity": 1260908,
+        "return_pct": 26.09,
+        "benchmark_return_pct": 49.14,
         "holdings_count": 0
       },
       {
         "date": "2026-06-12",
-        "total_equity": 1418041,
-        "return_pct": 41.8,
-        "benchmark_return_pct": 63.12,
+        "total_equity": 1260908,
+        "return_pct": 26.09,
+        "benchmark_return_pct": 52.28,
         "holdings_count": 0
       },
       {
         "date": "2026-06-15",
-        "total_equity": 1411134,
-        "return_pct": 41.11,
-        "benchmark_return_pct": 68.4,
+        "total_equity": 1253712,
+        "return_pct": 25.37,
+        "benchmark_return_pct": 57.21,
         "holdings_count": 2
       },
       {
         "date": "2026-06-16",
-        "total_equity": 1409706,
-        "return_pct": 40.97,
-        "benchmark_return_pct": 69.44,
+        "total_equity": 1253023,
+        "return_pct": 25.3,
+        "benchmark_return_pct": 58.18,
         "holdings_count": 3
       },
       {
         "date": "2026-06-17",
-        "total_equity": 1410506,
-        "return_pct": 41.05,
-        "benchmark_return_pct": 69.6,
+        "total_equity": 1253323,
+        "return_pct": 25.33,
+        "benchmark_return_pct": 58.33,
         "holdings_count": 3
       },
       {
         "date": "2026-06-18",
-        "total_equity": 1420156,
-        "return_pct": 42.02,
-        "benchmark_return_pct": 71.68,
+        "total_equity": 1263873,
+        "return_pct": 26.39,
+        "benchmark_return_pct": 60.27,
         "holdings_count": 3
       },
       {
         "date": "2026-06-22",
-        "total_equity": 1468031,
-        "return_pct": 46.8,
-        "benchmark_return_pct": 77.84,
+        "total_equity": 1305148,
+        "return_pct": 30.51,
+        "benchmark_return_pct": 66.02,
         "holdings_count": 4
       },
       {
         "date": "2026-06-23",
-        "total_equity": 1470821,
-        "return_pct": 47.08,
-        "benchmark_return_pct": 76.16,
+        "total_equity": 1308847,
+        "return_pct": 30.88,
+        "benchmark_return_pct": 64.45,
         "holdings_count": 4
       },
       {
         "date": "2026-06-24",
-        "total_equity": 1464839,
-        "return_pct": 46.48,
-        "benchmark_return_pct": 71.44,
+        "total_equity": 1306781,
+        "return_pct": 30.68,
+        "benchmark_return_pct": 60.04,
         "holdings_count": 3
       },
       {
         "date": "2026-06-25",
-        "total_equity": 1458889,
-        "return_pct": 45.89,
-        "benchmark_return_pct": 71.52,
+        "total_equity": 1300781,
+        "return_pct": 30.08,
+        "benchmark_return_pct": 60.12,
         "holdings_count": 3
       },
       {
         "date": "2026-06-26",
-        "total_equity": 1436259,
-        "return_pct": 43.63,
-        "benchmark_return_pct": 64.96,
+        "total_equity": 1282641,
+        "return_pct": 28.26,
+        "benchmark_return_pct": 54.0,
         "holdings_count": 4
       },
       {
         "date": "2026-06-29",
-        "total_equity": 1435650,
-        "return_pct": 43.56,
-        "benchmark_return_pct": 67.12,
+        "total_equity": 1281932,
+        "return_pct": 28.19,
+        "benchmark_return_pct": 56.01,
         "holdings_count": 2
       },
       {
         "date": "2026-06-30",
-        "total_equity": 1454850,
-        "return_pct": 45.48,
-        "benchmark_return_pct": 72.48,
+        "total_equity": 1291682,
+        "return_pct": 29.17,
+        "benchmark_return_pct": 61.02,
         "holdings_count": 2
       },
       {
         "date": "2026-07-01",
-        "total_equity": 1452450,
-        "return_pct": 45.25,
-        "benchmark_return_pct": 74.96,
+        "total_equity": 1291832,
+        "return_pct": 29.18,
+        "benchmark_return_pct": 63.33,
         "holdings_count": 2
       },
       {
         "date": "2026-07-02",
-        "total_equity": 1436602,
-        "return_pct": 43.66,
-        "benchmark_return_pct": 74.08,
+        "total_equity": 1282540,
+        "return_pct": 28.25,
+        "benchmark_return_pct": 62.51,
         "holdings_count": 1
       },
       {
         "date": "2026-07-03",
-        "total_equity": 1428762,
-        "return_pct": 42.88,
-        "benchmark_return_pct": 73.36,
+        "total_equity": 1278621,
+        "return_pct": 27.86,
+        "benchmark_return_pct": 61.84,
         "holdings_count": 0
       },
       {
         "date": "2026-07-06",
-        "total_equity": 1426686,
-        "return_pct": 42.67,
-        "benchmark_return_pct": 73.2,
+        "total_equity": 1276545,
+        "return_pct": 27.65,
+        "benchmark_return_pct": 61.69,
         "holdings_count": 1
       },
       {
         "date": "2026-07-07",
-        "total_equity": 1424186,
-        "return_pct": 42.42,
-        "benchmark_return_pct": 69.92,
+        "total_equity": 1274045,
+        "return_pct": 27.4,
+        "benchmark_return_pct": 58.63,
         "holdings_count": 1
       },
       {
         "date": "2026-07-08",
-        "total_equity": 1426186,
-        "return_pct": 42.62,
-        "benchmark_return_pct": 69.68,
+        "total_equity": 1276045,
+        "return_pct": 27.6,
+        "benchmark_return_pct": 58.4,
         "holdings_count": 1
       },
       {
         "date": "2026-07-09",
-        "total_equity": 1424436,
-        "return_pct": 42.44,
-        "benchmark_return_pct": 69.28,
+        "total_equity": 1274295,
+        "return_pct": 27.43,
+        "benchmark_return_pct": 58.03,
         "holdings_count": 1
       },
       {
         "date": "2026-07-13",
-        "total_equity": 1409012,
-        "return_pct": 40.9,
-        "benchmark_return_pct": 69.6,
+        "total_equity": 1258871,
+        "return_pct": 25.89,
+        "benchmark_return_pct": 58.33,
         "holdings_count": 2
       },
       {
         "date": "2026-07-14",
-        "total_equity": 1420012,
-        "return_pct": 42.0,
-        "benchmark_return_pct": 67.04,
+        "total_equity": 1269871,
+        "return_pct": 26.99,
+        "benchmark_return_pct": 55.94,
         "holdings_count": 2
       },
       {
         "date": "2026-07-15",
-        "total_equity": 1433712,
-        "return_pct": 43.37,
-        "benchmark_return_pct": 70.08,
+        "total_equity": 1283571,
+        "return_pct": 28.36,
+        "benchmark_return_pct": 58.78,
         "holdings_count": 2
       },
       {
         "date": "2026-07-16",
-        "total_equity": 1404555,
-        "return_pct": 40.46,
-        "benchmark_return_pct": 70.24,
+        "total_equity": 1254414,
+        "return_pct": 25.44,
+        "benchmark_return_pct": 58.92,
         "holdings_count": 1
       },
       {
         "date": "2026-07-17",
-        "total_equity": 1388412,
-        "return_pct": 38.84,
-        "benchmark_return_pct": 60.24,
+        "total_equity": 1238271,
+        "return_pct": 23.83,
+        "benchmark_return_pct": 49.59,
         "holdings_count": 0
       },
       {
         "date": "2026-07-20",
-        "total_equity": 1388412,
-        "return_pct": 38.84,
-        "benchmark_return_pct": 58.72,
+        "total_equity": 1238271,
+        "return_pct": 23.83,
+        "benchmark_return_pct": 48.17,
         "holdings_count": 0
       },
       {
         "date": "2026-07-21",
-        "total_equity": 1388412,
-        "return_pct": 38.84,
-        "benchmark_return_pct": 64.0,
+        "total_equity": 1238271,
+        "return_pct": 23.83,
+        "benchmark_return_pct": 53.1,
         "holdings_count": 0
       },
       {
         "date": "2026-07-22",
-        "total_equity": 1388412,
-        "return_pct": 38.84,
-        "benchmark_return_pct": 66.16,
+        "total_equity": 1238271,
+        "return_pct": 23.83,
+        "benchmark_return_pct": 55.12,
         "holdings_count": 0
       },
       {
         "date": "2026-07-23",
-        "total_equity": 1383978,
-        "return_pct": 38.4,
-        "benchmark_return_pct": 66.24,
+        "total_equity": 1233305,
+        "return_pct": 23.33,
+        "benchmark_return_pct": 55.19,
         "holdings_count": 3
       },
       {
         "date": "2026-07-24",
-        "total_equity": 1380220,
-        "return_pct": 38.02,
-        "benchmark_return_pct": 62.72,
+        "total_equity": 1229497,
+        "return_pct": 22.95,
+        "benchmark_return_pct": 51.9,
         "holdings_count": 2
       },
       {
         "date": "2026-07-27",
-        "total_equity": 1378220,
-        "return_pct": 37.82,
-        "benchmark_return_pct": 62.32,
+        "total_equity": 1227647,
+        "return_pct": 22.76,
+        "benchmark_return_pct": 51.53,
         "holdings_count": 2
       },
       {
         "date": "2026-07-28",
-        "total_equity": 1357820,
-        "return_pct": 35.78,
-        "benchmark_return_pct": 55.44,
+        "total_equity": 1209447,
+        "return_pct": 20.94,
+        "benchmark_return_pct": 45.11,
         "holdings_count": 2
       },
       {
         "date": "2026-07-29",
-        "total_equity": 1354580,
-        "return_pct": 35.46,
-        "benchmark_return_pct": 49.92,
+        "total_equity": 1206588,
+        "return_pct": 20.66,
+        "benchmark_return_pct": 39.96,
         "holdings_count": 1
       },
       {
         "date": "2026-07-30",
-        "total_equity": 1341930,
-        "return_pct": 34.19,
-        "benchmark_return_pct": 49.6,
+        "total_equity": 1194992,
+        "return_pct": 19.5,
+        "benchmark_return_pct": 39.66,
         "holdings_count": 0
       },
       {
         "date": "2026-07-31",
-        "total_equity": 1341930,
-        "return_pct": 34.19,
-        "benchmark_return_pct": 64.56,
+        "total_equity": 1194992,
+        "return_pct": 19.5,
+        "benchmark_return_pct": 53.62,
         "holdings_count": 0
       },
       {
         "date": "2026-08-03",
-        "total_equity": 1348252,
-        "return_pct": 34.83,
-        "benchmark_return_pct": 63.2,
+        "total_equity": 1200524,
+        "return_pct": 20.05,
+        "benchmark_return_pct": 52.35,
         "holdings_count": 1
       },
       {
         "date": "2026-08-04",
-        "total_equity": 1345852,
-        "return_pct": 34.59,
-        "benchmark_return_pct": 61.04,
+        "total_equity": 1198424,
+        "return_pct": 19.84,
+        "benchmark_return_pct": 50.34,
         "holdings_count": 1
       },
       {
         "date": "2026-08-05",
-        "total_equity": 1344498,
-        "return_pct": 34.45,
-        "benchmark_return_pct": 66.08,
+        "total_equity": 1198402,
+        "return_pct": 19.84,
+        "benchmark_return_pct": 55.04,
         "holdings_count": 3
       },
       {
         "date": "2026-08-06",
-        "total_equity": 1360758,
-        "return_pct": 36.08,
-        "benchmark_return_pct": 65.28,
+        "total_equity": 1212262,
+        "return_pct": 21.23,
+        "benchmark_return_pct": 54.29,
         "holdings_count": 4
       },
       {
         "date": "2026-08-07",
-        "total_equity": 1342858,
-        "return_pct": 34.29,
-        "benchmark_return_pct": 64.56,
+        "total_equity": 1196512,
+        "return_pct": 19.65,
+        "benchmark_return_pct": 53.62,
         "holdings_count": 4
       },
       {
         "date": "2026-08-10",
-        "total_equity": 1394479,
-        "return_pct": 39.45,
-        "benchmark_return_pct": 66.8,
+        "total_equity": 1237153,
+        "return_pct": 23.72,
+        "benchmark_return_pct": 55.71,
         "holdings_count": 5
       },
       {
         "date": "2026-08-11",
-        "total_equity": 1369579,
-        "return_pct": 36.96,
-        "benchmark_return_pct": 67.36,
+        "total_equity": 1219053,
+        "return_pct": 21.91,
+        "benchmark_return_pct": 56.24,
         "holdings_count": 5
       },
       {
         "date": "2026-08-12",
-        "total_equity": 1385279,
-        "return_pct": 38.53,
-        "benchmark_return_pct": 68.32,
+        "total_equity": 1231553,
+        "return_pct": 23.16,
+        "benchmark_return_pct": 57.13,
         "holdings_count": 5
       },
       {
         "date": "2026-08-13",
-        "total_equity": 1396613,
-        "return_pct": 39.66,
-        "benchmark_return_pct": 70.72,
+        "total_equity": 1238313,
+        "return_pct": 23.83,
+        "benchmark_return_pct": 59.37,
         "holdings_count": 6
       },
       {
         "date": "2026-08-14",
-        "total_equity": 1392860,
-        "return_pct": 39.29,
-        "benchmark_return_pct": 70.24,
+        "total_equity": 1235348,
+        "return_pct": 23.53,
+        "benchmark_return_pct": 58.92,
         "holdings_count": 5
       },
       {
         "date": "2026-08-17",
-        "total_equity": 1410521,
-        "return_pct": 41.05,
-        "benchmark_return_pct": 70.32,
+        "total_equity": 1249409,
+        "return_pct": 24.94,
+        "benchmark_return_pct": 59.0,
         "holdings_count": 4
       },
       {
         "date": "2026-08-18",
-        "total_equity": 1407091,
-        "return_pct": 40.71,
-        "benchmark_return_pct": 67.84,
+        "total_equity": 1246069,
+        "return_pct": 24.61,
+        "benchmark_return_pct": 56.68,
         "holdings_count": 4
       },
       {
         "date": "2026-08-19",
-        "total_equity": 1387982,
-        "return_pct": 38.8,
-        "benchmark_return_pct": 64.96,
+        "total_equity": 1228875,
+        "return_pct": 22.89,
+        "benchmark_return_pct": 54.0,
         "holdings_count": 2
       },
       {
         "date": "2026-08-20",
-        "total_equity": 1383182,
-        "return_pct": 38.32,
-        "benchmark_return_pct": 66.08,
+        "total_equity": 1224075,
+        "return_pct": 22.41,
+        "benchmark_return_pct": 55.04,
         "holdings_count": 2
       },
       {
         "date": "2026-08-21",
-        "total_equity": 1379237,
-        "return_pct": 37.92,
-        "benchmark_return_pct": 67.44,
+        "total_equity": 1220130,
+        "return_pct": 22.01,
+        "benchmark_return_pct": 56.31,
         "holdings_count": 1
       },
       {
         "date": "2026-08-24",
-        "total_equity": 1369894,
-        "return_pct": 36.99,
-        "benchmark_return_pct": 66.08,
+        "total_equity": 1210787,
+        "return_pct": 21.08,
+        "benchmark_return_pct": 55.04,
         "holdings_count": 0
       },
       {
         "date": "2026-08-25",
-        "total_equity": 1382335,
-        "return_pct": 38.23,
-        "benchmark_return_pct": 67.04,
+        "total_equity": 1217578,
+        "return_pct": 21.76,
+        "benchmark_return_pct": 55.94,
         "holdings_count": 2
       },
       {
         "date": "2026-08-26",
-        "total_equity": 1390182,
-        "return_pct": 39.02,
-        "benchmark_return_pct": 69.44,
+        "total_equity": 1222413,
+        "return_pct": 22.24,
+        "benchmark_return_pct": 58.18,
         "holdings_count": 4
       },
       {
         "date": "2026-08-27",
-        "total_equity": 1399979,
-        "return_pct": 40.0,
-        "benchmark_return_pct": 69.68,
+        "total_equity": 1229495,
+        "return_pct": 22.95,
+        "benchmark_return_pct": 58.4,
         "holdings_count": 6
       },
       {
         "date": "2026-08-28",
-        "total_equity": 1430905,
-        "return_pct": 43.09,
-        "benchmark_return_pct": 71.12,
+        "total_equity": 1250797,
+        "return_pct": 25.08,
+        "benchmark_return_pct": 59.75,
         "holdings_count": 7
       },
       {
         "date": "2026-08-31",
-        "total_equity": 1454107,
-        "return_pct": 45.41,
-        "benchmark_return_pct": 70.0,
+        "total_equity": 1262397,
+        "return_pct": 26.24,
+        "benchmark_return_pct": 58.7,
         "holdings_count": 7
       },
       {
         "date": "2026-09-01",
-        "total_equity": 1472657,
-        "return_pct": 47.27,
-        "benchmark_return_pct": 73.52,
+        "total_equity": 1277297,
+        "return_pct": 27.73,
+        "benchmark_return_pct": 61.99,
         "holdings_count": 7
       },
       {
         "date": "2026-09-02",
-        "total_equity": 1473608,
-        "return_pct": 47.36,
-        "benchmark_return_pct": 70.88,
+        "total_equity": 1270377,
+        "return_pct": 27.04,
+        "benchmark_return_pct": 59.52,
         "holdings_count": 8
       },
       {
         "date": "2026-09-03",
-        "total_equity": 1430425,
-        "return_pct": 43.04,
-        "benchmark_return_pct": 69.92,
+        "total_equity": 1234579,
+        "return_pct": 23.46,
+        "benchmark_return_pct": 58.63,
         "holdings_count": 6
       },
       {
         "date": "2026-09-04",
-        "total_equity": 1453760,
-        "return_pct": 45.38,
-        "benchmark_return_pct": 72.64,
+        "total_equity": 1257271,
+        "return_pct": 25.73,
+        "benchmark_return_pct": 61.17,
         "holdings_count": 6
       },
       {
         "date": "2026-09-07",
-        "total_equity": 1463958,
-        "return_pct": 46.4,
-        "benchmark_return_pct": 75.84,
+        "total_equity": 1265825,
+        "return_pct": 26.58,
+        "benchmark_return_pct": 64.15,
         "holdings_count": 7
       },
       {
         "date": "2026-09-08",
-        "total_equity": 1413835,
-        "return_pct": 41.38,
-        "benchmark_return_pct": 75.44,
+        "total_equity": 1225979,
+        "return_pct": 22.6,
+        "benchmark_return_pct": 63.78,
         "holdings_count": 6
       },
       {
         "date": "2026-09-09",
-        "total_equity": 1412395,
-        "return_pct": 41.24,
-        "benchmark_return_pct": 75.44,
+        "total_equity": 1231871,
+        "return_pct": 23.19,
+        "benchmark_return_pct": 63.78,
         "holdings_count": 7
       },
       {
         "date": "2026-09-10",
-        "total_equity": 1408192,
-        "return_pct": 40.82,
-        "benchmark_return_pct": 74.64,
+        "total_equity": 1231701,
+        "return_pct": 23.17,
+        "benchmark_return_pct": 63.03,
         "holdings_count": 8
       },
       {
         "date": "2026-09-11",
-        "total_equity": 1376548,
-        "return_pct": 37.65,
-        "benchmark_return_pct": 72.32,
+        "total_equity": 1202883,
+        "return_pct": 20.29,
+        "benchmark_return_pct": 60.87,
         "holdings_count": 4
       },
       {
         "date": "2026-09-14",
-        "total_equity": 1374018,
-        "return_pct": 37.4,
-        "benchmark_return_pct": 71.04,
+        "total_equity": 1199303,
+        "return_pct": 19.93,
+        "benchmark_return_pct": 59.67,
         "holdings_count": 3
       },
       {
         "date": "2026-09-15",
-        "total_equity": 1368718,
-        "return_pct": 36.87,
-        "benchmark_return_pct": 70.0,
+        "total_equity": 1191952,
+        "return_pct": 19.2,
+        "benchmark_return_pct": 58.7,
         "holdings_count": 2
       },
       {
         "date": "2026-09-16",
-        "total_equity": 1374518,
-        "return_pct": 37.45,
-        "benchmark_return_pct": 71.04,
+        "total_equity": 1195152,
+        "return_pct": 19.52,
+        "benchmark_return_pct": 59.67,
         "holdings_count": 2
       },
       {
         "date": "2026-09-17",
-        "total_equity": 1380318,
-        "return_pct": 38.03,
-        "benchmark_return_pct": 72.88,
+        "total_equity": 1199352,
+        "return_pct": 19.94,
+        "benchmark_return_pct": 61.39,
         "holdings_count": 2
       },
       {
         "date": "2026-09-18",
-        "total_equity": 1386718,
-        "return_pct": 38.67,
-        "benchmark_return_pct": 75.76,
+        "total_equity": 1205202,
+        "return_pct": 20.52,
+        "benchmark_return_pct": 64.08,
         "holdings_count": 2
       },
       {
         "date": "2026-09-21",
-        "total_equity": 1385056,
-        "return_pct": 38.51,
-        "benchmark_return_pct": 78.16,
+        "total_equity": 1202990,
+        "return_pct": 20.3,
+        "benchmark_return_pct": 66.32,
         "holdings_count": 3
       },
       {
         "date": "2026-09-22",
-        "total_equity": 1376822,
-        "return_pct": 37.68,
-        "benchmark_return_pct": 78.96,
+        "total_equity": 1195694,
+        "return_pct": 19.57,
+        "benchmark_return_pct": 67.06,
         "holdings_count": 5
       },
       {
         "date": "2026-09-23",
-        "total_equity": 1364738,
-        "return_pct": 36.47,
-        "benchmark_return_pct": 79.92,
+        "total_equity": 1186096,
+        "return_pct": 18.61,
+        "benchmark_return_pct": 67.96,
         "holdings_count": 4
       },
       {
         "date": "2026-09-24",
-        "total_equity": 1353800,
-        "return_pct": 35.38,
-        "benchmark_return_pct": 79.84,
+        "total_equity": 1177165,
+        "return_pct": 17.72,
+        "benchmark_return_pct": 67.89,
         "holdings_count": 4
       },
       {
         "date": "2026-09-29",
-        "total_equity": 1350700,
-        "return_pct": 35.07,
-        "benchmark_return_pct": 78.08,
+        "total_equity": 1175315,
+        "return_pct": 17.53,
+        "benchmark_return_pct": 66.24,
         "holdings_count": 4
       },
       {
         "date": "2026-09-30",
-        "total_equity": 1361000,
-        "return_pct": 36.1,
-        "benchmark_return_pct": 79.28,
+        "total_equity": 1183715,
+        "return_pct": 18.37,
+        "benchmark_return_pct": 67.36,
         "holdings_count": 4
       },
       {
         "date": "2026-10-01",
-        "total_equity": 1370700,
-        "return_pct": 37.07,
-        "benchmark_return_pct": 80.64,
+        "total_equity": 1191515,
+        "return_pct": 19.15,
+        "benchmark_return_pct": 68.63,
         "holdings_count": 4
       },
       {
         "date": "2026-10-02",
-        "total_equity": 1366724,
-        "return_pct": 36.67,
-        "benchmark_return_pct": 80.48,
+        "total_equity": 1188297,
+        "return_pct": 18.83,
+        "benchmark_return_pct": 68.48,
         "holdings_count": 5
       },
       {
         "date": "2026-10-05",
-        "total_equity": 1374459,
-        "return_pct": 37.45,
-        "benchmark_return_pct": 85.52,
+        "total_equity": 1193233,
+        "return_pct": 19.32,
+        "benchmark_return_pct": 73.19,
         "holdings_count": 4
       },
       {
         "date": "2026-10-06",
-        "total_equity": 1369930,
-        "return_pct": 36.99,
-        "benchmark_return_pct": 86.4,
+        "total_equity": 1189018,
+        "return_pct": 18.9,
+        "benchmark_return_pct": 74.01,
         "holdings_count": 5
       },
       {
         "date": "2026-10-07",
-        "total_equity": 1356825,
-        "return_pct": 35.68,
-        "benchmark_return_pct": 85.68,
+        "total_equity": 1178234,
+        "return_pct": 17.82,
+        "benchmark_return_pct": 73.34,
         "holdings_count": 3
       },
       {
         "date": "2026-10-08",
-        "total_equity": 1357495,
-        "return_pct": 35.75,
-        "benchmark_return_pct": 83.92,
+        "total_equity": 1178681,
+        "return_pct": 17.87,
+        "benchmark_return_pct": 71.7,
         "holdings_count": 4
       },
       {
         "date": "2026-10-12",
-        "total_equity": 1346093,
-        "return_pct": 34.61,
-        "benchmark_return_pct": 83.68,
+        "total_equity": 1170192,
+        "return_pct": 17.02,
+        "benchmark_return_pct": 71.47,
         "holdings_count": 4
       },
       {
         "date": "2026-10-13",
-        "total_equity": 1319632,
-        "return_pct": 31.96,
-        "benchmark_return_pct": 79.84,
+        "total_equity": 1147810,
+        "return_pct": 14.78,
+        "benchmark_return_pct": 67.89,
         "holdings_count": 1
       },
       {
         "date": "2026-10-14",
-        "total_equity": 1321032,
-        "return_pct": 32.1,
-        "benchmark_return_pct": 80.8,
+        "total_equity": 1148510,
+        "return_pct": 14.85,
+        "benchmark_return_pct": 68.78,
         "holdings_count": 1
       },
       {
         "date": "2026-10-15",
-        "total_equity": 1309961,
-        "return_pct": 31.0,
-        "benchmark_return_pct": 74.24,
+        "total_equity": 1142975,
+        "return_pct": 14.3,
+        "benchmark_return_pct": 62.66,
         "holdings_count": 0
       },
       {
         "date": "2026-10-16",
-        "total_equity": 1309961,
-        "return_pct": 31.0,
-        "benchmark_return_pct": 74.4,
+        "total_equity": 1142975,
+        "return_pct": 14.3,
+        "benchmark_return_pct": 62.81,
         "holdings_count": 0
       },
       {
         "date": "2026-10-19",
-        "total_equity": 1309961,
-        "return_pct": 31.0,
-        "benchmark_return_pct": 73.04,
+        "total_equity": 1142975,
+        "return_pct": 14.3,
+        "benchmark_return_pct": 61.54,
         "holdings_count": 0
       },
       {
         "date": "2026-10-20",
-        "total_equity": 1309961,
-        "return_pct": 31.0,
-        "benchmark_return_pct": 71.6,
+        "total_equity": 1142975,
+        "return_pct": 14.3,
+        "benchmark_return_pct": 60.19,
         "holdings_count": 0
       },
       {
         "date": "2026-10-21",
-        "total_equity": 1311384,
-        "return_pct": 31.14,
-        "benchmark_return_pct": 73.04,
+        "total_equity": 1144114,
+        "return_pct": 14.41,
+        "benchmark_return_pct": 61.54,
         "holdings_count": 1
       },
       {
         "date": "2026-10-22",
-        "total_equity": 1305364,
-        "return_pct": 30.54,
-        "benchmark_return_pct": 71.04,
+        "total_equity": 1139094,
+        "return_pct": 13.91,
+        "benchmark_return_pct": 59.67,
         "holdings_count": 2
       },
       {
         "date": "2026-10-27",
-        "total_equity": 1306364,
-        "return_pct": 30.64,
-        "benchmark_return_pct": 70.56,
+        "total_equity": 1139994,
+        "return_pct": 14.0,
+        "benchmark_return_pct": 59.22,
         "holdings_count": 2
       },
       {
         "date": "2026-10-28",
-        "total_equity": 1311164,
-        "return_pct": 31.12,
-        "benchmark_return_pct": 73.84,
+        "total_equity": 1143994,
+        "return_pct": 14.4,
+        "benchmark_return_pct": 62.29,
         "holdings_count": 2
       },
       {
         "date": "2026-10-29",
-        "total_equity": 1303994,
-        "return_pct": 30.4,
-        "benchmark_return_pct": 71.6,
+        "total_equity": 1138024,
+        "return_pct": 13.8,
+        "benchmark_return_pct": 60.19,
         "holdings_count": 3
       },
       {
         "date": "2026-10-30",
-        "total_equity": 1296105,
-        "return_pct": 29.61,
-        "benchmark_return_pct": 67.92,
+        "total_equity": 1131360,
+        "return_pct": 13.14,
+        "benchmark_return_pct": 56.76,
         "holdings_count": 1
       },
       {
         "date": "2026-11-02",
-        "total_equity": 1297205,
-        "return_pct": 29.72,
-        "benchmark_return_pct": 66.56,
+        "total_equity": 1132460,
+        "return_pct": 13.25,
+        "benchmark_return_pct": 55.49,
         "holdings_count": 1
       },
       {
         "date": "2026-11-03",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 60.96,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 50.26,
         "holdings_count": 0
       },
       {
         "date": "2026-11-04",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 59.76,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 49.14,
         "holdings_count": 0
       },
       {
         "date": "2026-11-05",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 55.44,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 45.11,
         "holdings_count": 0
       },
       {
         "date": "2026-11-06",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 48.0,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 38.16,
         "holdings_count": 0
       },
       {
         "date": "2026-11-09",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 55.92,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 45.56,
         "holdings_count": 0
       },
       {
         "date": "2026-11-10",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 59.52,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 48.92,
         "holdings_count": 0
       },
       {
         "date": "2026-11-11",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 65.12,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 54.14,
         "holdings_count": 0
       },
       {
         "date": "2026-11-12",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 61.52,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 50.78,
         "holdings_count": 0
       },
       {
         "date": "2026-11-13",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 64.0,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 53.1,
         "holdings_count": 0
       },
       {
         "date": "2026-11-16",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 54.32,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 44.06,
         "holdings_count": 0
       },
       {
         "date": "2026-11-17",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 50.4,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 40.4,
         "holdings_count": 0
       },
       {
         "date": "2026-11-18",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 50.56,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 40.55,
         "holdings_count": 0
       },
       {
         "date": "2026-11-19",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 44.32,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 34.73,
         "holdings_count": 0
       },
       {
         "date": "2026-11-20",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 35.12,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 26.14,
         "holdings_count": 0
       },
       {
         "date": "2026-11-23",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 39.2,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 29.95,
         "holdings_count": 0
       },
       {
         "date": "2026-11-24",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 53.12,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 42.94,
         "holdings_count": 0
       },
       {
         "date": "2026-11-25",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 44.48,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 34.88,
         "holdings_count": 0
       },
       {
         "date": "2026-11-26",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 48.56,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 38.69,
         "holdings_count": 0
       },
       {
         "date": "2026-11-27",
-        "total_equity": 1295838,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 47.84,
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 38.01,
         "holdings_count": 0
       },
       {
         "date": "2026-11-30",
-        "total_equity": 1295769,
-        "return_pct": 29.58,
-        "benchmark_return_pct": 55.04,
-        "holdings_count": 1
+        "total_equity": 1131093,
+        "return_pct": 13.11,
+        "benchmark_return_pct": 44.73,
+        "holdings_count": 0
       },
       {
         "date": "2026-12-01",
-        "total_equity": 1288242,
-        "return_pct": 28.82,
-        "benchmark_return_pct": 56.64,
-        "holdings_count": 2
+        "total_equity": 1131030,
+        "return_pct": 13.1,
+        "benchmark_return_pct": 46.23,
+        "holdings_count": 1
       },
       {
         "date": "2026-12-02",
-        "total_equity": 1275369,
-        "return_pct": 27.54,
-        "benchmark_return_pct": 55.68,
+        "total_equity": 1122753,
+        "return_pct": 12.28,
+        "benchmark_return_pct": 45.33,
         "holdings_count": 2
       },
       {
         "date": "2026-12-03",
-        "total_equity": 1285069,
-        "return_pct": 28.51,
-        "benchmark_return_pct": 58.72,
+        "total_equity": 1126703,
+        "return_pct": 12.67,
+        "benchmark_return_pct": 48.17,
         "holdings_count": 2
       },
       {
         "date": "2026-12-04",
-        "total_equity": 1273046,
-        "return_pct": 27.3,
-        "benchmark_return_pct": 54.24,
-        "holdings_count": 1
+        "total_equity": 1122153,
+        "return_pct": 12.22,
+        "benchmark_return_pct": 43.99,
+        "holdings_count": 2
       },
       {
         "date": "2026-12-07",
-        "total_equity": 1265876,
-        "return_pct": 26.59,
-        "benchmark_return_pct": 46.64,
+        "total_equity": 1113161,
+        "return_pct": 11.32,
+        "benchmark_return_pct": 36.89,
         "holdings_count": 2
       },
       {
         "date": "2026-12-08",
-        "total_equity": 1268607,
-        "return_pct": 26.86,
-        "benchmark_return_pct": 46.08,
+        "total_equity": 1114797,
+        "return_pct": 11.48,
+        "benchmark_return_pct": 36.37,
         "holdings_count": 1
       },
       {
         "date": "2026-12-09",
-        "total_equity": 1264757,
-        "return_pct": 26.48,
-        "benchmark_return_pct": 44.72,
+        "total_equity": 1114097,
+        "return_pct": 11.41,
+        "benchmark_return_pct": 35.1,
         "holdings_count": 1
       },
       {
         "date": "2026-12-10",
-        "total_equity": 1265857,
-        "return_pct": 26.59,
-        "benchmark_return_pct": 45.76,
+        "total_equity": 1114297,
+        "return_pct": 11.43,
+        "benchmark_return_pct": 36.07,
         "holdings_count": 1
       },
       {
         "date": "2026-12-11",
-        "total_equity": 1258695,
-        "return_pct": 25.87,
-        "benchmark_return_pct": 37.84,
+        "total_equity": 1112987,
+        "return_pct": 11.3,
+        "benchmark_return_pct": 28.68,
         "holdings_count": 0
       },
       {
         "date": "2026-12-14",
-        "total_equity": 1258695,
-        "return_pct": 25.87,
-        "benchmark_return_pct": 39.28,
+        "total_equity": 1112987,
+        "return_pct": 11.3,
+        "benchmark_return_pct": 30.02,
         "holdings_count": 0
       },
       {
         "date": "2026-12-15",
-        "total_equity": 1258695,
-        "return_pct": 25.87,
-        "benchmark_return_pct": 36.0,
+        "total_equity": 1112987,
+        "return_pct": 11.3,
+        "benchmark_return_pct": 26.96,
         "holdings_count": 0
       },
       {
         "date": "2026-12-16",
-        "total_equity": 1258695,
-        "return_pct": 25.87,
-        "benchmark_return_pct": 38.4,
+        "total_equity": 1112987,
+        "return_pct": 11.3,
+        "benchmark_return_pct": 29.2,
         "holdings_count": 0
       },
       {
         "date": "2026-12-17",
-        "total_equity": 1260134,
-        "return_pct": 26.01,
-        "benchmark_return_pct": 43.92,
+        "total_equity": 1114426,
+        "return_pct": 11.44,
+        "benchmark_return_pct": 34.35,
         "holdings_count": 1
       },
       {
         "date": "2026-12-18",
-        "total_equity": 1255717,
-        "return_pct": 25.57,
-        "benchmark_return_pct": 44.0,
+        "total_equity": 1112979,
+        "return_pct": 11.3,
+        "benchmark_return_pct": 34.43,
         "holdings_count": 1
+      },
+      {
+        "date": "2026-12-21",
+        "total_equity": 1121559,
+        "return_pct": 12.16,
+        "benchmark_return_pct": 39.13,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-22",
+        "total_equity": 1116059,
+        "return_pct": 11.61,
+        "benchmark_return_pct": 35.1,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-23",
+        "total_equity": 1106139,
+        "return_pct": 10.61,
+        "benchmark_return_pct": 30.02,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-24",
+        "total_equity": 1120239,
+        "return_pct": 12.02,
+        "benchmark_return_pct": 33.31,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-28",
+        "total_equity": 1110539,
+        "return_pct": 11.05,
+        "benchmark_return_pct": 32.71,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-29",
+        "total_equity": 1117714,
+        "return_pct": 11.77,
+        "benchmark_return_pct": 35.62,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-30",
+        "total_equity": 1118114,
+        "return_pct": 11.81,
+        "benchmark_return_pct": 36.67,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-31",
+        "total_equity": 1110005,
+        "return_pct": 11.0,
+        "benchmark_return_pct": 35.77,
+        "holdings_count": 2
       }
     ],
     "recent_trades": [
+      {
+        "id": "6669",
+        "name": "緯穎",
+        "entry_date": "2026-12-17",
+        "exit_date": "2026-12-31",
+        "hold_days": 9,
+        "shares": 100,
+        "entry_price": 1550.0,
+        "exit_price": 1575.0,
+        "net_pnl": 1905,
+        "return_pct": 1.23,
+        "reason": "收盤跌破10MA移動停利"
+      },
       {
         "id": "2344",
         "name": "華邦電",
         "entry_date": "2026-12-18",
         "exit_date": "2026-12-18",
         "hold_days": 1,
-        "shares": 800,
+        "shares": 500,
         "entry_price": 113.0,
         "exit_price": 103.5,
-        "net_pnl": -7917,
+        "net_pnl": -4947,
         "return_pct": -8.75,
         "reason": "觸及絕對停損"
       },
@@ -1818,11 +1831,11 @@
         "entry_date": "2026-12-07",
         "exit_date": "2026-12-11",
         "hold_days": 4,
-        "shares": 1100,
+        "shares": 200,
         "entry_price": 161.0,
         "exit_price": 150.5,
-        "net_pnl": -12182,
-        "return_pct": -6.88,
+        "net_pnl": -2230,
+        "return_pct": -6.92,
         "reason": "觸及絕對停損"
       },
       {
@@ -1831,24 +1844,24 @@
         "entry_date": "2026-12-01",
         "exit_date": "2026-12-08",
         "hold_days": 5,
-        "shares": 300,
+        "shares": 700,
         "entry_price": 226.5,
         "exit_price": 216.5,
-        "net_pnl": -3246,
+        "net_pnl": -7577,
         "return_pct": -4.78,
         "reason": "收盤跌破10MA移動停利"
       },
       {
-        "id": "6669",
-        "name": "緯穎",
-        "entry_date": "2026-11-30",
-        "exit_date": "2026-12-04",
-        "hold_days": 4,
+        "id": "2408",
+        "name": "南亞科",
+        "entry_date": "2026-12-02",
+        "exit_date": "2026-12-07",
+        "hold_days": 3,
         "shares": 100,
-        "entry_price": 1735.0,
-        "exit_price": 1540.0,
-        "net_pnl": -20092,
-        "return_pct": -11.58,
+        "entry_price": 390.5,
+        "exit_price": 341.0,
+        "net_pnl": -5092,
+        "return_pct": -13.03,
         "reason": "觸及絕對停損"
       },
       {
@@ -1857,11 +1870,11 @@
         "entry_date": "2026-12-02",
         "exit_date": "2026-12-02",
         "hold_days": 1,
-        "shares": 100,
+        "shares": 200,
         "entry_price": 128.0,
         "exit_price": 112.5,
-        "net_pnl": -1623,
-        "return_pct": -12.66,
+        "net_pnl": -3207,
+        "return_pct": -12.52,
         "reason": "觸及絕對停損"
       },
       {
@@ -1896,2024 +1909,10 @@
         "entry_date": "2026-10-21",
         "exit_date": "2026-10-30",
         "hold_days": 5,
-        "shares": 1000,
+        "shares": 800,
         "entry_price": 193.5,
         "exit_price": 183.0,
-        "net_pnl": -11199,
-        "return_pct": -5.79,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3711",
-        "name": "日月光投控",
-        "entry_date": "2026-09-22",
-        "exit_date": "2026-10-15",
-        "hold_days": 14,
-        "shares": 200,
-        "entry_price": 692.0,
-        "exit_price": 694.0,
-        "net_pnl": -126,
-        "return_pct": -0.09,
-        "reason": "保本停損出場"
-      },
-      {
-        "id": "2408",
-        "name": "南亞科",
-        "entry_date": "2026-10-12",
-        "exit_date": "2026-10-13",
-        "hold_days": 1,
-        "shares": 300,
-        "entry_price": 527.0,
-        "exit_price": 495.0,
-        "net_pnl": -10167,
-        "return_pct": -6.43,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2344",
-        "name": "華邦電",
-        "entry_date": "2026-10-06",
-        "exit_date": "2026-10-13",
-        "hold_days": 4,
-        "shares": 1100,
-        "entry_price": 182.0,
-        "exit_price": 167.0,
-        "net_pnl": -17203,
-        "return_pct": -8.59,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "3231",
-        "name": "緯創",
-        "entry_date": "2026-10-02",
-        "exit_date": "2026-10-13",
-        "hold_days": 6,
-        "shares": 1000,
-        "entry_price": 191.0,
-        "exit_price": 186.5,
-        "net_pnl": -5209,
-        "return_pct": -2.73,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3363",
-        "name": "上詮",
-        "entry_date": "2026-10-08",
-        "exit_date": "2026-10-12",
-        "hold_days": 1,
-        "shares": 300,
-        "entry_price": 675.0,
-        "exit_price": 627.0,
-        "net_pnl": -15119,
-        "return_pct": -7.46,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2317",
-        "name": "鴻海",
-        "entry_date": "2026-09-24",
-        "exit_date": "2026-10-07",
-        "hold_days": 7,
-        "shares": 800,
-        "entry_price": 253.5,
-        "exit_price": 251.5,
-        "net_pnl": -2363,
-        "return_pct": -1.16,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "2408",
-        "name": "南亞科",
-        "entry_date": "2026-09-21",
-        "exit_date": "2026-10-07",
-        "hold_days": 10,
-        "shares": 300,
-        "entry_price": 526.0,
-        "exit_price": 513.0,
-        "net_pnl": -4484,
-        "return_pct": -2.84,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3711",
-        "name": "日月光投控",
-        "entry_date": "2026-09-22",
-        "exit_date": "2026-10-05",
-        "hold_days": 7,
-        "shares": 100,
-        "entry_price": 692.0,
-        "exit_price": 749.0,
-        "net_pnl": 5420,
-        "return_pct": 7.83,
-        "reason": "達第一停利賣一半鎖利"
-      },
-      {
-        "id": "2303",
-        "name": "聯電",
-        "entry_date": "2026-08-25",
-        "exit_date": "2026-10-05",
-        "hold_days": 27,
-        "shares": 800,
-        "entry_price": 124.0,
-        "exit_price": 152.0,
-        "net_pnl": 21949,
-        "return_pct": 22.12,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "2382",
-        "name": "廣達",
-        "entry_date": "2026-09-10",
-        "exit_date": "2026-09-24",
-        "hold_days": 10,
-        "shares": 400,
-        "entry_price": 337.0,
-        "exit_price": 338.0,
-        "net_pnl": -111,
-        "return_pct": -0.08,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3312",
-        "name": "弘憶股",
-        "entry_date": "2026-09-22",
-        "exit_date": "2026-09-23",
-        "hold_days": 1,
-        "shares": 3700,
-        "entry_price": 56.1,
-        "exit_price": 50.5,
-        "net_pnl": -21436,
-        "return_pct": -10.32,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "3711",
-        "name": "日月光投控",
-        "entry_date": "2026-09-08",
-        "exit_date": "2026-09-15",
-        "hold_days": 5,
-        "shares": 100,
-        "entry_price": 620.0,
-        "exit_price": 591.0,
-        "net_pnl": -3124,
-        "return_pct": -5.04,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "2317",
-        "name": "鴻海",
-        "entry_date": "2026-09-07",
-        "exit_date": "2026-09-14",
-        "hold_days": 5,
-        "shares": 400,
-        "entry_price": 259.0,
-        "exit_price": 244.0,
-        "net_pnl": -6371,
-        "return_pct": -6.15,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2408",
-        "name": "南亞科",
-        "entry_date": "2026-09-09",
-        "exit_date": "2026-09-11",
-        "hold_days": 2,
-        "shares": 300,
-        "entry_price": 536.0,
-        "exit_price": 490.5,
-        "net_pnl": -14213,
-        "return_pct": -8.84,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2344",
-        "name": "華邦電",
-        "entry_date": "2026-09-09",
-        "exit_date": "2026-09-11",
-        "hold_days": 2,
-        "shares": 1100,
-        "entry_price": 191.0,
-        "exit_price": 172.5,
-        "net_pnl": -21077,
-        "return_pct": -10.03,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "3231",
-        "name": "緯創",
-        "entry_date": "2026-09-04",
-        "exit_date": "2026-09-11",
-        "hold_days": 5,
-        "shares": 1100,
-        "entry_price": 196.0,
-        "exit_price": 185.0,
-        "net_pnl": -12877,
-        "return_pct": -5.97,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3324",
-        "name": "雙鴻",
-        "entry_date": "2026-08-25",
-        "exit_date": "2026-09-11",
-        "hold_days": 13,
-        "shares": 100,
-        "entry_price": 1010.0,
-        "exit_price": 1355.0,
-        "net_pnl": 34000,
-        "return_pct": 33.65,
-        "reason": "收盤跌破10MA移動停利"
-      }
-    ]
-  },
-  "strategy_b": {
-    "name": "策略 B：五燈共振嚴選版",
-    "desc": "策略 A 基礎上，強制過濾 4～5 燈全亮（KD多頭<80＋MACD紅柱＋RSI健康＋無爆量出貨）",
-    "metrics": {
-      "initial_capital": 1000000,
-      "final_equity": 1182818,
-      "total_pnl": 182818,
-      "total_return_pct": 18.28,
-      "alpha_vs_0050_pct": -25.72,
-      "max_drawdown_pct": -19.5,
-      "total_trades": 118,
-      "win_count": 55,
-      "loss_count": 63,
-      "win_rate_pct": 46.6,
-      "avg_win_pct": 14.9,
-      "avg_loss_pct": -5.79,
-      "payoff_ratio": 2.57,
-      "profit_factor": 1.34,
-      "expectancy_pct": 3.86,
-      "avg_hold_days": 7.0,
-      "total_fees_and_tax": 53062,
-      "open_holdings_end": 1
-    },
-    "equity_curve": [
-      {
-        "date": "2025-12-19",
-        "total_equity": 1000000,
-        "return_pct": 0.0,
-        "benchmark_return_pct": 0.0,
-        "holdings_count": 0
-      },
-      {
-        "date": "2025-12-22",
-        "total_equity": 998522,
-        "return_pct": -0.15,
-        "benchmark_return_pct": 1.44,
-        "holdings_count": 2
-      },
-      {
-        "date": "2025-12-23",
-        "total_equity": 994204,
-        "return_pct": -0.58,
-        "benchmark_return_pct": 1.92,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-24",
-        "total_equity": 1003689,
-        "return_pct": 0.37,
-        "benchmark_return_pct": 2.16,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-26",
-        "total_equity": 1008559,
-        "return_pct": 0.86,
-        "benchmark_return_pct": 3.04,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-29",
-        "total_equity": 1013189,
-        "return_pct": 1.32,
-        "benchmark_return_pct": 4.4,
-        "holdings_count": 4
-      },
-      {
-        "date": "2025-12-30",
-        "total_equity": 1009218,
-        "return_pct": 0.92,
-        "benchmark_return_pct": 4.24,
-        "holdings_count": 5
-      },
-      {
-        "date": "2025-12-31",
-        "total_equity": 1018468,
-        "return_pct": 1.85,
-        "benchmark_return_pct": 4.96,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-02",
-        "total_equity": 1017566,
-        "return_pct": 1.76,
-        "benchmark_return_pct": 7.12,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-05",
-        "total_equity": 1032741,
-        "return_pct": 3.27,
-        "benchmark_return_pct": 11.2,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-06",
-        "total_equity": 1047065,
-        "return_pct": 4.71,
-        "benchmark_return_pct": 12.64,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-07",
-        "total_equity": 1062295,
-        "return_pct": 6.23,
-        "benchmark_return_pct": 11.76,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-08",
-        "total_equity": 1051519,
-        "return_pct": 5.15,
-        "benchmark_return_pct": 12.16,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-09",
-        "total_equity": 1039065,
-        "return_pct": 3.91,
-        "benchmark_return_pct": 11.76,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-12",
-        "total_equity": 1060005,
-        "return_pct": 6.0,
-        "benchmark_return_pct": 12.56,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-13",
-        "total_equity": 1075296,
-        "return_pct": 7.53,
-        "benchmark_return_pct": 13.12,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-14",
-        "total_equity": 1077566,
-        "return_pct": 7.76,
-        "benchmark_return_pct": 13.2,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-01-15",
-        "total_equity": 1072715,
-        "return_pct": 7.27,
-        "benchmark_return_pct": 13.04,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-16",
-        "total_equity": 1093365,
-        "return_pct": 9.34,
-        "benchmark_return_pct": 15.2,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-19",
-        "total_equity": 1093096,
-        "return_pct": 9.31,
-        "benchmark_return_pct": 16.16,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-20",
-        "total_equity": 1089669,
-        "return_pct": 8.97,
-        "benchmark_return_pct": 16.16,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-21",
-        "total_equity": 1078769,
-        "return_pct": 7.88,
-        "benchmark_return_pct": 14.96,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-22",
-        "total_equity": 1099069,
-        "return_pct": 9.91,
-        "benchmark_return_pct": 14.88,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-23",
-        "total_equity": 1113319,
-        "return_pct": 11.33,
-        "benchmark_return_pct": 15.6,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-26",
-        "total_equity": 1134969,
-        "return_pct": 13.5,
-        "benchmark_return_pct": 15.6,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-01-27",
-        "total_equity": 1140976,
-        "return_pct": 14.1,
-        "benchmark_return_pct": 16.88,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-28",
-        "total_equity": 1158581,
-        "return_pct": 15.86,
-        "benchmark_return_pct": 18.72,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-01-29",
-        "total_equity": 1146971,
-        "return_pct": 14.7,
-        "benchmark_return_pct": 18.0,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-01-30",
-        "total_equity": 1147396,
-        "return_pct": 14.74,
-        "benchmark_return_pct": 16.16,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-02-02",
-        "total_equity": 1110143,
-        "return_pct": 11.01,
-        "benchmark_return_pct": 14.4,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-02-03",
-        "total_equity": 1100401,
-        "return_pct": 10.04,
-        "benchmark_return_pct": 16.72,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-02-04",
-        "total_equity": 1104531,
-        "return_pct": 10.45,
-        "benchmark_return_pct": 16.64,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-02-05",
-        "total_equity": 1085569,
-        "return_pct": 8.56,
-        "benchmark_return_pct": 15.2,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-02-06",
-        "total_equity": 1065465,
-        "return_pct": 6.55,
-        "benchmark_return_pct": 15.04,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-02-09",
-        "total_equity": 1073465,
-        "return_pct": 7.35,
-        "benchmark_return_pct": 18.32,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-02-10",
-        "total_equity": 1072965,
-        "return_pct": 7.3,
-        "benchmark_return_pct": 20.8,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-02-11",
-        "total_equity": 1070654,
-        "return_pct": 7.07,
-        "benchmark_return_pct": 23.52,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-02-23",
-        "total_equity": 1066433,
-        "return_pct": 6.64,
-        "benchmark_return_pct": 23.84,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-02-24",
-        "total_equity": 1094248,
-        "return_pct": 9.42,
-        "benchmark_return_pct": 27.04,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-02-25",
-        "total_equity": 1106858,
-        "return_pct": 10.69,
-        "benchmark_return_pct": 29.76,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-02-26",
-        "total_equity": 1122779,
-        "return_pct": 12.28,
-        "benchmark_return_pct": 29.84,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-03-02",
-        "total_equity": 1130099,
-        "return_pct": 13.01,
-        "benchmark_return_pct": 28.56,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-03-03",
-        "total_equity": 1109832,
-        "return_pct": 10.98,
-        "benchmark_return_pct": 26.0,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-03-04",
-        "total_equity": 1070492,
-        "return_pct": 7.05,
-        "benchmark_return_pct": 20.96,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-05",
-        "total_equity": 1077092,
-        "return_pct": 7.71,
-        "benchmark_return_pct": 23.84,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-06",
-        "total_equity": 1071106,
-        "return_pct": 7.11,
-        "benchmark_return_pct": 22.96,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-03-09",
-        "total_equity": 1058745,
-        "return_pct": 5.87,
-        "benchmark_return_pct": 17.76,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-10",
-        "total_equity": 1058745,
-        "return_pct": 5.87,
-        "benchmark_return_pct": 20.32,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-11",
-        "total_equity": 1058745,
-        "return_pct": 5.87,
-        "benchmark_return_pct": 25.12,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-12",
-        "total_equity": 1058687,
-        "return_pct": 5.87,
-        "benchmark_return_pct": 22.56,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-03-13",
-        "total_equity": 1060796,
-        "return_pct": 6.08,
-        "benchmark_return_pct": 21.52,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-16",
-        "total_equity": 1059896,
-        "return_pct": 5.99,
-        "benchmark_return_pct": 20.96,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-17",
-        "total_equity": 1060296,
-        "return_pct": 6.03,
-        "benchmark_return_pct": 22.64,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-18",
-        "total_equity": 1054446,
-        "return_pct": 5.44,
-        "benchmark_return_pct": 24.48,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-19",
-        "total_equity": 1051814,
-        "return_pct": 5.18,
-        "benchmark_return_pct": 21.6,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-20",
-        "total_equity": 1049814,
-        "return_pct": 4.98,
-        "benchmark_return_pct": 21.44,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-23",
-        "total_equity": 1037257,
-        "return_pct": 3.73,
-        "benchmark_return_pct": 18.8,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-24",
-        "total_equity": 1037257,
-        "return_pct": 3.73,
-        "benchmark_return_pct": 19.04,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-25",
-        "total_equity": 1037257,
-        "return_pct": 3.73,
-        "benchmark_return_pct": 21.92,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-03-26",
-        "total_equity": 1039401,
-        "return_pct": 3.94,
-        "benchmark_return_pct": 21.28,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-03-27",
-        "total_equity": 1037201,
-        "return_pct": 3.72,
-        "benchmark_return_pct": 20.0,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-03-30",
-        "total_equity": 1036395,
-        "return_pct": 3.64,
-        "benchmark_return_pct": 18.24,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-03-31",
-        "total_equity": 1025145,
-        "return_pct": 2.51,
-        "benchmark_return_pct": 15.76,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-04-01",
-        "total_equity": 1044145,
-        "return_pct": 4.41,
-        "benchmark_return_pct": 20.72,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-04-02",
-        "total_equity": 1041145,
-        "return_pct": 4.11,
-        "benchmark_return_pct": 18.32,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-04-07",
-        "total_equity": 1043152,
-        "return_pct": 4.32,
-        "benchmark_return_pct": 20.48,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-04-08",
-        "total_equity": 1076002,
-        "return_pct": 7.6,
-        "benchmark_return_pct": 26.72,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-04-09",
-        "total_equity": 1078037,
-        "return_pct": 7.8,
-        "benchmark_return_pct": 26.64,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-04-10",
-        "total_equity": 1091813,
-        "return_pct": 9.18,
-        "benchmark_return_pct": 29.2,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-13",
-        "total_equity": 1115660,
-        "return_pct": 11.57,
-        "benchmark_return_pct": 28.96,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-14",
-        "total_equity": 1123529,
-        "return_pct": 12.35,
-        "benchmark_return_pct": 32.96,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-15",
-        "total_equity": 1132814,
-        "return_pct": 13.28,
-        "benchmark_return_pct": 34.64,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-16",
-        "total_equity": 1145409,
-        "return_pct": 14.54,
-        "benchmark_return_pct": 36.0,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-17",
-        "total_equity": 1154687,
-        "return_pct": 15.47,
-        "benchmark_return_pct": 34.64,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-04-20",
-        "total_equity": 1177257,
-        "return_pct": 17.73,
-        "benchmark_return_pct": 35.28,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-04-21",
-        "total_equity": 1188667,
-        "return_pct": 18.87,
-        "benchmark_return_pct": 37.6,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-04-22",
-        "total_equity": 1200206,
-        "return_pct": 20.02,
-        "benchmark_return_pct": 38.16,
-        "holdings_count": 8
-      },
-      {
-        "date": "2026-04-23",
-        "total_equity": 1163006,
-        "return_pct": 16.3,
-        "benchmark_return_pct": 38.16,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-04-24",
-        "total_equity": 1181051,
-        "return_pct": 18.11,
-        "benchmark_return_pct": 43.92,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-04-27",
-        "total_equity": 1198451,
-        "return_pct": 19.85,
-        "benchmark_return_pct": 48.8,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-04-28",
-        "total_equity": 1207648,
-        "return_pct": 20.76,
-        "benchmark_return_pct": 47.2,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-04-29",
-        "total_equity": 1208758,
-        "return_pct": 20.88,
-        "benchmark_return_pct": 45.2,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-04-30",
-        "total_equity": 1174111,
-        "return_pct": 17.41,
-        "benchmark_return_pct": 44.8,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-04",
-        "total_equity": 1227441,
-        "return_pct": 22.74,
-        "benchmark_return_pct": 51.36,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-05",
-        "total_equity": 1253911,
-        "return_pct": 25.39,
-        "benchmark_return_pct": 51.36,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-06",
-        "total_equity": 1298712,
-        "return_pct": 29.87,
-        "benchmark_return_pct": 53.2,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-05-07",
-        "total_equity": 1316751,
-        "return_pct": 31.68,
-        "benchmark_return_pct": 56.32,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-05-08",
-        "total_equity": 1295874,
-        "return_pct": 29.59,
-        "benchmark_return_pct": 55.2,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-11",
-        "total_equity": 1333565,
-        "return_pct": 33.36,
-        "benchmark_return_pct": 55.04,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-05-12",
-        "total_equity": 1358761,
-        "return_pct": 35.88,
-        "benchmark_return_pct": 54.96,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-13",
-        "total_equity": 1350513,
-        "return_pct": 35.05,
-        "benchmark_return_pct": 52.8,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-14",
-        "total_equity": 1400488,
-        "return_pct": 40.05,
-        "benchmark_return_pct": 53.68,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-15",
-        "total_equity": 1346648,
-        "return_pct": 34.66,
-        "benchmark_return_pct": 52.64,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-05-18",
-        "total_equity": 1341678,
-        "return_pct": 34.17,
-        "benchmark_return_pct": 51.84,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-05-19",
-        "total_equity": 1283564,
-        "return_pct": 28.36,
-        "benchmark_return_pct": 48.96,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-05-20",
-        "total_equity": 1285589,
-        "return_pct": 28.56,
-        "benchmark_return_pct": 48.0,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-05-21",
-        "total_equity": 1290539,
-        "return_pct": 29.05,
-        "benchmark_return_pct": 53.36,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-05-22",
-        "total_equity": 1303341,
-        "return_pct": 30.33,
-        "benchmark_return_pct": 55.68,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-05-25",
-        "total_equity": 1336183,
-        "return_pct": 33.62,
-        "benchmark_return_pct": 61.28,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-05-26",
-        "total_equity": 1344815,
-        "return_pct": 34.48,
-        "benchmark_return_pct": 60.16,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-05-27",
-        "total_equity": 1337174,
-        "return_pct": 33.72,
-        "benchmark_return_pct": 64.08,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-28",
-        "total_equity": 1326278,
-        "return_pct": 32.63,
-        "benchmark_return_pct": 60.8,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-05-29",
-        "total_equity": 1375818,
-        "return_pct": 37.58,
-        "benchmark_return_pct": 68.64,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-06-01",
-        "total_equity": 1424548,
-        "return_pct": 42.45,
-        "benchmark_return_pct": 68.8,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-06-02",
-        "total_equity": 1455768,
-        "return_pct": 45.58,
-        "benchmark_return_pct": 69.12,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-06-03",
-        "total_equity": 1469268,
-        "return_pct": 46.93,
-        "benchmark_return_pct": 72.16,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-06-04",
-        "total_equity": 1463498,
-        "return_pct": 46.35,
-        "benchmark_return_pct": 69.76,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-06-05",
-        "total_equity": 1432988,
-        "return_pct": 43.3,
-        "benchmark_return_pct": 66.64,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-06-08",
-        "total_equity": 1393597,
-        "return_pct": 39.36,
-        "benchmark_return_pct": 61.52,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-06-09",
-        "total_equity": 1397047,
-        "return_pct": 39.7,
-        "benchmark_return_pct": 65.6,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-06-10",
-        "total_equity": 1389684,
-        "return_pct": 38.97,
-        "benchmark_return_pct": 60.4,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-06-11",
-        "total_equity": 1389684,
-        "return_pct": 38.97,
-        "benchmark_return_pct": 59.76,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-06-12",
-        "total_equity": 1389684,
-        "return_pct": 38.97,
-        "benchmark_return_pct": 63.12,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-06-15",
-        "total_equity": 1380610,
-        "return_pct": 38.06,
-        "benchmark_return_pct": 68.4,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-06-16",
-        "total_equity": 1379932,
-        "return_pct": 37.99,
-        "benchmark_return_pct": 69.44,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-17",
-        "total_equity": 1382232,
-        "return_pct": 38.22,
-        "benchmark_return_pct": 69.6,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-18",
-        "total_equity": 1383632,
-        "return_pct": 38.36,
-        "benchmark_return_pct": 71.68,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-22",
-        "total_equity": 1409332,
-        "return_pct": 40.93,
-        "benchmark_return_pct": 77.84,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-23",
-        "total_equity": 1394956,
-        "return_pct": 39.5,
-        "benchmark_return_pct": 76.16,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-06-24",
-        "total_equity": 1382574,
-        "return_pct": 38.26,
-        "benchmark_return_pct": 71.44,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-25",
-        "total_equity": 1376224,
-        "return_pct": 37.62,
-        "benchmark_return_pct": 71.52,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-26",
-        "total_equity": 1365194,
-        "return_pct": 36.52,
-        "benchmark_return_pct": 64.96,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-06-29",
-        "total_equity": 1365457,
-        "return_pct": 36.55,
-        "benchmark_return_pct": 67.12,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-06-30",
-        "total_equity": 1383883,
-        "return_pct": 38.39,
-        "benchmark_return_pct": 72.48,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-01",
-        "total_equity": 1377883,
-        "return_pct": 37.79,
-        "benchmark_return_pct": 74.96,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-02",
-        "total_equity": 1365683,
-        "return_pct": 36.57,
-        "benchmark_return_pct": 74.08,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-03",
-        "total_equity": 1357843,
-        "return_pct": 35.78,
-        "benchmark_return_pct": 73.36,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-06",
-        "total_equity": 1355767,
-        "return_pct": 35.58,
-        "benchmark_return_pct": 73.2,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-07",
-        "total_equity": 1353267,
-        "return_pct": 35.33,
-        "benchmark_return_pct": 69.92,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-08",
-        "total_equity": 1355267,
-        "return_pct": 35.53,
-        "benchmark_return_pct": 69.68,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-09",
-        "total_equity": 1353517,
-        "return_pct": 35.35,
-        "benchmark_return_pct": 69.28,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-13",
-        "total_equity": 1338093,
-        "return_pct": 33.81,
-        "benchmark_return_pct": 69.6,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-14",
-        "total_equity": 1349093,
-        "return_pct": 34.91,
-        "benchmark_return_pct": 67.04,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-15",
-        "total_equity": 1362793,
-        "return_pct": 36.28,
-        "benchmark_return_pct": 70.08,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-16",
-        "total_equity": 1333636,
-        "return_pct": 33.36,
-        "benchmark_return_pct": 70.24,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-17",
-        "total_equity": 1317493,
-        "return_pct": 31.75,
-        "benchmark_return_pct": 60.24,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-20",
-        "total_equity": 1317493,
-        "return_pct": 31.75,
-        "benchmark_return_pct": 58.72,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-21",
-        "total_equity": 1317493,
-        "return_pct": 31.75,
-        "benchmark_return_pct": 64.0,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-22",
-        "total_equity": 1317493,
-        "return_pct": 31.75,
-        "benchmark_return_pct": 66.16,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-23",
-        "total_equity": 1312527,
-        "return_pct": 31.25,
-        "benchmark_return_pct": 66.24,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-07-24",
-        "total_equity": 1308719,
-        "return_pct": 30.87,
-        "benchmark_return_pct": 62.72,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-27",
-        "total_equity": 1306869,
-        "return_pct": 30.69,
-        "benchmark_return_pct": 62.32,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-28",
-        "total_equity": 1288669,
-        "return_pct": 28.87,
-        "benchmark_return_pct": 55.44,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-07-29",
-        "total_equity": 1285810,
-        "return_pct": 28.58,
-        "benchmark_return_pct": 49.92,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-07-30",
-        "total_equity": 1274214,
-        "return_pct": 27.42,
-        "benchmark_return_pct": 49.6,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-07-31",
-        "total_equity": 1274214,
-        "return_pct": 27.42,
-        "benchmark_return_pct": 64.56,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-08-03",
-        "total_equity": 1274214,
-        "return_pct": 27.42,
-        "benchmark_return_pct": 63.2,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-08-04",
-        "total_equity": 1274495,
-        "return_pct": 27.45,
-        "benchmark_return_pct": 61.04,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-08-05",
-        "total_equity": 1270571,
-        "return_pct": 27.06,
-        "benchmark_return_pct": 66.08,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-08-06",
-        "total_equity": 1289259,
-        "return_pct": 28.93,
-        "benchmark_return_pct": 65.28,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-08-07",
-        "total_equity": 1272559,
-        "return_pct": 27.26,
-        "benchmark_return_pct": 64.56,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-08-10",
-        "total_equity": 1319300,
-        "return_pct": 31.93,
-        "benchmark_return_pct": 66.8,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-08-11",
-        "total_equity": 1299750,
-        "return_pct": 29.98,
-        "benchmark_return_pct": 67.36,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-08-12",
-        "total_equity": 1311500,
-        "return_pct": 31.15,
-        "benchmark_return_pct": 68.32,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-08-13",
-        "total_equity": 1321271,
-        "return_pct": 32.13,
-        "benchmark_return_pct": 70.72,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-08-14",
-        "total_equity": 1319206,
-        "return_pct": 31.92,
-        "benchmark_return_pct": 70.24,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-08-17",
-        "total_equity": 1333667,
-        "return_pct": 33.37,
-        "benchmark_return_pct": 70.32,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-08-18",
-        "total_equity": 1329177,
-        "return_pct": 32.92,
-        "benchmark_return_pct": 67.84,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-08-19",
-        "total_equity": 1311426,
-        "return_pct": 31.14,
-        "benchmark_return_pct": 64.96,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-08-20",
-        "total_equity": 1306226,
-        "return_pct": 30.62,
-        "benchmark_return_pct": 66.08,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-08-21",
-        "total_equity": 1301573,
-        "return_pct": 30.16,
-        "benchmark_return_pct": 67.44,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-08-24",
-        "total_equity": 1292230,
-        "return_pct": 29.22,
-        "benchmark_return_pct": 66.08,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-08-25",
-        "total_equity": 1293656,
-        "return_pct": 29.37,
-        "benchmark_return_pct": 67.04,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-08-26",
-        "total_equity": 1296989,
-        "return_pct": 29.7,
-        "benchmark_return_pct": 69.44,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-08-27",
-        "total_equity": 1303950,
-        "return_pct": 30.39,
-        "benchmark_return_pct": 69.68,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-08-28",
-        "total_equity": 1322236,
-        "return_pct": 32.22,
-        "benchmark_return_pct": 71.12,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-08-31",
-        "total_equity": 1333836,
-        "return_pct": 33.38,
-        "benchmark_return_pct": 70.0,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-09-01",
-        "total_equity": 1359014,
-        "return_pct": 35.9,
-        "benchmark_return_pct": 73.52,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-09-02",
-        "total_equity": 1339092,
-        "return_pct": 33.91,
-        "benchmark_return_pct": 70.88,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-09-03",
-        "total_equity": 1326017,
-        "return_pct": 32.6,
-        "benchmark_return_pct": 69.92,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-09-04",
-        "total_equity": 1352679,
-        "return_pct": 35.27,
-        "benchmark_return_pct": 72.64,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-09-07",
-        "total_equity": 1361233,
-        "return_pct": 36.12,
-        "benchmark_return_pct": 75.84,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-09-08",
-        "total_equity": 1318196,
-        "return_pct": 31.82,
-        "benchmark_return_pct": 75.44,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-09-09",
-        "total_equity": 1322659,
-        "return_pct": 32.27,
-        "benchmark_return_pct": 75.44,
-        "holdings_count": 7
-      },
-      {
-        "date": "2026-09-10",
-        "total_equity": 1320033,
-        "return_pct": 32.0,
-        "benchmark_return_pct": 74.64,
-        "holdings_count": 6
-      },
-      {
-        "date": "2026-09-11",
-        "total_equity": 1288155,
-        "return_pct": 28.82,
-        "benchmark_return_pct": 72.32,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-09-14",
-        "total_equity": 1285175,
-        "return_pct": 28.52,
-        "benchmark_return_pct": 71.04,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-09-15",
-        "total_equity": 1277374,
-        "return_pct": 27.74,
-        "benchmark_return_pct": 70.0,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-09-16",
-        "total_equity": 1280174,
-        "return_pct": 28.02,
-        "benchmark_return_pct": 71.04,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-09-17",
-        "total_equity": 1284574,
-        "return_pct": 28.46,
-        "benchmark_return_pct": 72.88,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-09-18",
-        "total_equity": 1289305,
-        "return_pct": 28.93,
-        "benchmark_return_pct": 75.76,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-09-21",
-        "total_equity": 1287793,
-        "return_pct": 28.78,
-        "benchmark_return_pct": 78.16,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-09-22",
-        "total_equity": 1279572,
-        "return_pct": 27.96,
-        "benchmark_return_pct": 78.96,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-09-23",
-        "total_equity": 1268839,
-        "return_pct": 26.88,
-        "benchmark_return_pct": 79.92,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-09-24",
-        "total_equity": 1257969,
-        "return_pct": 25.8,
-        "benchmark_return_pct": 79.84,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-09-29",
-        "total_equity": 1254248,
-        "return_pct": 25.42,
-        "benchmark_return_pct": 78.08,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-09-30",
-        "total_equity": 1262848,
-        "return_pct": 26.28,
-        "benchmark_return_pct": 79.28,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-10-01",
-        "total_equity": 1271598,
-        "return_pct": 27.16,
-        "benchmark_return_pct": 80.64,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-10-02",
-        "total_equity": 1268080,
-        "return_pct": 26.81,
-        "benchmark_return_pct": 80.48,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-10-05",
-        "total_equity": 1272315,
-        "return_pct": 27.23,
-        "benchmark_return_pct": 85.52,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-10-06",
-        "total_equity": 1267843,
-        "return_pct": 26.78,
-        "benchmark_return_pct": 86.4,
-        "holdings_count": 5
-      },
-      {
-        "date": "2026-10-07",
-        "total_equity": 1256723,
-        "return_pct": 25.67,
-        "benchmark_return_pct": 85.68,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-10-08",
-        "total_equity": 1256920,
-        "return_pct": 25.69,
-        "benchmark_return_pct": 83.92,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-10-12",
-        "total_equity": 1248131,
-        "return_pct": 24.81,
-        "benchmark_return_pct": 83.68,
-        "holdings_count": 4
-      },
-      {
-        "date": "2026-10-13",
-        "total_equity": 1224991,
-        "return_pct": 22.5,
-        "benchmark_return_pct": 79.84,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-10-14",
-        "total_equity": 1225691,
-        "return_pct": 22.57,
-        "benchmark_return_pct": 80.8,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-10-15",
-        "total_equity": 1220156,
-        "return_pct": 22.02,
-        "benchmark_return_pct": 74.24,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-10-16",
-        "total_equity": 1220156,
-        "return_pct": 22.02,
-        "benchmark_return_pct": 74.4,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-10-19",
-        "total_equity": 1220156,
-        "return_pct": 22.02,
-        "benchmark_return_pct": 73.04,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-10-20",
-        "total_equity": 1220156,
-        "return_pct": 22.02,
-        "benchmark_return_pct": 71.6,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-10-21",
-        "total_equity": 1221437,
-        "return_pct": 22.14,
-        "benchmark_return_pct": 73.04,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-10-22",
-        "total_equity": 1215917,
-        "return_pct": 21.59,
-        "benchmark_return_pct": 71.04,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-10-27",
-        "total_equity": 1216867,
-        "return_pct": 21.69,
-        "benchmark_return_pct": 70.56,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-10-28",
-        "total_equity": 1221267,
-        "return_pct": 22.13,
-        "benchmark_return_pct": 73.84,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-10-29",
-        "total_equity": 1214697,
-        "return_pct": 21.47,
-        "benchmark_return_pct": 71.6,
-        "holdings_count": 3
-      },
-      {
-        "date": "2026-10-30",
-        "total_equity": 1207421,
-        "return_pct": 20.74,
-        "benchmark_return_pct": 67.92,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-11-02",
-        "total_equity": 1208521,
-        "return_pct": 20.85,
-        "benchmark_return_pct": 66.56,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-11-03",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 60.96,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-04",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 59.76,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-05",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 55.44,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-06",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 48.0,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-09",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 55.92,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-10",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 59.52,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-11",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 65.12,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-12",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 61.52,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-13",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 64.0,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-16",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 54.32,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-17",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 50.4,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-18",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 50.56,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-19",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 44.32,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-20",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 35.12,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-23",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 39.2,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-24",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 53.12,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-25",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 44.48,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-26",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 48.56,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-27",
-        "total_equity": 1207154,
-        "return_pct": 20.72,
-        "benchmark_return_pct": 47.84,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-11-30",
-        "total_equity": 1207085,
-        "return_pct": 20.71,
-        "benchmark_return_pct": 55.04,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-12-01",
-        "total_equity": 1199558,
-        "return_pct": 19.96,
-        "benchmark_return_pct": 56.64,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-12-02",
-        "total_equity": 1188308,
-        "return_pct": 18.83,
-        "benchmark_return_pct": 55.68,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-12-03",
-        "total_equity": 1198008,
-        "return_pct": 19.8,
-        "benchmark_return_pct": 58.72,
-        "holdings_count": 2
-      },
-      {
-        "date": "2026-12-04",
-        "total_equity": 1185985,
-        "return_pct": 18.6,
-        "benchmark_return_pct": 54.24,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-12-07",
-        "total_equity": 1183285,
-        "return_pct": 18.33,
-        "benchmark_return_pct": 46.64,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-12-08",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 46.08,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-09",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 44.72,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-10",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 45.76,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-11",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 37.84,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-14",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 39.28,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-15",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 36.0,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-16",
-        "total_equity": 1183816,
-        "return_pct": 18.38,
-        "benchmark_return_pct": 38.4,
-        "holdings_count": 0
-      },
-      {
-        "date": "2026-12-17",
-        "total_equity": 1185255,
-        "return_pct": 18.53,
-        "benchmark_return_pct": 43.92,
-        "holdings_count": 1
-      },
-      {
-        "date": "2026-12-18",
-        "total_equity": 1182818,
-        "return_pct": 18.28,
-        "benchmark_return_pct": 44.0,
-        "holdings_count": 1
-      }
-    ],
-    "recent_trades": [
-      {
-        "id": "2344",
-        "name": "華邦電",
-        "entry_date": "2026-12-18",
-        "exit_date": "2026-12-18",
-        "hold_days": 1,
-        "shares": 600,
-        "entry_price": 113.0,
-        "exit_price": 103.5,
-        "net_pnl": -5937,
-        "return_pct": -8.75,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2317",
-        "name": "鴻海",
-        "entry_date": "2026-12-01",
-        "exit_date": "2026-12-08",
-        "hold_days": 5,
-        "shares": 300,
-        "entry_price": 226.5,
-        "exit_price": 216.5,
-        "net_pnl": -3246,
-        "return_pct": -4.78,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "6669",
-        "name": "緯穎",
-        "entry_date": "2026-11-30",
-        "exit_date": "2026-12-04",
-        "hold_days": 4,
-        "shares": 100,
-        "entry_price": 1735.0,
-        "exit_price": 1540.0,
-        "net_pnl": -20092,
-        "return_pct": -11.58,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "2317",
-        "name": "鴻海",
-        "entry_date": "2026-10-22",
-        "exit_date": "2026-11-03",
-        "hold_days": 6,
-        "shares": 200,
-        "entry_price": 250.0,
-        "exit_price": 245.0,
-        "net_pnl": -1187,
-        "return_pct": -2.37,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "2344",
-        "name": "華邦電",
-        "entry_date": "2026-10-29",
-        "exit_date": "2026-10-30",
-        "hold_days": 1,
-        "shares": 100,
-        "entry_price": 175.0,
-        "exit_price": 158.5,
-        "net_pnl": -1737,
-        "return_pct": -9.91,
-        "reason": "觸及絕對停損"
-      },
-      {
-        "id": "3231",
-        "name": "緯創",
-        "entry_date": "2026-10-21",
-        "exit_date": "2026-10-30",
-        "hold_days": 5,
-        "shares": 900,
-        "entry_price": 193.5,
-        "exit_price": 183.0,
-        "net_pnl": -10078,
+        "net_pnl": -8958,
         "return_pct": -5.78,
         "reason": "收盤跌破10MA移動停利"
       },
@@ -3949,10 +1948,10 @@
         "entry_date": "2026-10-06",
         "exit_date": "2026-10-13",
         "hold_days": 4,
-        "shares": 1000,
+        "shares": 900,
         "entry_price": 182.0,
         "exit_price": 167.0,
-        "net_pnl": -15639,
+        "net_pnl": -14074,
         "return_pct": -8.59,
         "reason": "觸及絕對停損"
       },
@@ -3988,10 +1987,10 @@
         "entry_date": "2026-09-24",
         "exit_date": "2026-10-07",
         "hold_days": 7,
-        "shares": 700,
+        "shares": 600,
         "entry_price": 253.5,
         "exit_price": 251.5,
-        "net_pnl": -2068,
+        "net_pnl": -1772,
         "return_pct": -1.16,
         "reason": "收盤跌破10MA移動停利"
       },
@@ -4027,24 +2026,24 @@
         "entry_date": "2026-08-25",
         "exit_date": "2026-10-05",
         "hold_days": 27,
-        "shares": 800,
+        "shares": 700,
         "entry_price": 124.0,
         "exit_price": 152.0,
-        "net_pnl": 21949,
+        "net_pnl": 19204,
         "return_pct": 22.12,
         "reason": "收盤跌破10MA移動停利"
       },
       {
         "id": "2382",
         "name": "廣達",
-        "entry_date": "2026-09-18",
-        "exit_date": "2026-09-29",
-        "hold_days": 5,
-        "shares": 500,
-        "entry_price": 347.0,
-        "exit_price": 336.0,
-        "net_pnl": -6140,
-        "return_pct": -3.54,
+        "entry_date": "2026-09-10",
+        "exit_date": "2026-09-24",
+        "hold_days": 10,
+        "shares": 100,
+        "entry_price": 337.0,
+        "exit_price": 338.0,
+        "net_pnl": -41,
+        "return_pct": -0.12,
         "reason": "收盤跌破10MA移動停利"
       },
       {
@@ -4053,10 +2052,10 @@
         "entry_date": "2026-09-22",
         "exit_date": "2026-09-23",
         "hold_days": 1,
-        "shares": 3400,
+        "shares": 3200,
         "entry_price": 56.1,
         "exit_price": 50.5,
-        "net_pnl": -19699,
+        "net_pnl": -18539,
         "return_pct": -10.32,
         "reason": "觸及絕對停損"
       },
@@ -4092,6 +2091,2033 @@
         "entry_date": "2026-09-09",
         "exit_date": "2026-09-11",
         "hold_days": 2,
+        "shares": 100,
+        "entry_price": 536.0,
+        "exit_price": 490.5,
+        "net_pnl": -4738,
+        "return_pct": -8.84,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2344",
+        "name": "華邦電",
+        "entry_date": "2026-09-09",
+        "exit_date": "2026-09-11",
+        "hold_days": 2,
+        "shares": 900,
+        "entry_price": 191.0,
+        "exit_price": 172.5,
+        "net_pnl": -17244,
+        "return_pct": -10.03,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "3231",
+        "name": "緯創",
+        "entry_date": "2026-09-04",
+        "exit_date": "2026-09-11",
+        "hold_days": 5,
+        "shares": 900,
+        "entry_price": 196.0,
+        "exit_price": 185.0,
+        "net_pnl": -10535,
+        "return_pct": -5.97,
+        "reason": "收盤跌破10MA移動停利"
+      }
+    ]
+  },
+  "strategy_b": {
+    "name": "策略 B：五燈共振嚴選版",
+    "desc": "策略 A 基礎上，強制過濾 4～5 燈全亮（KD多頭<80＋MACD紅柱＋RSI健康＋無爆量出貨）",
+    "metrics": {
+      "initial_capital": 1000000,
+      "final_equity": 1083375,
+      "total_pnl": 83375,
+      "total_return_pct": 8.34,
+      "alpha_vs_0050_pct": -27.43,
+      "max_drawdown_pct": -19.05,
+      "total_trades": 115,
+      "win_count": 56,
+      "loss_count": 59,
+      "win_rate_pct": 48.7,
+      "avg_win_pct": 12.97,
+      "avg_loss_pct": -6.08,
+      "payoff_ratio": 2.13,
+      "profit_factor": 1.18,
+      "expectancy_pct": 3.2,
+      "avg_hold_days": 6.8,
+      "total_fees_and_tax": 47490,
+      "open_holdings_end": 2
+    },
+    "equity_curve": [
+      {
+        "date": "2026-01-02",
+        "total_equity": 1000000,
+        "return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-01-05",
+        "total_equity": 1006701,
+        "return_pct": 0.67,
+        "benchmark_return_pct": 3.81,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-01-06",
+        "total_equity": 1000385,
+        "return_pct": 0.04,
+        "benchmark_return_pct": 5.15,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-07",
+        "total_equity": 1006670,
+        "return_pct": 0.67,
+        "benchmark_return_pct": 4.33,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-08",
+        "total_equity": 984736,
+        "return_pct": -1.53,
+        "benchmark_return_pct": 4.71,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-01-09",
+        "total_equity": 987391,
+        "return_pct": -1.26,
+        "benchmark_return_pct": 4.33,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-01-12",
+        "total_equity": 988725,
+        "return_pct": -1.13,
+        "benchmark_return_pct": 5.08,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-01-13",
+        "total_equity": 1002480,
+        "return_pct": 0.25,
+        "benchmark_return_pct": 5.6,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-14",
+        "total_equity": 997775,
+        "return_pct": -0.22,
+        "benchmark_return_pct": 5.68,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-15",
+        "total_equity": 993839,
+        "return_pct": -0.62,
+        "benchmark_return_pct": 5.53,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-16",
+        "total_equity": 1012369,
+        "return_pct": 1.24,
+        "benchmark_return_pct": 7.54,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-01-19",
+        "total_equity": 1017428,
+        "return_pct": 1.74,
+        "benchmark_return_pct": 8.44,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-01-20",
+        "total_equity": 1021773,
+        "return_pct": 2.18,
+        "benchmark_return_pct": 8.44,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-01-21",
+        "total_equity": 1024453,
+        "return_pct": 2.45,
+        "benchmark_return_pct": 7.32,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-01-22",
+        "total_equity": 1027213,
+        "return_pct": 2.72,
+        "benchmark_return_pct": 7.24,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-01-23",
+        "total_equity": 1041673,
+        "return_pct": 4.17,
+        "benchmark_return_pct": 7.92,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-01-26",
+        "total_equity": 1059723,
+        "return_pct": 5.97,
+        "benchmark_return_pct": 7.92,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-01-27",
+        "total_equity": 1074045,
+        "return_pct": 7.4,
+        "benchmark_return_pct": 9.11,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-01-28",
+        "total_equity": 1075618,
+        "return_pct": 7.56,
+        "benchmark_return_pct": 10.83,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-01-29",
+        "total_equity": 1055438,
+        "return_pct": 5.54,
+        "benchmark_return_pct": 10.16,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-01-30",
+        "total_equity": 1045551,
+        "return_pct": 4.56,
+        "benchmark_return_pct": 8.44,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-02-02",
+        "total_equity": 1034089,
+        "return_pct": 3.41,
+        "benchmark_return_pct": 6.8,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-02-03",
+        "total_equity": 1050083,
+        "return_pct": 5.01,
+        "benchmark_return_pct": 8.96,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-02-04",
+        "total_equity": 1055813,
+        "return_pct": 5.58,
+        "benchmark_return_pct": 8.89,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-02-05",
+        "total_equity": 1039017,
+        "return_pct": 3.9,
+        "benchmark_return_pct": 7.54,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-02-06",
+        "total_equity": 1023293,
+        "return_pct": 2.33,
+        "benchmark_return_pct": 7.39,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-02-09",
+        "total_equity": 1031293,
+        "return_pct": 3.13,
+        "benchmark_return_pct": 10.46,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-02-10",
+        "total_equity": 1030793,
+        "return_pct": 3.08,
+        "benchmark_return_pct": 12.77,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-02-11",
+        "total_equity": 1028482,
+        "return_pct": 2.85,
+        "benchmark_return_pct": 15.31,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-02-23",
+        "total_equity": 1024420,
+        "return_pct": 2.44,
+        "benchmark_return_pct": 15.61,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-02-24",
+        "total_equity": 1051885,
+        "return_pct": 5.19,
+        "benchmark_return_pct": 18.6,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-02-25",
+        "total_equity": 1063437,
+        "return_pct": 6.34,
+        "benchmark_return_pct": 21.14,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-02-26",
+        "total_equity": 1079718,
+        "return_pct": 7.97,
+        "benchmark_return_pct": 21.21,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-03-02",
+        "total_equity": 1087528,
+        "return_pct": 8.75,
+        "benchmark_return_pct": 20.01,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-03-03",
+        "total_equity": 1068430,
+        "return_pct": 6.84,
+        "benchmark_return_pct": 17.63,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-03-04",
+        "total_equity": 1029090,
+        "return_pct": 2.91,
+        "benchmark_return_pct": 12.92,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-05",
+        "total_equity": 1035690,
+        "return_pct": 3.57,
+        "benchmark_return_pct": 15.61,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-06",
+        "total_equity": 1029704,
+        "return_pct": 2.97,
+        "benchmark_return_pct": 14.79,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-03-09",
+        "total_equity": 1017343,
+        "return_pct": 1.73,
+        "benchmark_return_pct": 9.93,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-10",
+        "total_equity": 1017343,
+        "return_pct": 1.73,
+        "benchmark_return_pct": 12.32,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-11",
+        "total_equity": 1017343,
+        "return_pct": 1.73,
+        "benchmark_return_pct": 16.8,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-12",
+        "total_equity": 1017285,
+        "return_pct": 1.73,
+        "benchmark_return_pct": 14.41,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-03-13",
+        "total_equity": 1019394,
+        "return_pct": 1.94,
+        "benchmark_return_pct": 13.44,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-16",
+        "total_equity": 1018494,
+        "return_pct": 1.85,
+        "benchmark_return_pct": 12.92,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-17",
+        "total_equity": 1018894,
+        "return_pct": 1.89,
+        "benchmark_return_pct": 14.49,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-18",
+        "total_equity": 1013044,
+        "return_pct": 1.3,
+        "benchmark_return_pct": 16.21,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-19",
+        "total_equity": 1010412,
+        "return_pct": 1.04,
+        "benchmark_return_pct": 13.52,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-20",
+        "total_equity": 1008412,
+        "return_pct": 0.84,
+        "benchmark_return_pct": 13.37,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-23",
+        "total_equity": 995855,
+        "return_pct": -0.41,
+        "benchmark_return_pct": 10.9,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-24",
+        "total_equity": 995855,
+        "return_pct": -0.41,
+        "benchmark_return_pct": 11.13,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-25",
+        "total_equity": 995855,
+        "return_pct": -0.41,
+        "benchmark_return_pct": 13.82,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-03-26",
+        "total_equity": 997999,
+        "return_pct": -0.2,
+        "benchmark_return_pct": 13.22,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-03-27",
+        "total_equity": 995799,
+        "return_pct": -0.42,
+        "benchmark_return_pct": 12.02,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-03-30",
+        "total_equity": 994993,
+        "return_pct": -0.5,
+        "benchmark_return_pct": 10.38,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-03-31",
+        "total_equity": 983743,
+        "return_pct": -1.63,
+        "benchmark_return_pct": 8.07,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-04-01",
+        "total_equity": 1002743,
+        "return_pct": 0.27,
+        "benchmark_return_pct": 12.7,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-04-02",
+        "total_equity": 999743,
+        "return_pct": -0.03,
+        "benchmark_return_pct": 10.46,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-04-07",
+        "total_equity": 1001750,
+        "return_pct": 0.18,
+        "benchmark_return_pct": 12.47,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-04-08",
+        "total_equity": 1034600,
+        "return_pct": 3.46,
+        "benchmark_return_pct": 18.3,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-04-09",
+        "total_equity": 1036893,
+        "return_pct": 3.69,
+        "benchmark_return_pct": 18.22,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-04-10",
+        "total_equity": 1050419,
+        "return_pct": 5.04,
+        "benchmark_return_pct": 20.61,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-13",
+        "total_equity": 1073596,
+        "return_pct": 7.36,
+        "benchmark_return_pct": 20.39,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-14",
+        "total_equity": 1081205,
+        "return_pct": 8.12,
+        "benchmark_return_pct": 24.12,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-15",
+        "total_equity": 1090750,
+        "return_pct": 9.07,
+        "benchmark_return_pct": 25.69,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-16",
+        "total_equity": 1102955,
+        "return_pct": 10.3,
+        "benchmark_return_pct": 26.96,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-17",
+        "total_equity": 1111898,
+        "return_pct": 11.19,
+        "benchmark_return_pct": 25.69,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-04-20",
+        "total_equity": 1133933,
+        "return_pct": 13.39,
+        "benchmark_return_pct": 26.29,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-04-21",
+        "total_equity": 1145038,
+        "return_pct": 14.5,
+        "benchmark_return_pct": 28.45,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-04-22",
+        "total_equity": 1162700,
+        "return_pct": 16.27,
+        "benchmark_return_pct": 28.98,
+        "holdings_count": 8
+      },
+      {
+        "date": "2026-04-23",
+        "total_equity": 1138155,
+        "return_pct": 13.82,
+        "benchmark_return_pct": 28.98,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-04-24",
+        "total_equity": 1157489,
+        "return_pct": 15.75,
+        "benchmark_return_pct": 34.35,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-04-27",
+        "total_equity": 1161989,
+        "return_pct": 16.2,
+        "benchmark_return_pct": 38.91,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-04-28",
+        "total_equity": 1156686,
+        "return_pct": 15.67,
+        "benchmark_return_pct": 37.42,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-04-29",
+        "total_equity": 1147596,
+        "return_pct": 14.76,
+        "benchmark_return_pct": 35.55,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-04-30",
+        "total_equity": 1127749,
+        "return_pct": 12.77,
+        "benchmark_return_pct": 35.18,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-04",
+        "total_equity": 1173279,
+        "return_pct": 17.33,
+        "benchmark_return_pct": 41.3,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-05",
+        "total_equity": 1194049,
+        "return_pct": 19.4,
+        "benchmark_return_pct": 41.3,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-06",
+        "total_equity": 1222850,
+        "return_pct": 22.29,
+        "benchmark_return_pct": 43.02,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-05-07",
+        "total_equity": 1234167,
+        "return_pct": 23.42,
+        "benchmark_return_pct": 45.93,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-05-08",
+        "total_equity": 1207140,
+        "return_pct": 20.71,
+        "benchmark_return_pct": 44.88,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-11",
+        "total_equity": 1223128,
+        "return_pct": 22.31,
+        "benchmark_return_pct": 44.73,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-05-12",
+        "total_equity": 1240831,
+        "return_pct": 24.08,
+        "benchmark_return_pct": 44.66,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-13",
+        "total_equity": 1239039,
+        "return_pct": 23.9,
+        "benchmark_return_pct": 42.64,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-14",
+        "total_equity": 1258594,
+        "return_pct": 25.86,
+        "benchmark_return_pct": 43.47,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-15",
+        "total_equity": 1224764,
+        "return_pct": 22.48,
+        "benchmark_return_pct": 42.49,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-05-18",
+        "total_equity": 1211098,
+        "return_pct": 21.11,
+        "benchmark_return_pct": 41.75,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-05-19",
+        "total_equity": 1181720,
+        "return_pct": 18.17,
+        "benchmark_return_pct": 39.06,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-05-20",
+        "total_equity": 1183565,
+        "return_pct": 18.36,
+        "benchmark_return_pct": 38.16,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-05-21",
+        "total_equity": 1188075,
+        "return_pct": 18.81,
+        "benchmark_return_pct": 43.17,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-05-22",
+        "total_equity": 1196750,
+        "return_pct": 19.68,
+        "benchmark_return_pct": 45.33,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-05-25",
+        "total_equity": 1223601,
+        "return_pct": 22.36,
+        "benchmark_return_pct": 50.56,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-05-26",
+        "total_equity": 1232053,
+        "return_pct": 23.21,
+        "benchmark_return_pct": 49.51,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-05-27",
+        "total_equity": 1225092,
+        "return_pct": 22.51,
+        "benchmark_return_pct": 53.17,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-28",
+        "total_equity": 1211690,
+        "return_pct": 21.17,
+        "benchmark_return_pct": 50.11,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-05-29",
+        "total_equity": 1255070,
+        "return_pct": 25.51,
+        "benchmark_return_pct": 57.43,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-06-01",
+        "total_equity": 1295271,
+        "return_pct": 29.53,
+        "benchmark_return_pct": 57.58,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-06-02",
+        "total_equity": 1319891,
+        "return_pct": 31.99,
+        "benchmark_return_pct": 57.88,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-06-03",
+        "total_equity": 1333691,
+        "return_pct": 33.37,
+        "benchmark_return_pct": 60.72,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-06-04",
+        "total_equity": 1329051,
+        "return_pct": 32.91,
+        "benchmark_return_pct": 58.48,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-06-05",
+        "total_equity": 1303681,
+        "return_pct": 30.37,
+        "benchmark_return_pct": 55.56,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-06-08",
+        "total_equity": 1268700,
+        "return_pct": 26.87,
+        "benchmark_return_pct": 50.78,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-06-09",
+        "total_equity": 1271850,
+        "return_pct": 27.18,
+        "benchmark_return_pct": 54.59,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-06-10",
+        "total_equity": 1265128,
+        "return_pct": 26.51,
+        "benchmark_return_pct": 49.74,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-06-11",
+        "total_equity": 1265128,
+        "return_pct": 26.51,
+        "benchmark_return_pct": 49.14,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-06-12",
+        "total_equity": 1265128,
+        "return_pct": 26.51,
+        "benchmark_return_pct": 52.28,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-06-15",
+        "total_equity": 1256054,
+        "return_pct": 25.61,
+        "benchmark_return_pct": 57.21,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-06-16",
+        "total_equity": 1256015,
+        "return_pct": 25.6,
+        "benchmark_return_pct": 58.18,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-17",
+        "total_equity": 1257615,
+        "return_pct": 25.76,
+        "benchmark_return_pct": 58.33,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-18",
+        "total_equity": 1261015,
+        "return_pct": 26.1,
+        "benchmark_return_pct": 60.27,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-22",
+        "total_equity": 1283015,
+        "return_pct": 28.3,
+        "benchmark_return_pct": 66.02,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-23",
+        "total_equity": 1271739,
+        "return_pct": 27.17,
+        "benchmark_return_pct": 64.45,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-06-24",
+        "total_equity": 1264073,
+        "return_pct": 26.41,
+        "benchmark_return_pct": 60.04,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-25",
+        "total_equity": 1257723,
+        "return_pct": 25.77,
+        "benchmark_return_pct": 60.12,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-26",
+        "total_equity": 1249733,
+        "return_pct": 24.97,
+        "benchmark_return_pct": 54.0,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-06-29",
+        "total_equity": 1249896,
+        "return_pct": 24.99,
+        "benchmark_return_pct": 56.01,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-06-30",
+        "total_equity": 1258922,
+        "return_pct": 25.89,
+        "benchmark_return_pct": 61.02,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-01",
+        "total_equity": 1255922,
+        "return_pct": 25.59,
+        "benchmark_return_pct": 63.33,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-02",
+        "total_equity": 1249822,
+        "return_pct": 24.98,
+        "benchmark_return_pct": 62.51,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-03",
+        "total_equity": 1245903,
+        "return_pct": 24.59,
+        "benchmark_return_pct": 61.84,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-06",
+        "total_equity": 1244243,
+        "return_pct": 24.42,
+        "benchmark_return_pct": 61.69,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-07",
+        "total_equity": 1242243,
+        "return_pct": 24.22,
+        "benchmark_return_pct": 58.63,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-08",
+        "total_equity": 1243843,
+        "return_pct": 24.38,
+        "benchmark_return_pct": 58.4,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-09",
+        "total_equity": 1242443,
+        "return_pct": 24.24,
+        "benchmark_return_pct": 58.03,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-13",
+        "total_equity": 1230988,
+        "return_pct": 23.1,
+        "benchmark_return_pct": 58.33,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-14",
+        "total_equity": 1239288,
+        "return_pct": 23.93,
+        "benchmark_return_pct": 55.94,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-15",
+        "total_equity": 1249588,
+        "return_pct": 24.96,
+        "benchmark_return_pct": 58.78,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-16",
+        "total_equity": 1227102,
+        "return_pct": 22.71,
+        "benchmark_return_pct": 58.92,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-17",
+        "total_equity": 1214995,
+        "return_pct": 21.5,
+        "benchmark_return_pct": 49.59,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-20",
+        "total_equity": 1214995,
+        "return_pct": 21.5,
+        "benchmark_return_pct": 48.17,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-21",
+        "total_equity": 1214995,
+        "return_pct": 21.5,
+        "benchmark_return_pct": 53.1,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-22",
+        "total_equity": 1214995,
+        "return_pct": 21.5,
+        "benchmark_return_pct": 55.12,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-23",
+        "total_equity": 1209535,
+        "return_pct": 20.95,
+        "benchmark_return_pct": 55.19,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-07-24",
+        "total_equity": 1205177,
+        "return_pct": 20.52,
+        "benchmark_return_pct": 51.9,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-27",
+        "total_equity": 1203527,
+        "return_pct": 20.35,
+        "benchmark_return_pct": 51.53,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-28",
+        "total_equity": 1186027,
+        "return_pct": 18.6,
+        "benchmark_return_pct": 45.11,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-07-29",
+        "total_equity": 1183218,
+        "return_pct": 18.32,
+        "benchmark_return_pct": 39.96,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-07-30",
+        "total_equity": 1172677,
+        "return_pct": 17.27,
+        "benchmark_return_pct": 39.66,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-07-31",
+        "total_equity": 1172677,
+        "return_pct": 17.27,
+        "benchmark_return_pct": 53.62,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-08-03",
+        "total_equity": 1172677,
+        "return_pct": 17.27,
+        "benchmark_return_pct": 52.35,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-08-04",
+        "total_equity": 1172958,
+        "return_pct": 17.3,
+        "benchmark_return_pct": 50.34,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-08-05",
+        "total_equity": 1171502,
+        "return_pct": 17.15,
+        "benchmark_return_pct": 55.04,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-08-06",
+        "total_equity": 1188296,
+        "return_pct": 18.83,
+        "benchmark_return_pct": 54.29,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-08-07",
+        "total_equity": 1172546,
+        "return_pct": 17.25,
+        "benchmark_return_pct": 53.62,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-08-10",
+        "total_equity": 1213187,
+        "return_pct": 21.32,
+        "benchmark_return_pct": 55.71,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-08-11",
+        "total_equity": 1195087,
+        "return_pct": 19.51,
+        "benchmark_return_pct": 56.24,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-08-12",
+        "total_equity": 1207587,
+        "return_pct": 20.76,
+        "benchmark_return_pct": 57.13,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-08-13",
+        "total_equity": 1214347,
+        "return_pct": 21.43,
+        "benchmark_return_pct": 59.37,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-08-14",
+        "total_equity": 1211382,
+        "return_pct": 21.14,
+        "benchmark_return_pct": 58.92,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-08-17",
+        "total_equity": 1225443,
+        "return_pct": 22.54,
+        "benchmark_return_pct": 59.0,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-08-18",
+        "total_equity": 1222103,
+        "return_pct": 22.21,
+        "benchmark_return_pct": 56.68,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-08-19",
+        "total_equity": 1204909,
+        "return_pct": 20.49,
+        "benchmark_return_pct": 54.0,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-08-20",
+        "total_equity": 1200109,
+        "return_pct": 20.01,
+        "benchmark_return_pct": 55.04,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-08-21",
+        "total_equity": 1196164,
+        "return_pct": 19.62,
+        "benchmark_return_pct": 56.31,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-08-24",
+        "total_equity": 1186821,
+        "return_pct": 18.68,
+        "benchmark_return_pct": 55.04,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-08-25",
+        "total_equity": 1188152,
+        "return_pct": 18.82,
+        "benchmark_return_pct": 55.94,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-08-26",
+        "total_equity": 1189760,
+        "return_pct": 18.98,
+        "benchmark_return_pct": 58.18,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-08-27",
+        "total_equity": 1191821,
+        "return_pct": 19.18,
+        "benchmark_return_pct": 58.4,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-08-28",
+        "total_equity": 1208839,
+        "return_pct": 20.88,
+        "benchmark_return_pct": 59.75,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-08-31",
+        "total_equity": 1219539,
+        "return_pct": 21.95,
+        "benchmark_return_pct": 58.7,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-09-01",
+        "total_equity": 1235095,
+        "return_pct": 23.51,
+        "benchmark_return_pct": 61.99,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-09-02",
+        "total_equity": 1218762,
+        "return_pct": 21.88,
+        "benchmark_return_pct": 59.52,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-09-03",
+        "total_equity": 1204795,
+        "return_pct": 20.48,
+        "benchmark_return_pct": 58.63,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-09-04",
+        "total_equity": 1234627,
+        "return_pct": 23.46,
+        "benchmark_return_pct": 61.17,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-09-07",
+        "total_equity": 1243101,
+        "return_pct": 24.31,
+        "benchmark_return_pct": 64.15,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-09-08",
+        "total_equity": 1202480,
+        "return_pct": 20.25,
+        "benchmark_return_pct": 63.78,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-09-09",
+        "total_equity": 1204551,
+        "return_pct": 20.46,
+        "benchmark_return_pct": 63.78,
+        "holdings_count": 7
+      },
+      {
+        "date": "2026-09-10",
+        "total_equity": 1201687,
+        "return_pct": 20.17,
+        "benchmark_return_pct": 63.03,
+        "holdings_count": 6
+      },
+      {
+        "date": "2026-09-11",
+        "total_equity": 1173968,
+        "return_pct": 17.4,
+        "benchmark_return_pct": 60.87,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-09-14",
+        "total_equity": 1171388,
+        "return_pct": 17.14,
+        "benchmark_return_pct": 59.67,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-09-15",
+        "total_equity": 1166288,
+        "return_pct": 16.63,
+        "benchmark_return_pct": 58.7,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-09-16",
+        "total_equity": 1168738,
+        "return_pct": 16.87,
+        "benchmark_return_pct": 59.67,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-09-17",
+        "total_equity": 1172588,
+        "return_pct": 17.26,
+        "benchmark_return_pct": 61.39,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-09-18",
+        "total_equity": 1176469,
+        "return_pct": 17.65,
+        "benchmark_return_pct": 64.08,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-09-21",
+        "total_equity": 1174857,
+        "return_pct": 17.49,
+        "benchmark_return_pct": 66.32,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-09-22",
+        "total_equity": 1166673,
+        "return_pct": 16.67,
+        "benchmark_return_pct": 67.06,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-09-23",
+        "total_equity": 1157342,
+        "return_pct": 15.73,
+        "benchmark_return_pct": 67.96,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-09-24",
+        "total_equity": 1147382,
+        "return_pct": 14.74,
+        "benchmark_return_pct": 67.89,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-09-29",
+        "total_equity": 1143711,
+        "return_pct": 14.37,
+        "benchmark_return_pct": 66.24,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-09-30",
+        "total_equity": 1152111,
+        "return_pct": 15.21,
+        "benchmark_return_pct": 67.36,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-10-01",
+        "total_equity": 1159911,
+        "return_pct": 15.99,
+        "benchmark_return_pct": 68.63,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-10-02",
+        "total_equity": 1156693,
+        "return_pct": 15.67,
+        "benchmark_return_pct": 68.48,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-10-05",
+        "total_equity": 1161629,
+        "return_pct": 16.16,
+        "benchmark_return_pct": 73.19,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-10-06",
+        "total_equity": 1157414,
+        "return_pct": 15.74,
+        "benchmark_return_pct": 74.01,
+        "holdings_count": 5
+      },
+      {
+        "date": "2026-10-07",
+        "total_equity": 1146630,
+        "return_pct": 14.66,
+        "benchmark_return_pct": 73.34,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-10-08",
+        "total_equity": 1147077,
+        "return_pct": 14.71,
+        "benchmark_return_pct": 71.7,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-10-12",
+        "total_equity": 1138588,
+        "return_pct": 13.86,
+        "benchmark_return_pct": 71.47,
+        "holdings_count": 4
+      },
+      {
+        "date": "2026-10-13",
+        "total_equity": 1116206,
+        "return_pct": 11.62,
+        "benchmark_return_pct": 67.89,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-10-14",
+        "total_equity": 1116906,
+        "return_pct": 11.69,
+        "benchmark_return_pct": 68.78,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-10-15",
+        "total_equity": 1111371,
+        "return_pct": 11.14,
+        "benchmark_return_pct": 62.66,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-10-16",
+        "total_equity": 1111371,
+        "return_pct": 11.14,
+        "benchmark_return_pct": 62.81,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-10-19",
+        "total_equity": 1111371,
+        "return_pct": 11.14,
+        "benchmark_return_pct": 61.54,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-10-20",
+        "total_equity": 1111371,
+        "return_pct": 11.14,
+        "benchmark_return_pct": 60.19,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-10-21",
+        "total_equity": 1112510,
+        "return_pct": 11.25,
+        "benchmark_return_pct": 61.54,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-10-22",
+        "total_equity": 1107490,
+        "return_pct": 10.75,
+        "benchmark_return_pct": 59.67,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-10-27",
+        "total_equity": 1108390,
+        "return_pct": 10.84,
+        "benchmark_return_pct": 59.22,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-10-28",
+        "total_equity": 1112390,
+        "return_pct": 11.24,
+        "benchmark_return_pct": 62.29,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-10-29",
+        "total_equity": 1106890,
+        "return_pct": 10.69,
+        "benchmark_return_pct": 60.19,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-10-30",
+        "total_equity": 1101673,
+        "return_pct": 10.17,
+        "benchmark_return_pct": 56.76,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-11-02",
+        "total_equity": 1101956,
+        "return_pct": 10.2,
+        "benchmark_return_pct": 55.49,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-11-03",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 50.26,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-04",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 49.14,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-05",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 45.11,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-06",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 38.16,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-09",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 45.56,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-10",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 48.92,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-11",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 54.14,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-12",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 50.78,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-13",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 53.1,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-16",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 44.06,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-17",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 40.4,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-18",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 40.55,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-19",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 34.73,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-20",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 26.14,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-23",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 29.95,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-24",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 42.94,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-25",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 34.88,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-26",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 38.69,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 38.01,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "total_equity": 1100589,
+        "return_pct": 10.06,
+        "benchmark_return_pct": 44.73,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "total_equity": 1100526,
+        "return_pct": 10.05,
+        "benchmark_return_pct": 46.23,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-12-02",
+        "total_equity": 1093833,
+        "return_pct": 9.38,
+        "benchmark_return_pct": 45.33,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "total_equity": 1097783,
+        "return_pct": 9.78,
+        "benchmark_return_pct": 48.17,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "total_equity": 1093233,
+        "return_pct": 9.32,
+        "benchmark_return_pct": 43.99,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-07",
+        "total_equity": 1085061,
+        "return_pct": 8.51,
+        "benchmark_return_pct": 36.89,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 36.37,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-09",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 35.1,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 36.07,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 28.68,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 30.02,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-15",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 26.96,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-16",
+        "total_equity": 1086297,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 29.2,
+        "holdings_count": 0
+      },
+      {
+        "date": "2026-12-17",
+        "total_equity": 1087736,
+        "return_pct": 8.77,
+        "benchmark_return_pct": 34.35,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-12-18",
+        "total_equity": 1086289,
+        "return_pct": 8.63,
+        "benchmark_return_pct": 34.43,
+        "holdings_count": 1
+      },
+      {
+        "date": "2026-12-21",
+        "total_equity": 1094869,
+        "return_pct": 9.49,
+        "benchmark_return_pct": 39.13,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-22",
+        "total_equity": 1089369,
+        "return_pct": 8.94,
+        "benchmark_return_pct": 35.1,
+        "holdings_count": 2
+      },
+      {
+        "date": "2026-12-23",
+        "total_equity": 1079589,
+        "return_pct": 7.96,
+        "benchmark_return_pct": 30.02,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-24",
+        "total_equity": 1093689,
+        "return_pct": 9.37,
+        "benchmark_return_pct": 33.31,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-28",
+        "total_equity": 1084049,
+        "return_pct": 8.4,
+        "benchmark_return_pct": 32.71,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-29",
+        "total_equity": 1091129,
+        "return_pct": 9.11,
+        "benchmark_return_pct": 35.62,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-30",
+        "total_equity": 1091509,
+        "return_pct": 9.15,
+        "benchmark_return_pct": 36.67,
+        "holdings_count": 3
+      },
+      {
+        "date": "2026-12-31",
+        "total_equity": 1083375,
+        "return_pct": 8.34,
+        "benchmark_return_pct": 35.77,
+        "holdings_count": 2
+      }
+    ],
+    "recent_trades": [
+      {
+        "id": "6669",
+        "name": "緯穎",
+        "entry_date": "2026-12-17",
+        "exit_date": "2026-12-31",
+        "hold_days": 9,
+        "shares": 100,
+        "entry_price": 1550.0,
+        "exit_price": 1575.0,
+        "net_pnl": 1905,
+        "return_pct": 1.23,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2344",
+        "name": "華邦電",
+        "entry_date": "2026-12-18",
+        "exit_date": "2026-12-18",
+        "hold_days": 1,
+        "shares": 500,
+        "entry_price": 113.0,
+        "exit_price": 103.5,
+        "net_pnl": -4947,
+        "return_pct": -8.75,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2317",
+        "name": "鴻海",
+        "entry_date": "2026-12-01",
+        "exit_date": "2026-12-08",
+        "hold_days": 5,
+        "shares": 700,
+        "entry_price": 226.5,
+        "exit_price": 216.5,
+        "net_pnl": -7577,
+        "return_pct": -4.78,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2408",
+        "name": "南亞科",
+        "entry_date": "2026-12-02",
+        "exit_date": "2026-12-07",
+        "hold_days": 3,
+        "shares": 100,
+        "entry_price": 390.5,
+        "exit_price": 341.0,
+        "net_pnl": -5092,
+        "return_pct": -13.03,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2344",
+        "name": "華邦電",
+        "entry_date": "2026-12-02",
+        "exit_date": "2026-12-02",
+        "hold_days": 1,
+        "shares": 100,
+        "entry_price": 128.0,
+        "exit_price": 112.5,
+        "net_pnl": -1623,
+        "return_pct": -12.66,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2317",
+        "name": "鴻海",
+        "entry_date": "2026-10-22",
+        "exit_date": "2026-11-03",
+        "hold_days": 6,
+        "shares": 200,
+        "entry_price": 250.0,
+        "exit_price": 245.0,
+        "net_pnl": -1187,
+        "return_pct": -2.37,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2344",
+        "name": "華邦電",
+        "entry_date": "2026-10-30",
+        "exit_date": "2026-11-02",
+        "hold_days": 1,
+        "shares": 100,
+        "entry_price": 162.5,
+        "exit_price": 157.0,
+        "net_pnl": -637,
+        "return_pct": -3.92,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "3231",
+        "name": "緯創",
+        "entry_date": "2026-10-21",
+        "exit_date": "2026-10-30",
+        "hold_days": 5,
+        "shares": 800,
+        "entry_price": 193.5,
+        "exit_price": 183.0,
+        "net_pnl": -8958,
+        "return_pct": -5.78,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "3711",
+        "name": "日月光投控",
+        "entry_date": "2026-09-22",
+        "exit_date": "2026-10-15",
+        "hold_days": 14,
+        "shares": 100,
+        "entry_price": 692.0,
+        "exit_price": 694.0,
+        "net_pnl": -62,
+        "return_pct": -0.09,
+        "reason": "保本停損出場"
+      },
+      {
+        "id": "2408",
+        "name": "南亞科",
+        "entry_date": "2026-10-12",
+        "exit_date": "2026-10-13",
+        "hold_days": 1,
+        "shares": 300,
+        "entry_price": 527.0,
+        "exit_price": 495.0,
+        "net_pnl": -10167,
+        "return_pct": -6.43,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2344",
+        "name": "華邦電",
+        "entry_date": "2026-10-06",
+        "exit_date": "2026-10-13",
+        "hold_days": 4,
+        "shares": 900,
+        "entry_price": 182.0,
+        "exit_price": 167.0,
+        "net_pnl": -14074,
+        "return_pct": -8.59,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "3231",
+        "name": "緯創",
+        "entry_date": "2026-10-02",
+        "exit_date": "2026-10-13",
+        "hold_days": 6,
+        "shares": 900,
+        "entry_price": 191.0,
+        "exit_price": 186.5,
+        "net_pnl": -4687,
+        "return_pct": -2.73,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "3363",
+        "name": "上詮",
+        "entry_date": "2026-10-08",
+        "exit_date": "2026-10-12",
+        "hold_days": 1,
+        "shares": 200,
+        "entry_price": 675.0,
+        "exit_price": 627.0,
+        "net_pnl": -10079,
+        "return_pct": -7.46,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2317",
+        "name": "鴻海",
+        "entry_date": "2026-09-24",
+        "exit_date": "2026-10-07",
+        "hold_days": 7,
+        "shares": 600,
+        "entry_price": 253.5,
+        "exit_price": 251.5,
+        "net_pnl": -1772,
+        "return_pct": -1.16,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2408",
+        "name": "南亞科",
+        "entry_date": "2026-09-21",
+        "exit_date": "2026-10-07",
+        "hold_days": 10,
+        "shares": 300,
+        "entry_price": 526.0,
+        "exit_price": 513.0,
+        "net_pnl": -4484,
+        "return_pct": -2.84,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "3711",
+        "name": "日月光投控",
+        "entry_date": "2026-09-22",
+        "exit_date": "2026-10-05",
+        "hold_days": 7,
+        "shares": 100,
+        "entry_price": 692.0,
+        "exit_price": 749.0,
+        "net_pnl": 5419,
+        "return_pct": 7.83,
+        "reason": "達第一停利賣一半鎖利"
+      },
+      {
+        "id": "2303",
+        "name": "聯電",
+        "entry_date": "2026-08-25",
+        "exit_date": "2026-10-05",
+        "hold_days": 27,
+        "shares": 700,
+        "entry_price": 124.0,
+        "exit_price": 152.0,
+        "net_pnl": 19204,
+        "return_pct": 22.12,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2382",
+        "name": "廣達",
+        "entry_date": "2026-09-18",
+        "exit_date": "2026-09-29",
+        "hold_days": 5,
+        "shares": 500,
+        "entry_price": 347.0,
+        "exit_price": 336.0,
+        "net_pnl": -6140,
+        "return_pct": -3.54,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "3312",
+        "name": "弘憶股",
+        "entry_date": "2026-09-22",
+        "exit_date": "2026-09-23",
+        "hold_days": 1,
+        "shares": 3100,
+        "entry_price": 56.1,
+        "exit_price": 50.5,
+        "net_pnl": -17960,
+        "return_pct": -10.32,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "3711",
+        "name": "日月光投控",
+        "entry_date": "2026-09-08",
+        "exit_date": "2026-09-15",
+        "hold_days": 5,
+        "shares": 100,
+        "entry_price": 620.0,
+        "exit_price": 591.0,
+        "net_pnl": -3124,
+        "return_pct": -5.04,
+        "reason": "收盤跌破10MA移動停利"
+      },
+      {
+        "id": "2317",
+        "name": "鴻海",
+        "entry_date": "2026-09-07",
+        "exit_date": "2026-09-14",
+        "hold_days": 5,
+        "shares": 700,
+        "entry_price": 259.0,
+        "exit_price": 244.0,
+        "net_pnl": -11152,
+        "return_pct": -6.15,
+        "reason": "觸及絕對停損"
+      },
+      {
+        "id": "2408",
+        "name": "南亞科",
+        "entry_date": "2026-09-09",
+        "exit_date": "2026-09-11",
+        "hold_days": 2,
         "shares": 200,
         "entry_price": 536.0,
         "exit_price": 490.5,
@@ -4105,10 +4131,10 @@
         "entry_date": "2026-09-09",
         "exit_date": "2026-09-11",
         "hold_days": 2,
-        "shares": 1000,
+        "shares": 900,
         "entry_price": 191.0,
         "exit_price": 172.5,
-        "net_pnl": -19161,
+        "net_pnl": -17244,
         "return_pct": -10.03,
         "reason": "觸及絕對停損"
       },
@@ -4131,40 +4157,14 @@
         "entry_date": "2026-09-03",
         "exit_date": "2026-09-10",
         "hold_days": 5,
-        "shares": 1000,
+        "shares": 900,
         "entry_price": 188.5,
         "exit_price": 184.5,
-        "net_pnl": -4701,
+        "net_pnl": -4231,
         "return_pct": -2.49,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "3312",
-        "name": "弘憶股",
-        "entry_date": "2026-09-02",
-        "exit_date": "2026-09-09",
-        "hold_days": 5,
-        "shares": 200,
-        "entry_price": 52.0,
-        "exit_price": 49.5,
-        "net_pnl": -569,
-        "return_pct": -5.46,
-        "reason": "收盤跌破10MA移動停利"
-      },
-      {
-        "id": "2382",
-        "name": "廣達",
-        "entry_date": "2026-08-28",
-        "exit_date": "2026-09-08",
-        "hold_days": 7,
-        "shares": 500,
-        "entry_price": 337.0,
-        "exit_price": 327.5,
-        "net_pnl": -5373,
-        "return_pct": -3.19,
         "reason": "收盤跌破10MA移動停利"
       }
     ]
   },
-  "verdict": "⚖️ 原版策略 (策略A) 累計報酬 (+25.57%) 領先嚴選版 (+18.28%)，主因嚴選版過濾掉較多起漲初段機會（僅交易 118 筆 vs 原版 128 筆）；實戰上可用「原版篩選＋防雷盾過濾」，並把 5 燈共振當成加碼依據。 過去 1 年 0050 基準漲幅達 +44.00%（權值股強勢年），個股波段策略須持續搭配大盤／櫃買防拉積盤與防雷盾來拉高超額報酬。"
+  "verdict": "📊 兩套策略表現接近（原版 +11.00% vs 嚴選版 +8.34%），嚴選版以較少出手次數 (115 筆) 維持勝率 48.7% 與賺賠比 2.13x。 過去 1 年 0050 基準漲幅達 +35.77%（權值股強勢年），個股波段策略須持續搭配大盤／櫃買防拉積盤與防雷盾來拉高超額報酬。"
 }
